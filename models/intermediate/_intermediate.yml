@@ -1,0 +1,36 @@
+models:
+  - name: int_vehicle_records__unioned
+    description: >
+      Union des deux fournisseurs, marques et énergies standardisées via les seeds,
+      codes techniques normalisés, indicateurs de qualité. Les doublons sont conservés et signalés.
+    columns:
+      - name: provider_code
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ["AUTOSPECS", "CARCATALOG"]
+      - name: make
+        description: Marque standardisée (seed ref_make_aliases).
+        data_tests: [not_null]
+      - name: energy_code
+        description: Énergie standardisée (seed ref_energy_mapping).
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ["PETROL", "DIESEL", "HYBRID", "PLUGIN_HYBRID", "ELECTRIC"]
+
+  - name: int_vehicle_records__matched
+    description: "Enregistrements dédoublonnés avec l'identifiant du véhicule rapproché (vehicle_id)."
+    columns:
+      - name: vehicle_id
+        data_tests: [not_null]
+      - name: match_method
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ["technical_code", "composite_key", "composite_key_no_code", "not_matched"]
+              config:
+                severity: warn
+
+  - name: int_registrations__cleaned
+    description: "Immatriculations avec pays normalisé et indicateurs de validité (doublons, volumes aberrants...)."

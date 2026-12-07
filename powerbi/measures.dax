@@ -1,0 +1,74 @@
+// =====================================================================
+// TP2 — Mesures DAX (corrigé). Table d'accueil : _Mesures
+// Noms de colonnes après renommage Power Query (Marque, Catégorie,
+// Famille d'énergie, Pays, Fournisseur, Année, Mois).
+// =====================================================================
+
+// ---------- Heure 1 (Manip C, guidée) --------------------------------
+Immatriculations = SUM ( fct_registrations[registrations] )                       // format : #,0
+
+Chiffre d'affaires = SUM ( fct_registrations[revenue_eur] )                        // format : #,0 "€"
+
+Prix moyen pondéré = DIVIDE ( [Chiffre d'affaires], [Immatriculations] )           // format : #,0 "€"
+
+// Contre-exemple pédagogique : moyenne de moyennes (NON additif) -> faux
+Prix moyen (faux) = AVERAGE ( fct_registrations[avg_price_eur] )
+
+// ---------- Exercice 1 ------------------------------------------------
+Immatriculations rattachées =
+    CALCULATE ( [Immatriculations], dim_vehicle[vehicle_key] <> "-1" )
+
+Taux de rattachement = DIVIDE ( [Immatriculations rattachées], [Immatriculations] ) // format : 0.0 %
+
+Immatriculations électriques =
+    CALCULATE ( [Immatriculations], dim_vehicle[Famille d'énergie] = "Électrique" )
+
+Part électrique = DIVIDE ( [Immatriculations électriques], [Immatriculations rattachées] )   // 0.0 %
+
+Part de marché =
+    DIVIDE (
+        [Immatriculations],
+        CALCULATE ( [Immatriculations rattachées], REMOVEFILTERS ( dim_vehicle ) )
+    )                                                                               // 0.0 %
+
+Immatriculations N-1 =
+    CALCULATE ( [Immatriculations], SAMEPERIODLASTYEAR ( dim_date[date] ) )
+
+Évolution N-1 (%) =
+    DIVIDE ( [Immatriculations] - [Immatriculations N-1], [Immatriculations N-1] )  // +0.0 %;-0.0 %
+
+Lignes reçues = COUNTROWS ( fct_vehicle_records )
+
+Lignes en anomalie =
+    CALCULATE ( [Lignes reçues], fct_vehicle_records[has_quality_issue] = TRUE () )
+
+% lignes en anomalie = DIVIDE ( [Lignes en anomalie], [Lignes reçues] )             // 0.0 %
+
+Taux de rapprochement =
+    DIVIDE (
+        CALCULATE ( [Lignes reçues], fct_vehicle_records[is_matched_other_provider] = TRUE () ),
+        [Lignes reçues]
+    )                                                                               // 0.0 %
+
+// ---------- Mesures complémentaires (bonus / page qualité) -----------
+Doublons = SUM ( fct_vehicle_records[is_duplicate] )
+
+Véhicules = CALCULATE ( COUNTROWS ( dim_vehicle ), dim_vehicle[vehicle_key] <> "-1" )
+
+% véhicules multi-sources =
+    DIVIDE ( CALCULATE ( [Véhicules], dim_vehicle[is_multi_source] = TRUE () ), [Véhicules] )
+
+Véhicules en conflit = CALCULATE ( [Véhicules], dim_vehicle[has_conflict] = TRUE () )
+
+// Bonus : marque leader du contexte courant
+Top marque =
+    VAR t =
+        TOPN (
+            1,
+            FILTER ( VALUES ( dim_vehicle[Marque] ), dim_vehicle[Marque] <> "Inconnu" ),
+            [Immatriculations], DESC
+        )
+    RETURN MAXX ( t, dim_vehicle[Marque] )
+
+// Bonus : titre dynamique
+Titre marché = "Marché " & SELECTEDVALUE ( dim_date[Année], "2020-2025" ) & " — leader : " & [Top marque]

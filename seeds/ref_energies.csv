@@ -1,0 +1,6 @@
+energy_code,energy_label,energy_family,sort_order
+PETROL,Essence,Thermique,1
+DIESEL,Diesel,Thermique,2
+HYBRID,Hybride,Hybride,3
+PLUGIN_HYBRID,Hybride rechargeable,Hybride,4
+ELECTRIC,Électrique,Électrique,5

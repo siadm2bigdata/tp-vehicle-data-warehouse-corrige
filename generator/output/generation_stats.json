@@ -1,0 +1,60 @@
+{
+  "seed": 20261207,
+  "truth": {
+    "versions": 945,
+    "makes": 13,
+    "models": 57,
+    "versions_by_energy": {
+      "DIESEL": 186,
+      "ELECTRIC": 153,
+      "HYBRID": 144,
+      "PETROL": 297,
+      "PLUGIN_HYBRID": 165
+    }
+  },
+  "rows": {
+    "autospecs_vehicles": 849,
+    "carcatalog_vehicles": 734,
+    "registrations": 49118
+  },
+  "injected_anomalies": {
+    "as_exact_duplicates": 3,
+    "as_missing_power": 7,
+    "as_missing_price": 11,
+    "as_missing_type_code": 40,
+    "as_price_outlier": 5,
+    "as_trailing_spaces": 21,
+    "as_versions_covered": 846,
+    "cc_category_lowercase": 67,
+    "cc_energy_contradiction": 8,
+    "cc_exact_duplicates": 15,
+    "cc_launch_year_contradiction": 19,
+    "cc_make_alias": 42,
+    "cc_make_padded": 41,
+    "cc_make_uppercase": 187,
+    "cc_messy_type_code": 272,
+    "cc_missing_date": 11,
+    "cc_missing_energy": 10,
+    "cc_missing_power": 19,
+    "cc_missing_price": 23,
+    "cc_missing_type_code": 167,
+    "cc_model_uppercase": 124,
+    "cc_power_outlier": 6,
+    "cc_price_outlier": 4,
+    "cc_version_uppercase": 136,
+    "cc_versions_covered": 719,
+    "cc_wrong_type_code": 6,
+    "reg_before_launch": 87,
+    "reg_count_outlier": 44,
+    "reg_country_full_name": 966,
+    "reg_country_lowercase": 1493,
+    "reg_exact_duplicates": 227,
+    "reg_month_format_mm_yyyy": 7322,
+    "reg_month_format_yyyy_mm_dd": 4869,
+    "reg_negative_count": 21,
+    "reg_true_registrations": 11390332,
+    "reg_true_rows": 48745,
+    "reg_type_code_lowercase": 3840,
+    "reg_unknown_type_code": 146
+  }
+}

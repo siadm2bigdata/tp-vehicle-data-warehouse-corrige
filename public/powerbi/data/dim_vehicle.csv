@@ -1,0 +1,930 @@
+vehicle_key,vehicle_id,type_code,make,model,version,category,energy_code,energy,energy_family,power_kw,power_hp,launch_date,launch_year,list_price_eur,nb_records,nb_providers,is_multi_source,has_conflict,match_method
+-1,UNKNOWN,,Inconnu,Inconnu,Inconnu,Inconnue,,Inconnue,Inconnue,,,,,,0,0,false,false,unknown_member
+00504d7c5efe134b63dd7d2c9392d42b,TVC-313001,TVC-313001,Volkswagen,ID.3,Base,Compacte,ELECTRIC,Électrique,Électrique,115,156,2023-05-01,2023,44890,1,1,false,false,technical_code
+00596e436cddb56a6c06a14a553a8d7a,TVC-230677,TVC-230677,Mercedes-Benz,C-Class,Base,Familiale,DIESEL,Diesel,Thermique,120,163,2025-05-01,2025,71690,2,2,true,false,technical_code
+0070056d47440fcb1e18847769669377,TVC-473159,TVC-473159,Dacia,Duster,Confort,SUV,HYBRID,Hybride,Hybride,140,190,2022-01-01,2022,29590,2,2,true,false,technical_code
+00857bd8b67fbf1fa65b2d3b644327f3,KEY|HYUNDAI|KONA|CONFORT|2025|HYBRID,,Hyundai,Kona,Confort,SUV,HYBRID,Hybride,Hybride,145,197,2025-07-01,2025,45990,1,1,false,false,composite_key_no_code
+0155ff6ba3a1dba6bf161146a5ac50fe,TVC-475365,TVC-475365,Kia,Ceed,Base,Compacte,DIESEL,Diesel,Thermique,101,137,2022-08-01,2022,29290,1,1,false,false,technical_code
+018407bff255ffc3b6f15cd80405e7d5,TVC-311360,TVC-311360,Kia,Sportage,Base,SUV,PETROL,Essence,Thermique,115,156,2022-02-01,2022,33690,2,2,true,false,technical_code
+01e1306bceec2a8af0bbc9f7a31a0e40,TVC-158401,TVC-158401,Peugeot,3008,Base,SUV,ELECTRIC,Électrique,Électrique,150,204,2020-06-01,2020,47890,1,1,false,false,technical_code
+023e5f177d49f09502b8318ca32407ae,TVC-267116,TVC-267116,BMW,3 Series,Base,Familiale,PETROL,Essence,Thermique,135,184,2022-06-01,2022,57890,2,2,true,false,technical_code
+024f070d7a779a80756115e5d01bedce,TVC-697532,TVC-697532,Peugeot,208,Premium,Citadine,DIESEL,Diesel,Thermique,110,150,2019-02-01,2019,20890,2,2,true,false,technical_code
+028b4090b616100eab577c216f70650c,TVC-015564,TVC-015564,Mercedes-Benz,C-Class,Premium,Familiale,DIESEL,Diesel,Thermique,150,204,2019-04-01,2019,72890,2,2,true,false,composite_key
+02e0861c8260881f0e8d932e04a6298f,TVC-669875,TVC-669875,Mercedes-Benz,GLA,Premium,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,205,279,2020-09-10,2020,81190,1,1,false,false,technical_code
+02fce2914bd459228af338882b72aabc,TVC-860460,TVC-860460,Volkswagen,Tiguan,Confort,SUV,DIESEL,Diesel,Thermique,116,158,2022-03-01,2022,44090,2,2,true,false,technical_code
+0344d240f1cbe4fd685f3d8936666d91,TVC-776550,TVC-776550,BMW,i4,Premium,Familiale,ELECTRIC,Électrique,Électrique,240,326,2022-07-01,2022,104890,1,1,false,false,technical_code
+03567dd8c0b68e2040a268d366bcb229,TVC-085636,TVC-085636,Hyundai,Kona,Base,SUV,HYBRID,Hybride,Hybride,120,163,2019-02-01,2019,33990,1,1,false,false,technical_code
+035b2cb384d33ea425467400cc6a7553,TVC-205202,TVC-205202,Hyundai,Tucson,Base,SUV,HYBRID,Hybride,Hybride,125,170,2024-02-01,2024,40390,1,1,false,false,technical_code
+0371829d5ca319daf10e62531c525938,TVC-248480,TVC-248480,Dacia,Jogger,Base,Familiale,PETROL,Essence,Thermique,130,177,2022-05-01,2022,27890,2,2,true,false,technical_code
+03ec00ce162f53c76021bdf4f5eeaab8,TVC-778555,TVC-778555,Toyota,Yaris,Base,Citadine,PETROL,Essence,Thermique,75,102,2023-04-01,2023,17590,2,2,true,false,technical_code
+043291c5ed3ff661228a339874855e82,TVC-869860,TVC-869860,Peugeot,2008,Premium,SUV,PETROL,Essence,Thermique,155,211,2023-03-01,2023,45790,2,2,true,false,technical_code
+045b712e43597d4f52d8aaa937f88f5a,TVC-671121,TVC-671121,Hyundai,Tucson,Premium,SUV,HYBRID,Hybride,Hybride,160,218,2021-08-01,2021,45590,2,2,true,false,technical_code
+04d9c0cf875126c53c769c9e878244d7,TVC-101441,TVC-101441,Mercedes-Benz,A-Class,Premium,Compacte,PETROL,Essence,Thermique,141,192,2022-01-01,2022,51990,1,1,false,false,technical_code
+04f3f56d46d5201aa68547d6094dd9a9,TVC-875601,TVC-875601,Mercedes-Benz,GLA,Base,SUV,DIESEL,Diesel,Thermique,96,131,2020-09-01,2020,51990,2,2,true,false,technical_code
+04f4369efda4a41f3175da5681250312,TVC-768053,TVC-768053,Tesla,Model 3,Base,Familiale,ELECTRIC,Électrique,Électrique,200,272,2019-08-01,2019,59990,2,2,true,false,technical_code
+0540ca0a3a570a6245b89b334b5051b4,TVC-376906,TVC-376906,Mercedes-Benz,GLA,Premium,SUV,DIESEL,Diesel,Thermique,136,185,2020-09-01,2020,64990,2,2,true,false,technical_code
+054dec1e1564556ae525c08ca6523ec0,TVC-885650,TVC-885650,Renault,Austral,Premium,SUV,HYBRID,Hybride,Hybride,165,224,2025-09-01,2025,53290,2,2,true,false,technical_code
+0552ae9a9b2f6fa387a6c1a9cdd605b1,TVC-776005,TVC-776005,Renault,Austral,Premium,SUV,PETROL,Essence,Thermique,155,211,2025-09-01,2025,47590,2,2,true,false,technical_code
+058bf3b86155b2ff2a6e2b0a9c841dcc,TVC-764896,TVC-764896,Toyota,Yaris,Premium,Citadine,PETROL,Essence,Thermique,110,150,2020-03-01,2020,19790,2,2,true,false,technical_code
+05ad3241ae37546792fcbe9eddacc530,KEY|BMW|3 SERIES|PREMIUM|2025|PETROL,,BMW,3 Series,Premium,Familiale,PETROL,Essence,Thermique,180,245,2025-02-01,2025,80190,1,1,false,false,composite_key_no_code
+060d372358f3c33a1a4df0100a2660a3,TVC-734388,TVC-734388,Peugeot,508,Premium,Familiale,PLUGIN_HYBRID,Hybride rechargeable,Hybride,210,286,2022-08-01,2022,69390,2,2,true,false,technical_code
+06191bac7f1ed6dc77787e214b89582b,TVC-085804,TVC-085804,Hyundai,Ioniq 5,Premium,SUV,ELECTRIC,Électrique,Électrique,190,258,2021-01-01,2021,58990,2,2,true,false,technical_code
+065c548906d231fa67014f708b9f3014,TVC-689069,TVC-689069,Renault,Megane E-Tech,Premium,Compacte,ELECTRIC,Électrique,Électrique,150,204,2022-05-01,2022,50190,1,1,false,false,technical_code
+06af63e284f75aa0fdcc4ed29b1ef066,TVC-325991,TVC-325991,MG,HS,Confort,SUV,PETROL,Essence,Thermique,130,177,2022-02-01,2022,33290,2,2,true,false,technical_code
+06b13d05ee2aeeef826a82dbca45ff7a,KEY|TOYOTA|RAV4|CONFORT|2022|PETROL,,Toyota,RAV4,Confort,SUV,PETROL,Essence,Thermique,140,190,2022-04-23,2022,43190,1,1,false,false,composite_key_no_code
+06e7b57980b27dd2a1039e72ccee7d6e,TVC-856231,TVC-856231,Renault,Captur,Premium,SUV,PETROL,Essence,Thermique,155,211,2023-05-02,2023,44490,1,1,false,false,technical_code
+06e8165f417b8f4887563117ab9512d4,TVC-749314,TVC-749314,MG,HS,Base,SUV,PETROL,Essence,Thermique,120,163,2025-05-01,2025,33490,2,2,true,false,technical_code
+0769db0fbc449182e9df302b8f8a93ff,TVC-886299,TVC-886299,Volkswagen,Passat,Premium,Familiale,PETROL,Essence,Thermique,175,238,2022-04-13,2022,53890,1,1,false,false,technical_code
+07b42af916a2cb7ba415fa487d2abfb0,TVC-402324,TVC-402324,Hyundai,Ioniq 5,Confort,SUV,ELECTRIC,Électrique,Électrique,165,224,2021-01-01,2021,51890,2,2,true,false,technical_code
+0825ce4c190d294af55eb867090c0dda,TVC-694815,TVC-694815,Fiat,600,Confort,SUV,HYBRID,Hybride,Hybride,135,184,2023-09-01,2023,39390,2,2,true,false,technical_code
+0862bd0a05b14ca0f82802de2c9ce991,TVC-676443,TVC-676443,Citroën,C5 Aircross,Confort,SUV,PETROL,Essence,Thermique,130,177,2022-07-01,2022,35890,2,2,true,false,technical_code
+086ce536c0d9cd456bad58fbf4ffe195,TVC-313386,TVC-313386,Fiat,500,Base,Citadine,ELECTRIC,Électrique,Électrique,80,109,2025-02-01,2025,24090,1,1,false,false,technical_code
+087785d90756d8634b0bde5171e1d534,TVC-731172,TVC-731172,Kia,Ceed,Premium,Compacte,PLUGIN_HYBRID,Hybride rechargeable,Hybride,185,252,2022-08-01,2022,45790,2,2,true,false,technical_code
+08b0bf382e737a1c0382728f3f6b03f6,TVC-673318,TVC-673318,Fiat,500,Confort,Citadine,PETROL,Essence,Thermique,95,129,2025-02-01,2025,18290,2,2,true,false,technical_code
+08f480bf430387555799458ae70789d0,TVC-123283,TVC-123283,MG,HS,Base,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,170,231,2022-02-01,2022,40790,2,2,true,false,technical_code
+092ea133c611de98877fb5614df52b4a,TVC-726717,TVC-726717,Volkswagen,T-Roc,Base,SUV,PETROL,Essence,Thermique,110,150,2019-06-01,2019,33490,2,2,true,false,technical_code
+098b5664eab40fb20ce3244120a9ddab,TVC-702693,TVC-702693,Kia,Sportage,Premium,SUV,DIESEL,Diesel,Thermique,136,185,2019-09-01,2019,40990,1,1,false,false,technical_code
+09fc820287f5e518060fb2c52a88edeb,KEY|PEUGEOT|2008|CONFORT|2020|PETROL,,Peugeot,2008,Confort,SUV,PETROL,Essence,Thermique,125,170,2020-02-01,2020,,1,1,false,false,composite_key_no_code
+0a0c7423850f8d9d0843497d0a608709,TVC-065101,TVC-065101,BMW,X1,Premium,SUV,DIESEL,Diesel,Thermique,141,192,2022-09-01,2022,67290,2,2,true,false,technical_code
+0ac732e951d09855bdb5a9d44065d21c,TVC-348818,TVC-348818,Toyota,Corolla,Base,Compacte,HYBRID,Hybride,Hybride,108,147,2022-09-01,2022,31690,2,2,true,false,technical_code
+0b1008980d72d70a31fd4290d83d8e65,TVC-083752,TVC-083752,Kia,Sportage,Premium,SUV,DIESEL,Diesel,Thermique,141,192,2022-02-01,2022,45490,2,2,true,false,technical_code
+0b40460951fb09522a1099a64da9eefb,TVC-146517,TVC-146517,MG,ZS,Base,SUV,PETROL,Essence,Thermique,120,163,2025-09-01,2025,33490,2,2,true,false,technical_code
+0b546ebf349e437dded8ae025005d351,TVC-596115,TVC-596115,Kia,Ceed,Confort,Compacte,PETROL,Essence,Thermique,111,151,2019-06-01,2019,26990,2,2,true,false,technical_code
+0b75c5b9c4ae60e30a3422029537af8b,TVC-734663,TVC-734663,Peugeot,308,Premium,Compacte,ELECTRIC,Électrique,Électrique,150,204,2021-03-01,2021,49990,2,2,true,false,technical_code
+0baf3e24787451fb4a1674080686ee1e,TVC-224480,TVC-224480,Kia,Niro,Base,SUV,HYBRID,Hybride,Hybride,120,163,2019-07-01,2019,33990,1,1,false,false,technical_code
+0c1726ae771b5ce505e7c7100c557718,TVC-441858,TVC-441858,Mercedes-Benz,GLA,Base,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,170,231,2023-09-01,2023,71990,1,1,false,false,technical_code
+0c5fb79823c889cda290125c02f62c8f,TVC-613898,TVC-613898,MG,ZS,Premium,SUV,HYBRID,Hybride,Hybride,165,224,2022-03-01,2022,42290,2,2,true,false,composite_key
+0c6371cbfbe6a41e42a678efa32a6b10,TVC-210874,TVC-210874,BMW,3 Series,Premium,Familiale,DIESEL,Diesel,Thermique,160,218,2025-02-25,2025,86590,1,1,false,false,technical_code
+0c6d39b5d98d6a0b9a5d116e8681ae59,TVC-674914,TVC-674914,Toyota,RAV4,Confort,SUV,HYBRID,Hybride,Hybride,135,184,2019-09-01,2019,38990,2,2,true,false,technical_code
+0cb98cd2d96d848e6276117769c577e7,TVC-502587,TVC-502587,Volkswagen,ID.4,Premium,SUV,ELECTRIC,Électrique,Électrique,195,265,2024-09-01,2024,72090,2,2,true,false,technical_code
+0d041f83b50eca2926435b10e1d46e6e,TVC-467066,TVC-467066,Kia,Ceed,Base,Compacte,PLUGIN_HYBRID,Hybride rechargeable,Hybride,150,204,2025-03-01,2025,40690,2,2,true,false,technical_code
+0d88f137ed519a3d49cf8383475e0e79,TVC-553318,TVC-553318,Mercedes-Benz,A-Class,Premium,Compacte,PETROL,Essence,Thermique,136,185,2019-03-01,2019,46890,1,1,false,false,technical_code
+0d9255685751ba6f0d8f3911f27eafd6,TVC-112552,TVC-112552,Citroën,C5 Aircross,Base,SUV,DIESEL,Diesel,Thermique,106,144,2025-05-01,2025,39090,2,2,true,false,technical_code
+0df644a174f9e325928e05319eb989f2,TVC-636288,TVC-636288,Citroën,C5 Aircross,Base,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,170,231,2022-07-01,2022,44090,2,2,true,false,technical_code
+0e3f26ae729d48e05419c7edc38c222a,TVC-041992,TVC-041992,BMW,3 Series,Premium,Familiale,PLUGIN_HYBRID,Hybride rechargeable,Hybride,215,292,2025-02-01,2025,108290,2,2,true,false,technical_code
+0ecb5eb46873c49728f392d786f27e73,TVC-679562,TVC-679562,Renault,Captur,Confort,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,180,245,2020-04-01,2020,47590,1,1,false,false,technical_code
+0ed02f07da91094d16f3e8a7afe6529f,TVC-240344,TVC-240344,Dacia,Spring,Base,Citadine,ELECTRIC,Électrique,Électrique,75,102,2024-02-01,2024,18090,1,1,false,false,technical_code
+0f188490aa1d8dd26e625ff9f7204b24,KEY|RENAULT|CLIO|PREMIUM|2019|PETROL,,Renault,Clio,Premium,Citadine,PETROL,Essence,Thermique,110,150,2019-03-01,2019,18790,2,2,true,false,composite_key_no_code
+0fed81045128204f45519fa79734c8b7,TVC-065627,TVC-065627,Fiat,500,Base,Citadine,HYBRID,Hybride,Hybride,95,129,2025-02-01,2025,18590,2,2,true,false,technical_code
+1028890e643791c563fc55600cf2f44e,TVC-250125,TVC-250125,Renault,Captur,Base,SUV,PETROL,Essence,Thermique,110,150,2020-04-01,2020,32090,2,2,true,false,technical_code
+106e1bc4ae9d3ab9298baae5f73c8a2a,TVC-772334,TVC-772334,Mercedes-Benz,A-Class,Premium,Compacte,PETROL,Essence,Thermique,146,199,2025-03-01,2025,57590,1,1,false,false,technical_code
+107bed33acdc432be49b8cba9f6292f7,TVC-836284,TVC-836284,Renault,Captur,Confort,SUV,HYBRID,Hybride,Hybride,140,190,2023-05-01,2023,43790,2,2,true,false,technical_code
+107c49180c014725c0ead92c3db6e139,TVC-430238,TVC-430238,Kia,Sportage,Confort,SUV,PETROL,Essence,Thermique,130,177,2022-02-01,2022,37090,2,2,true,false,composite_key
+10bfce02f495d8376a9f45187a75d740,TVC-127615,TVC-127615,Peugeot,2008,Confort,SUV,DIESEL,Diesel,Thermique,116,158,2023-03-01,2023,43490,2,2,true,false,technical_code
+10d5f77e8cb529e4c4cc4623f7fd1be5,TVC-257609,TVC-257609,Dacia,Duster,Premium,SUV,DIESEL,Diesel,Thermique,141,192,2022-01-01,2022,32490,1,1,false,false,technical_code
+10f68d37cb20430840541a73b5935f2b,TVC-707977,TVC-707977,Fiat,500,Confort,Citadine,ELECTRIC,Électrique,Électrique,95,129,2025-02-01,2025,26490,2,2,true,false,technical_code
+1106feb93df54634d02643153a96ab0c,TVC-705749,TVC-705749,Citroën,C5 Aircross,Base,SUV,PETROL,Essence,Thermique,120,163,2025-05-01,2025,36190,1,1,false,false,technical_code
+113ecd0aa7f25aca04a134a1865d90ea,TVC-494094,TVC-494094,Dacia,Sandero,Base,Citadine,PETROL,Essence,Thermique,80,109,2025-06-01,2025,12890,2,2,true,false,technical_code
+1164bceed0bb690d18e25a159359fedd,TVC-675230,TVC-675230,Kia,Sportage,Base,SUV,DIESEL,Diesel,Thermique,101,137,2022-02-01,2022,36390,1,1,false,false,technical_code
+12020c4758950ff701a22915c0e3b9a8,TVC-690647,TVC-690647,Toyota,C-HR,Base,SUV,HYBRID,Hybride,Hybride,120,163,2019-06-01,2019,35390,1,1,false,false,technical_code
+12053e7b6c8e8065f8e23197422103be,TVC-523864,TVC-523864,Volkswagen,Golf,Premium,Compacte,DIESEL,Diesel,Thermique,141,192,2022-02-01,2022,40390,1,1,false,false,technical_code
+120a0716da413901e28175554e85f579,TVC-489675,TVC-489675,BMW,X1,Premium,SUV,PETROL,Essence,Thermique,150,204,2019-06-01,2019,56190,2,2,true,false,technical_code
+1292d642def4f9297377950a434f5d6f,TVC-088770,TVC-088770,Fiat,Tipo,Base,Compacte,PETROL,Essence,Thermique,101,137,2022-06-01,2022,24890,2,2,true,false,technical_code
+1297b454034efa763cbd9491a9bcca42,TVC-718093,TVC-718093,Citroën,C3,Premium,Citadine,DIESEL,Diesel,Thermique,120,163,2025-02-01,2025,23590,2,2,true,false,technical_code
+12cabd7f6a069083d2f8e3e1fe0a0f19,TVC-296310,TVC-296310,BMW,1 Series,Confort,Compacte,PETROL,Essence,Thermique,121,165,2025-07-01,2025,48990,2,2,true,false,technical_code
+1345cfcb44875098598733f36ae78c62,TVC-153060,TVC-153060,Kia,Sportage,Confort,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,185,252,2022-02-01,2022,49990,2,2,true,false,technical_code
+13a77b5aa647a600f3143f247f01e5a4,TVC-720788,TVC-720788,Peugeot,208,Confort,Citadine,ELECTRIC,Électrique,Électrique,95,129,2025-01-01,2025,30290,2,2,true,false,technical_code
+13bc55325a0269b81541a305b2814a9a,TVC-080486,TVC-080486,Citroën,C5 AIRCROSS,Base,SUV,PETROL,Essence,Thermique,110,150,2019-02-22,2019,29390,1,1,false,false,technical_code
+14477ab9308c5ba936c601b81b65dc39,TVC-308937,TVC-308937,Volkswagen,Passat,Premium,Familiale,DIESEL,Diesel,Thermique,155,211,2022-04-01,2022,58190,2,2,true,true,technical_code
+1450497084eb842288b31fc5fbb43ce2,TVC-647160,TVC-647160,Volkswagen,Tiguan,Confort,SUV,DIESEL,Diesel,Thermique,121,165,2025-06-01,2025,48890,1,1,false,false,technical_code
+146d50737f2ae70295d8200f66833ad7,TVC-631399,TVC-631399,Volkswagen,Golf,Base,Compacte,PETROL,Essence,Thermique,96,131,2019-07-01,2019,26990,2,2,true,false,technical_code
+147c9db94b5df99e2a2972e8a73a7710,TVC-110185,TVC-110185,Citroën,C5 Aircross,Confort,SUV,DIESEL,Diesel,Thermique,111,151,2019-02-01,2019,34990,2,2,true,false,technical_code
+155abd76f5aeed4546ab935a73b9bc86,TVC-398768,TVC-398768,BMW,X1,Confort,SUV,PETROL,Essence,Thermique,135,184,2025-03-01,2025,60790,2,2,true,false,technical_code
+157e2613825cac63c4769af653e157c7,TVC-224535,TVC-224535,Dacia,Jogger,Base,Familiale,HYBRID,Hybride,Hybride,135,184,2022-05-01,2022,31290,2,2,true,false,technical_code
+15931b00cb14a98acb31a8f1fed016da,KEY|TOYOTA|RAV4|CONFORT|2022|PLUGIN_HYBRID,,Toyota,RAV4,Confort,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,185,252,2022-04-01,2022,52090,2,2,true,false,composite_key_no_code
+1593e3645d032fca4b3907e6e8c5c532,TVC-466700,TVC-466700,Kia,EV6,Base,SUV,ELECTRIC,Électrique,Électrique,150,204,2021-07-01,2021,47190,1,1,false,false,technical_code
+15d2f5547fdc25d3f5bf27e857542b06,TVC-343783,TVC-343783,Citroën,C4,Confort,Compacte,ELECTRIC,Électrique,Électrique,125,170,2021-06-01,2021,40590,2,2,true,false,technical_code
+1602784441c663d95578be4189fe492a,TVC-688242,TVC-688242,Renault,Scenic E-Tech,Base,SUV,ELECTRIC,Électrique,Électrique,150,204,2024-07-01,2024,53390,1,1,false,false,technical_code
+16186e66320140ad624c9fad71d5d9e9,TVC-859121,TVC-859121,Peugeot,208,Premium,Citadine,PETROL,Essence,Thermique,110,150,2019-02-24,2019,19290,1,1,false,false,technical_code
+1639f7170da75a9a67618ccf8de474ec,TVC-479842,TVC-479842,Toyota,C-HR,Premium,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,210,286,2022-02-01,2022,59190,2,2,true,false,technical_code
+169b265ccc68df558eac69df9dcd68e4,TVC-334729,TVC-334729,Dacia,Duster,Confort,SUV,DIESEL,Diesel,Thermique,116,158,2022-01-01,2022,28590,1,1,false,false,technical_code
+16e7a04ed8422536c45b9ece4087ec80,TVC-185083,TVC-185083,MG,ZS,Confort,SUV,HYBRID,Hybride,Hybride,135,184,2019-04-01,2019,33590,2,2,true,false,technical_code
+17675e944f9027e0d1d33afa0de1ebe6,TVC-045106,TVC-045106,Peugeot,2008,Base,SUV,ELECTRIC,Électrique,Électrique,155,211,2023-03-01,2023,53090,1,1,false,false,technical_code
+1768e78c76f7597424a1cd0275fe0583,TVC-658861,TVC-658861,Peugeot,208,Base,Citadine,ELECTRIC,Électrique,Électrique,80,109,2025-01-01,2025,27490,2,2,true,false,technical_code
+17777219679b146734a96455dbcd151f,TVC-704471,TVC-704471,Kia,Ceed,Confort,Compacte,PETROL,Essence,Thermique,116,158,2022-08-01,2022,29890,1,1,false,false,technical_code
+17959c6bda57af9cf8878f60c8cbf6da,TVC-113059,TVC-113059,Citroën,C5 Aircross,Premium,SUV,PETROL,Essence,Thermique,160,218,2025-05-01,2025,45290,2,2,true,false,technical_code
+17d54c7b6ed307c181c045e11aa6f4bd,TVC-867241,TVC-867241,Dacia,Duster,Premium,SUV,HYBRID,Hybride,Hybride,160,218,2019-08-01,2019,30390,2,2,true,false,technical_code
+18772459d10bed52e5b33e46d3ecdf70,TVC-246031,TVC-246031,MG,MG4,Base,Compacte,ELECTRIC,Électrique,Électrique,115,156,2025-02-01,2025,39190,2,2,true,false,technical_code
+18d2547bda8080007e83d04e894a058a,TVC-736201,TVC-736201,MG,MG4,Base,Compacte,ELECTRIC,Électrique,Électrique,110,150,2022-04-01,2022,35390,2,2,true,false,technical_code
+19be5c4bb90031b0d093f252032a8bd5,KEY|BMW|X1|CONFORT|2022|PLUGIN_HYBRID,,BMW,X1,Confort,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,185,252,2022-09-01,2022,73990,1,1,false,false,composite_key_no_code
+19d5a3288e586cd38268c5a946166bc8,TVC-270121,TVC-270121,Kia,Niro,Premium,SUV,HYBRID,Hybride,Hybride,160,218,2019-07-01,2019,42490,2,2,true,false,technical_code
+1a3939434dec6dca18c88d998bc3e3b2,TVC-199174,TVC-199174,Fiat,Tipo,Confort,Compacte,PETROL,Essence,Thermique,111,151,2019-03-01,2019,24790,2,2,true,false,technical_code
+1a46690a358127782f9cda00c55fbae1,TVC-315418,TVC-315418,Hyundai,Tucson,Base,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,170,231,2024-02-01,2024,48690,2,2,true,false,technical_code
+1a6ea7b40ac13c312c4f07320dc4a0fc,TVC-334359,TVC-334359,Renault,Clio,Premium,Citadine,DIESEL,Diesel,Thermique,115,156,2022-02-01,2022,22490,1,1,false,false,technical_code
+1a7d3b4ea1d3e00cb4a9b5840259c7e6,TVC-457243,TVC-457243,Renault,Clio,Base,Citadine,HYBRID,Hybride,Hybride,95,129,2025-09-01,2025,20690,2,2,true,false,technical_code
+1aab93de3d414c6c9f811e7b0e38f562,TVC-207564,TVC-207564,Kia,Niro,Confort,SUV,HYBRID,Hybride,Hybride,140,190,2022-07-01,2022,41490,2,2,true,false,technical_code
+1ac37a2233cb93f65b1f8b9495bf3fd7,TVC-019103,TVC-019103,Dacia,Duster,Premium,SUV,HYBRID,Hybride,Hybride,165,224,2022-01-01,2022,33690,1,1,false,false,technical_code
+1b5e4fbde7383f99c7aebbc264fff6bf,TVC-161867,TVC-161867,Toyota,Yaris,Confort,Citadine,HYBRID,Hybride,Hybride,100,136,2020-03-01,2020,19490,1,1,false,false,technical_code
+1b6a2c3c7a446f04b29904171fc03029,TVC-629631,TVC-629631,Fiat,500,Premium,Citadine,ELECTRIC,Électrique,Électrique,120,163,2025-02-01,2025,30090,2,2,true,false,technical_code
+1b8a1430105bdfa3b39008103afffaaf,TVC-009396,TVC-009396,Hyundai,Kona,Base,SUV,PETROL,Essence,Thermique,115,156,2022-03-01,2022,33690,2,2,true,false,technical_code
+1b95993eec368c2f9c3a8b6cce163645,TVC-622939,TVC-622939,Renault,Captur,Premium,SUV,PETROL,Essence,Thermique,150,204,2020-04-01,2020,40090,2,2,true,false,technical_code
+1bc5856c5c7069fe97362f6ae0808a39,TVC-375933,TVC-375933,Volkswagen,Passat,Premium,Familiale,PLUGIN_HYBRID,Hybride rechargeable,Hybride,205,279,2019-07-01,2019,65590,2,2,true,false,technical_code
+1c72e5ef3bd1ac61bd653e8c1046a5fe,TVC-055939,TVC-055939,Dacia,Sandero,CONFORT,Citadine,PETROL,Essence,Thermique,90,122,2023-03-15,2023,12790,1,1,false,false,technical_code
+1c7e92840f3abe55b611893326a7be2f,TVC-724929,TVC-724929,Citroën,C5 Aircross,Confort,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,190,258,2025-05-01,2025,53790,2,2,true,false,technical_code
+1c95881cb820e8ddf60c647ca2e28995,TVC-098780,TVC-098780,BMW,3 Series,Base,Familiale,DIESEL,Diesel,Thermique,120,163,2025-02-01,2025,69290,2,2,true,false,technical_code
+1ce6d6faf7cb731f3b95842b7cf5b786,TVC-713268,TVC-713268,Fiat,Panda,Confort,Citadine,PETROL,Essence,Thermique,85,116,2019-04-01,2019,14890,2,2,true,false,technical_code
+1d540d1c2147a77c5b07c6ff080fead1,TVC-823255,TVC-823255,Peugeot,208,Base,Citadine,ELECTRIC,Électrique,Électrique,70,95,2019-02-01,2019,22390,2,2,true,false,technical_code
+1d67f61fe56ab245846ff34f8d9f785c,TVC-075300,TVC-075300,Kia,Ceed,Confort,Compacte,PLUGIN_HYBRID,Hybride rechargeable,Hybride,155,211,2019-06-01,2019,36390,2,2,true,false,technical_code
+1e5b9cc230f09e80c5e2a0f2ca97a333,TVC-200002,TVC-200002,Volkswagen,Passat,Confort,Familiale,PETROL,Essence,Thermique,145,197,2019-07-01,2019,42790,2,2,true,false,technical_code
+1e65a05ae10dbfb89f9599e50a8bd649,TVC-581065,TVC-581065,Toyota,C-HR,Confort,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,185,252,2022-02-01,2022,52090,1,1,false,false,technical_code
+1ea0cf7925c5b021a4bb88d5b58365f9,TVC-840792,TVC-840792,Hyundai,Tucson,Confort,SUV,HYBRID,Hybride,Hybride,135,184,2021-08-01,2021,40090,2,2,true,false,technical_code
+1f2e125a820d97db9d2225274d06d91b,TVC-762966,TVC-762966,Mercedes-Benz,EQA,Base,SUV,ELECTRIC,Électrique,Électrique,155,211,2024-02-01,2024,80090,2,2,true,false,technical_code
+2000b8c3ca669f204ed7c2a8b451e760,TVC-353687,TVC-353687,MG,HS,Confort,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,185,252,2022-02-01,2022,44890,2,2,true,false,technical_code
+20757fdee19838edc8271379aeafd5b7,TVC-521743,TVC-521743,Citroën,C5 Aircross,CONFORT,SUV,PETROL,Essence,Thermique,135,184,2025-05-17,2025,39790,1,1,false,false,technical_code
+20d02b97ac0bed59d2874c3b4667b874,TVC-231439,TVC-231439,Volkswagen,Passat,Base,Familiale,PLUGIN_HYBRID,Hybride rechargeable,Hybride,170,231,2022-04-01,2022,58190,2,2,true,false,technical_code
+21385f4d01bb5ceec578dcd2a62a0a97,TVC-705747,TVC-705747,Renault,Austral,Confort,SUV,HYBRID,Hybride,Hybride,140,190,2025-09-01,2025,46890,2,2,true,false,technical_code
+21655c443535dc3cdeddbfdb6e5501f8,TVC-602076,TVC-602076,BMW,X1,Premium,SUV,PETROL,Essence,Thermique,160,218,2025-03-01,2025,69090,1,1,false,false,technical_code
+2183266300bf55043a33a3d72d53c0b7,TVC-549344,TVC-549344,Peugeot,508,Premium,Familiale,PETROL,Essence,Thermique,170,231,2019-05-01,2019,46390,2,2,true,false,technical_code
+218c7f575302b9f80f965cb2f95500db,TVC-268342,TVC-268342,Peugeot,208,Confort,Citadine,PETROL,Essence,Thermique,95,129,2025-01-01,2025,20890,3,2,true,true,technical_code
+223001ec271e9bbcc1f50b3ebf7d8ca8,TVC-422398,TVC-422398,Volkswagen,Tiguan,Base,SUV,PETROL,Essence,Thermique,120,163,2025-06-01,2025,41190,1,1,false,false,technical_code
+225faca1ba02d241178984cd447ffefd,TVC-898333,TVC-898333,MG,MG4,Premium,Compacte,ELECTRIC,Électrique,Électrique,155,211,2025-02-01,2025,48990,2,2,true,false,technical_code
+22eaff5bd13b75179345a857d8c1ae2b,TVC-505644,TVC-505644,MG,ZS,Confort,SUV,ELECTRIC,Électrique,Électrique,175,238,2025-09-01,2025,53490,2,2,true,false,technical_code
+22eb62d320947b42f3b2af32adb40b3b,TVC-516766,TVC-516766,Kia,Sportage,Confort,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,190,258,2025-09-19,2025,55490,1,1,false,false,technical_code
+233870ef129fad161749dabb82915a22,TVC-121941,TVC-121941,Tesla,Model Y,Premium,SUV,ELECTRIC,Électrique,Électrique,190,258,2021-06-01,2021,69190,2,2,true,false,technical_code
+23882576f33c1193cc477a662037258b,TVC-700157,TVC-700157,Kia,Ceed,Premium,Compacte,PETROL,Essence,Thermique,146,199,2025-03-01,2025,37590,2,2,true,false,technical_code
+23a0917c98bc850af68f2a691877a723,TVC-004420,TVC-004420,Volkswagen,Golf,Confort,Compacte,PETROL,Essence,Thermique,111,151,2019-07-01,2019,29690,2,2,true,false,technical_code
+23d51485ca2e553b6751cf0d7f64e980,TVC-561137,TVC-561137,BMW,3 Series,Base,Familiale,DIESEL,Diesel,Thermique,115,156,2022-06-01,2022,62490,2,2,true,false,technical_code
+23e3b9809ff4acd97dc3a629143b9b18,TVC-036453,TVC-036453,Kia,Picanto,Confort,Citadine,PETROL,Essence,Thermique,95,129,2025-04-01,2025,19890,1,1,false,false,technical_code
+240cb3cbad6709f81e4a8b8ec0628ef3,TVC-779297,TVC-779297,Mercedes-Benz,C-Class,Confort,Familiale,PLUGIN_HYBRID,Hybride rechargeable,Hybride,185,252,2022-09-01,2022,88890,2,2,true,false,technical_code
+244881ed878bc4cd9a72703ad0219794,KEY|FIAT|PANDA|CONFORT|2022|HYBRID,,Fiat,Panda,Confort,Citadine,HYBRID,Hybride,Hybride,105,143,2022-07-01,2022,18390,2,2,true,false,composite_key_no_code
+2453db4ac93b59c918c940ae41daf469,TVC-807207,TVC-807207,Dacia,Duster,Confort,SUV,DIESEL,Diesel,Thermique,121,165,2025-08-01,2025,31690,2,2,true,false,technical_code
+2471bdc7a2be561dbae1c87f1fcb2048,TVC-742945,TVC-742945,Fiat,Panda,Premium,Citadine,HYBRID,Hybride,Hybride,135,184,2025-05-01,2025,23190,2,2,true,false,technical_code
+24b4a9eeae3a171252718bf06255782b,TVC-315550,TVC-315550,Kia,Sportage,Premium,SUV,PETROL,Essence,Thermique,155,211,2022-02-01,2022,42090,2,2,true,false,technical_code
+25a3020acb37d9b3ace26f43b1b7a3e7,TVC-796435,TVC-796435,MG,MG4,Confort,Compacte,ELECTRIC,Électrique,Électrique,130,177,2025-02-01,2025,43090,2,2,true,false,technical_code
+25fd96d782f0bbd0990b3195169d07f6,TVC-652483,TVC-652483,Fiat,500,Base,Citadine,PETROL,Essence,Thermique,80,109,2025-02-01,2025,16590,1,1,false,false,technical_code
+265b4e27f25e4f939f8aa264e7bc9cb0,TVC-680915,TVC-680915,Dacia,Duster,Base,SUV,HYBRID,Hybride,Hybride,130,177,2025-08-01,2025,29890,2,2,true,true,technical_code
+26686fb979ecb60e589a49957b9296a2,TVC-469607,TVC-469607,Toyota,C-HR,Premium,SUV,HYBRID,Hybride,Hybride,165,224,2022-02-01,2022,49090,2,2,true,false,technical_code
+2670a700f57b8551219747e1dcfe52c3,TVC-405153,TVC-405153,Peugeot,3008,Premium,SUV,ELECTRIC,Électrique,Électrique,190,258,2020-06-01,2020,59890,2,2,true,false,technical_code
+267de93907c40c9727a09b0716c54c30,TVC-827219,TVC-827219,Volkswagen,Polo,Premium,Citadine,PETROL,Essence,Thermique,110,150,2019-03-01,2019,20290,2,2,true,false,technical_code
+269bbc3bea19b51c219b5cea63612990,TVC-209284,TVC-209284,Toyota,Yaris,Premium,Citadine,HYBRID,Hybride,Hybride,125,170,2020-03-01,2020,22190,2,2,true,false,technical_code
+26aba4b79c6c70d07964172a85e54eee,TVC-114128,TVC-114128,Kia,Sportage,Confort,SUV,PETROL,Essence,Thermique,125,170,2019-09-01,2019,33390,2,2,true,false,technical_code
+26d2f5a5d6f1f50a620243c122354abc,KEY|DACIA|DUSTER|PREMIUM|2025|HYBRID,,Dacia,Duster,Premium,SUV,HYBRID,Hybride,Hybride,170,231,2025-08-17,2025,37290,1,1,false,false,composite_key_no_code
+272937cc9e44a58f3d23c8c9111857c8,TVC-617914,TVC-617914,Citroën,C3,Base,Citadine,DIESEL,Diesel,Thermique,70,95,2019-02-01,2019,15390,2,2,true,false,technical_code
+275f88756914a069b76e3d2027c2b179,TVC-210044,TVC-210044,Dacia,Duster,Confort,SUV,PETROL,Essence,Thermique,130,177,2022-01-01,2022,26490,2,2,true,false,technical_code
+276468b66b0a9cd70c6b25a7fde28cfd,TVC-731643,TVC-731643,Hyundai,i20,Base,Citadine,HYBRID,Hybride,Hybride,85,116,2020-01-01,2020,16990,2,2,true,false,technical_code
+27caad2b7e106fc996b7b4495d36a92e,TVC-515537,TVC-515537,Peugeot,208,Premium,Citadine,PETROL,Essence,Thermique,115,156,2022-03-01,2022,21390,2,2,true,false,technical_code
+27f64a1a0338346a0340fa9e0a2aacbd,TVC-474025,TVC-474025,Toyota,Yaris,Premium,Citadine,PETROL,Essence,Thermique,115,156,2023-04-01,2023,21890,2,2,true,false,technical_code
+27f82085a2c7e256c25386c3bce691af,KEY|BMW|X1|BASE|2019|PETROL,,BMW,X1,Base,SUV,PETROL,Essence,Thermique,110,150,2019-06-01,2019,44990,1,1,false,false,composite_key_no_code
+280287e7209b1fac0f90e4ca94a2b2c9,TVC-806257,TVC-806257,Mercedes-Benz,A-Class,Base,Compacte,PETROL,Essence,Thermique,96,131,2019-03-01,2019,37490,2,2,true,false,technical_code
+291f1dce3c07e1defd14cd4ebea4e631,TVC-588674,TVC-588674,BMW,1 Series,Base,Compacte,PETROL,Essence,Thermique,96,131,2019-08-01,2019,36190,1,1,false,false,technical_code
+29a5342c1f13de97e8c2bcfa61e2a919,TVC-680697,TVC-680697,Volkswagen,Tiguan,Confort,SUV,PETROL,Essence,Thermique,125,170,2019-02-01,2019,36790,2,2,true,false,technical_code
+29b8e485b4d7ec1e2705571595a21e6a,TVC-458475,TVC-458475,Mercedes-Benz,C-Class,Premium,Familiale,PLUGIN_HYBRID,Hybride rechargeable,Hybride,210,286,2022-09-01,2022,100990,1,1,false,false,technical_code
+2a84fcb7539b3400a899fc1d26d74fac,TVC-174238,TVC-174238,BMW,X1,Base,SUV,PETROL,Essence,Thermique,120,163,2025-03-01,2025,55290,2,2,true,false,technical_code
+2b301a9678b30cb3a85acfce0bd42ac1,TVC-083132,TVC-083132,Hyundai,Kona,Premium,SUV,PETROL,Essence,Thermique,155,211,2022-03-01,2022,42090,1,1,false,false,technical_code
+2b950efb8ffb1250135d78a26ffd5128,TVC-416027,TVC-416027,Mercedes-Benz,C-Class,Base,Familiale,DIESEL,Diesel,Thermique,115,156,2022-09-01,2022,64690,1,1,false,false,technical_code
+2bc4cea3fa4d6e54c4a9a194b0cd936b,TVC-651280,TVC-651280,Volkswagen,T-Roc,Premium,SUV,PETROL,Essence,Thermique,155,211,2022-09-01,2022,46390,2,2,true,false,technical_code
+2bd02ae0ed59b046ecee3ac1fe27eabd,TVC-013292,TVC-013292,MG,HS,Premium,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,210,286,2022-02-01,2022,50990,2,2,true,false,technical_code
+2bd38a4f948488e8d5915ad279271193,TVC-241171,TVC-241171,MG,ZS,Base,SUV,ELECTRIC,Électrique,Électrique,160,218,2025-09-01,2025,48590,2,2,true,false,technical_code
+2bd55cd24564a6860a321ac32fd3a47c,TVC-388812,TVC-388812,Volkswagen,Tiguan,Confort,SUV,DIESEL,Diesel,Thermique,111,151,2019-02-01,2019,39790,2,2,true,false,composite_key
+2bf160a94b4ac4c07da16d94c427c0f4,TVC-221429,TVC-221429,Hyundai,Tucson,Premium,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,205,279,2021-08-01,2021,54890,2,2,true,false,technical_code
+2c236fd6a07cee310f9f8f382a0d48bb,TVC-227832,TVC-227832,Toyota,C-HR,Premium,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,215,292,2025-04-01,2025,65590,2,2,true,false,technical_code
+2c59c62ed05b1fd76a33f45225a2b1e5,TVC-837472,TVC-837472,BMW,iX1,Base,SUV,ELECTRIC,Électrique,Électrique,150,204,2023-07-01,2023,74790,1,1,false,false,technical_code
+2c95095b008e1da79c00953cff498d9b,TVC-253320,TVC-253320,Mercedes-Benz,C-Class,Confort,Familiale,PETROL,Essence,Thermique,155,211,2025-05-01,2025,72990,2,2,true,false,technical_code
+2ca5f928ac6ce281232bbcd7fca6cd25,TVC-026083,TVC-026083,Renault,Clio,Base,Citadine,PETROL,Essence,Thermique,75,102,2022-02-01,2022,,1,1,false,false,technical_code
+2d041096ec8987cd079ba0468795dd47,TVC-534311,TVC-534311,Mercedes-Benz,C-Class,BASE,Familiale,PETROL,Essence,Thermique,140,190,2025-05-15,2025,66390,1,1,false,false,technical_code
+2d2f53eb41a1cf7ab3d7ae91da144f70,TVC-186144,TVC-186144,Peugeot,308,Base,Compacte,ELECTRIC,Électrique,Électrique,110,150,2021-03-01,2021,52990,3,2,true,true,technical_code
+2d46de8c42157e445eced202d2f5e8bf,TVC-645571,TVC-645571,Fiat,Tipo,Confort,Compacte,DIESEL,Diesel,Thermique,116,158,2022-06-01,2022,29590,2,2,true,false,technical_code
+2d4f53d0847d8c83d8c2648494915480,TVC-396810,TVC-396810,Renault,Austral,Base,SUV,HYBRID,Hybride,Hybride,125,170,2025-09-01,2025,42690,1,1,false,false,technical_code
+2d6c7bb7645bf2ff5445ff908a5bf27d,TVC-361526,TVC-361526,Kia,Niro,Confort,SUV,HYBRID,Hybride,Hybride,145,197,2025-07-01,2025,45990,2,2,true,true,technical_code
+2d87b48e29ea002febbb3b9fa0ff5f5f,TVC-211723,TVC-211723,MG,HS,Premium,SUV,PETROL,Essence,Thermique,155,211,2022-02-01,2022,37790,1,1,false,false,technical_code
+2e19b5f10529a6d6f378b07efb6c47d0,TVC-426571,TVC-426571,MG,ZS,Base,SUV,PETROL,Essence,Thermique,110,150,2019-04-01,2019,27290,3,2,true,false,technical_code
+2e2c1e72a3691aa5420e88083abd280a,TVC-821493,TVC-821493,Citroën,C5 Aircross,Premium,SUV,DIESEL,Diesel,Thermique,146,199,2025-05-01,2025,48890,2,2,true,false,technical_code
+2e52b4ed5019038032800f87feab9685,TVC-840612,TVC-840612,Renault,Captur,Premium,SUV,HYBRID,Hybride,Hybride,160,218,2020-04-01,2020,44890,1,1,false,false,technical_code
+2e58246a1545ab7a27162d12ee7f133d,TVC-476045,TVC-476045,Hyundai,Kona,Premium,SUV,HYBRID,Hybride,Hybride,170,231,2025-07-01,2025,52290,1,1,false,false,technical_code
+2f04deb1ff0ae4eb606293cf14229bac,TVC-820400,TVC-820400,BMW,i4,Premium,Familiale,ELECTRIC,Électrique,Électrique,245,333,2026-01-08,2026,116290,1,1,false,false,technical_code
+2f199fd3773c87e710a72885f2798703,TVC-893397,TVC-893397,Kia,Sportage,Base,SUV,DIESEL,Diesel,Thermique,96,131,2019-09-01,2019,32790,2,2,true,false,technical_code
+2f301f24c9501e5b818db4666bd75047,TVC-322679,TVC-322679,Volkswagen,T-Roc,Premium,SUV,DIESEL,Diesel,Thermique,141,192,2022-09-01,2022,50090,2,2,true,false,technical_code
+2f57d2e8a7fe4d75e95fd043c5ad86cc,TVC-838589,TVC-838589,Hyundai,Kona,Base,SUV,ELECTRIC,Électrique,Électrique,150,204,,,44090,1,1,false,false,technical_code
+2fb4649b74ecff88dbcf580c018da86b,TVC-205579,TVC-205579,Toyota,RAV4,Confort,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,180,245,2019-09-01,2019,46990,2,2,true,false,technical_code
+2fbae1afcf02d94832094814c7d52418,TVC-438703,TVC-438703,Fiat,Tipo,CONFORT,Compacte,DIESEL,Diesel,Thermique,111,151,2019-03-25,2019,26690,1,1,false,false,technical_code
+2fc9e0514d23bd95fd7616c382a6c22f,TVC-407141,TVC-407141,BMW,1 Series,Premium,Compacte,PETROL,Essence,Thermique,136,185,2019-08-01,2019,45290,2,2,true,false,technical_code
+2fe7af73f4297e7f49bf1037e59349ac,TVC-019628,TVC-019628,MG,HS,Confort,SUV,PETROL,Essence,Thermique,135,184,2025-05-01,2025,36890,1,1,false,false,technical_code
+2ff027146381e9670bee9e1f16eb5edf,TVC-487191,TVC-487191,Fiat,600,Base,SUV,ELECTRIC,Électrique,Électrique,150,204,2023-09-01,2023,46390,1,1,false,false,technical_code
+2ff0885b0f1537d699e57875238dc281,TVC-881449,TVC-881449,Volkswagen,Tiguan,Premium,SUV,DIESEL,Diesel,Thermique,136,185,2019-02-01,2019,45190,2,2,true,false,technical_code
+2ff59842834f3dfa06b6c271097d03d0,TVC-081775,TVC-081775,Citroën,C4,Premium,Compacte,ELECTRIC,Électrique,Électrique,150,204,2021-06-15,2021,,1,1,false,false,technical_code
+301aa7e8a1d5c5b66a5068c02b9a57bd,KEY|BMW|X1|CONFORT|2022|DIESEL,,BMW,X1,Confort,SUV,DIESEL,Diesel,Thermique,116,158,2022-09-14,2022,59190,1,1,false,false,composite_key_no_code
+3021ffe0399697701778de6cf8eb3c37,TVC-011947,TVC-011947,Renault,Clio,Premium,Citadine,PETROL,Essence,Thermique,120,163,2025-09-01,2025,22990,2,2,true,false,technical_code
+30738d2498f78a79f746308dc115d9c6,TVC-776102,TVC-776102,Volkswagen,Polo,Premium,Citadine,PETROL,Essence,Thermique,115,156,2022-07-01,2022,22490,2,2,true,false,technical_code
+307a3122aca19839bf948e20ce81bb7f,TVC-814324,TVC-814324,Dacia,Duster,Premium,SUV,PETROL,Essence,Thermique,150,204,2019-08-01,2019,27090,2,2,true,false,technical_code
+30cacfa51d00db0e1107dc0aff8f1267,TVC-381128,TVC-381128,Kia,Niro,Premium,SUV,ELECTRIC,Électrique,Électrique,195,265,2022-07-01,2022,61090,2,2,true,true,technical_code
+30ee60307c690393952e0f5c042a20b5,TVC-731350,TVC-731350,Fiat,500,Base,Citadine,ELECTRIC,Électrique,Électrique,70,95,2019-01-01,2019,19590,1,1,false,false,technical_code
+315ee47c19bca9cb459ea6ff25fca9d6,TVC-733955,TVC-733955,Hyundai,Tucson,Premium,SUV,DIESEL,Diesel,Thermique,136,185,2021-08-19,2021,43890,1,1,false,false,technical_code
+317e6b73642a11e6036a61e5903299e7,TVC-201277,TVC-201277,Fiat,Tipo,Premium,Compacte,DIESEL,Diesel,Thermique,141,192,2022-06-01,2022,33690,1,1,false,false,technical_code
+31d5d895d3765a669bcf6ee3be08d687,TVC-268010,TVC-268010,BMW,X1,Premium,SUV,PETROL,Essence,Thermique,155,211,2022-09-01,2022,62290,2,2,true,false,technical_code
+31d92bb47aa9d16dba22cd5c91e9a1f6,TVC-442336,TVC-442336,Mercedes-Benz,A-Class,Base,Compacte,PLUGIN_HYBRID,Hybride rechargeable,Hybride,150,204,2025-03-01,2025,62190,2,2,true,false,technical_code
+3207c241e5684a58d6885441ce2f5d0a,TVC-415977,TVC-415977,Peugeot,2008,Confort,SUV,ELECTRIC,Électrique,Électrique,165,224,2020-02-01,2020,52690,1,1,false,false,technical_code
+325031830e4f1658a0346748c406a8e3,TVC-583208,TVC-583208,Peugeot,308,Premium,Compacte,PLUGIN_HYBRID,Hybride rechargeable,Hybride,185,252,2024-09-01,2024,51590,2,2,true,false,composite_key
+32db055c73e173f5000381e433a6141c,TVC-446150,TVC-446150,Mercedes-Benz,C-Class,Premium,Familiale,PLUGIN_HYBRID,Hybride rechargeable,Hybride,205,279,2019-04-01,2019,91090,2,2,true,false,technical_code
+331738524bc49abca90e11d17553b4ef,TVC-124737,TVC-124737,Dacia,Duster,Base,SUV,DIESEL,Diesel,Thermique,101,137,2022-01-01,2022,25990,2,2,true,false,technical_code
+33c9ce8f838b6807adb4dd3b089cac79,TVC-329654,TVC-329654,Toyota,C-HR,Base,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,170,231,2022-02-01,2022,47290,2,2,true,false,technical_code
+342c7bc0dd3b0981b966e1471cc96860,TVC-734551,TVC-734551,MG,ZS,Base,SUV,ELECTRIC,Électrique,Électrique,150,204,2019-04-01,2019,39590,2,2,true,false,technical_code
+345c42ee27a670720ad425307566e12a,TVC-860597,TVC-860597,Volkswagen,Passat,Premium,Familiale,PLUGIN_HYBRID,Hybride rechargeable,Hybride,215,292,2025-03-01,2025,80690,1,1,false,false,technical_code
+3520b187ddfe9b9c6c8ca5183f965626,TVC-704715,TVC-704715,Kia,Picanto,Premium,Citadine,PETROL,Essence,Thermique,110,150,2019-03-01,2019,18390,1,1,false,false,technical_code
+35877b5cf7caeabf512fb7f3556b183d,TVC-603091,TVC-603091,Toyota,C-HR,Base,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,165,224,2019-06-01,2019,42690,2,2,true,false,technical_code
+35c6fba1537554a4bd20d6aa2eaaa808,TVC-156773,TVC-156773,Citroën,C4,Base,Compacte,ELECTRIC,Électrique,Électrique,115,156,2024-05-01,2024,40890,2,2,true,false,technical_code
+3606df8c7d4090a7efc39f1f2fe4310a,TVC-084666,TVC-084666,Dacia,Spring,Premium,Citadine,ELECTRIC,Électrique,Électrique,110,150,2021-07-01,2021,20390,2,2,true,false,composite_key
+3658e15a0bf2a85984c195091bcc7bd8,TVC-338873,TVC-338873,Peugeot,208,Base,Citadine,DIESEL,Diesel,Thermique,75,102,2022-03-01,2022,18490,2,2,true,false,technical_code
+3699574f4feddf349d67a20df8aeabcd,TVC-337692,TVC-337692,Mercedes-Benz,GLA,Confort,SUV,DIESEL,Diesel,Thermique,111,151,2020-09-01,2020,57190,2,2,true,false,technical_code
+36b379693aea02226af34cfa145ac2e4,TVC-748612,TVC-748612,MG,ZS,Premium,SUV,ELECTRIC,Électrique,Électrique,195,265,2022-03-01,2022,54790,1,1,false,false,technical_code
+3718e86d69750795a857cf8cf68c2e2c,TVC-042253,TVC-042253,Dacia,Spring,Premium,Citadine,ELECTRIC,Électrique,Électrique,115,156,2024-02-01,2024,22590,2,2,true,false,technical_code
+3724610adbae12b98a96e1bc4934ecc3,TVC-267130,TVC-267130,BMW,X1,Base,SUV,PETROL,Essence,Thermique,115,156,2022-09-01,2022,49790,1,1,false,false,technical_code
+38ecdeb564119328c045feddc9d41763,TVC-684435,TVC-684435,Volkswagen,T-Roc,Confort,SUV,DIESEL,Diesel,Thermique,111,151,2019-06-01,2019,39790,2,2,true,false,technical_code
+38f4ff93a1cf6666438a71192c7a151e,TVC-846610,TVC-846610,Renault,Clio,Confort,Citadine,DIESEL,Diesel,Thermique,90,122,2022-02-01,2022,19790,2,2,true,false,technical_code
+395aabdade23303a94ffc31798a4ecb7,TVC-060229,TVC-060229,Kia,Sportage,Base,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,165,224,2019-09-01,2019,40990,2,2,true,false,technical_code
+39917f4d53f56a6411a2e3797e617138,TVC-516405,TVC-516405,Toyota,bZ4X,Base,SUV,ELECTRIC,Électrique,Électrique,150,204,2022-01-01,2022,50790,2,2,true,false,technical_code
+3a83b374e1c4ed63bd4130ceaad2aeb5,TVC-572089,TVC-572089,Toyota,RAV4,Base,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,170,231,2022-04-01,2022,47290,2,2,true,false,technical_code
+3ab5c4bf03a1f67623a3965b467a6f4b,TVC-583610,TVC-583610,Fiat,Panda,Premium,Citadine,PETROL,Essence,Thermique,115,156,2022-07-01,2022,18690,1,1,false,false,technical_code
+3abb5ae6a3da1358a260ff86ea51556a,TVC-138588,TVC-138588,BMW,1 Series,Premium,Compacte,PETROL,Essence,Thermique,146,199,2025-07-01,2025,55690,1,1,false,false,technical_code
+3b06d4a39defd2a610e2357d701995f0,TVC-072670,TVC-072670,Citroën,C5 Aircross,Confort,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,180,245,2019-02-01,2019,43690,2,2,true,false,technical_code
+3b4ec3b5bc5cd3d79f38d1b313bf8670,TVC-852525,TVC-852525,MG,HS,Base,SUV,PETROL,Essence,Thermique,110,150,2019-09-01,2019,27290,1,1,false,false,technical_code
+3b7257541b90d8eba6bba735cdf1f316,TVC-329045,TVC-329045,Kia,Sportage,Confort,SUV,DIESEL,Diesel,Thermique,111,151,2019-09-01,2019,36090,2,2,true,false,technical_code
+3b7bc4c461dedad8e767b1ae87e39641,TVC-092037,TVC-092037,Volkswagen,Polo,Base,Citadine,PETROL,Essence,Thermique,80,109,2025-05-01,2025,19890,2,2,true,false,technical_code
+3b9445740938d7d390e45cd510fc5ef3,TVC-351006,TVC-351006,Kia,Picanto,Base,Citadine,PETROL,Essence,Thermique,75,102,2022-02-01,2022,16290,1,1,false,false,technical_code
+3bfaa5c1267b07ba590c2de7afcabaa4,TVC-626373,TVC-626373,Volkswagen,Passat,Confort,Familiale,DIESEL,Diesel,Thermique,135,184,2025-03-01,2025,56790,2,2,true,false,technical_code
+3bfccdb9ef29d0bd54eb6d78ae599c1a,TVC-739681,TVC-739681,Renault,Austral,Base,SUV,PETROL,Essence,Thermique,115,156,2025-09-01,2025,38090,2,2,true,false,technical_code
+3c4ba9869afb0edc3efcb27a4bac4218,TVC-412703,TVC-412703,Dacia,Duster,Confort,SUV,PETROL,Essence,Thermique,125,170,2019-08-01,2019,23890,2,2,true,false,technical_code
+3cc89c542dd5724a89c34ce91202b277,TVC-489642,TVC-489642,Hyundai,Kona,Premium,SUV,ELECTRIC,Électrique,Électrique,195,265,2022-03-01,2022,61090,2,2,true,false,technical_code
+3d44906194766b18364813ac1a181467,TVC-480438,TVC-480438,Toyota,C-HR,Premium,SUV,HYBRID,Hybride,Hybride,170,231,2025-04-01,2025,54390,2,2,true,false,technical_code
+3de45bd6f989f04428dd40a5679379ec,TVC-256282,TVC-256282,Dacia,Duster,Base,SUV,PETROL,Essence,Thermique,110,150,2019-08-01,2019,21690,1,1,false,false,technical_code
+3e1282ad7bd83887b71ad6fdb3718c18,TVC-556276,TVC-556276,Volkswagen,Passat,Base,Familiale,PETROL,Essence,Thermique,130,177,2019-07-01,2019,38890,2,2,true,false,technical_code
+3e3528127893fb7608bb23b21912626f,TVC-345916,TVC-345916,Peugeot,3008,Base,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,170,231,2023-08-01,2023,49490,2,2,true,false,technical_code
+3e72c3897c6c9749f1f47251d606d711,TVC-836482,TVC-836482,Volkswagen,T-Roc,Premium,SUV,DIESEL,Diesel,Thermique,146,199,2025-02-01,2025,55590,2,2,true,false,technical_code
+3e873f542a3894ddb5ec0ee3eda195f6,TVC-407776,TVC-407776,Dacia,Spring,Confort,Citadine,ELECTRIC,Électrique,Électrique,85,116,2021-07-01,2021,17890,1,1,false,false,technical_code
+3eaefadf55b527ed62567366593cbf93,TVC-645089,TVC-645089,Volkswagen,Tiguan,Base,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,165,224,2019-02-01,2019,45190,1,1,false,false,technical_code
+3eb60d668dbf990b6c578c0856d85f12,TVC-642651,TVC-642651,Renault,Captur,Confort,SUV,HYBRID,Hybride,Hybride,135,184,2020-04-01,2020,39490,1,1,false,false,technical_code
+3ebcad8da69ed50ceb58ce8484913dfe,TVC-847003,TVC-847003,Volkswagen,T-Roc,Premium,SUV,DIESEL,Diesel,Thermique,136,185,2019-06-01,2019,45190,2,2,true,false,technical_code
+3fa4cb9c273159184ec26d8971ff378a,TVC-780908,TVC-780908,Mercedes-Benz,C-Class,Base,Familiale,PLUGIN_HYBRID,Hybride rechargeable,Hybride,170,231,2022-09-01,2022,80790,2,2,true,false,technical_code
+40028e575b6ac57950cdc92b610fc648,TVC-150467,TVC-150467,Kia,Ceed,Base,Compacte,PETROL,Essence,Thermique,106,144,2025-03-01,2025,30090,2,2,true,false,technical_code
+401c54c296e2160c4a282bca9a8513d0,TVC-230543,TVC-230543,Renault,Austral,Premium,SUV,PETROL,Essence,Thermique,150,204,2022-03-01,2022,42990,1,1,false,false,technical_code
+4025dd23a57863b18c5dd3bb85a9e369,TVC-735939,TVC-735939,Peugeot,508,Base,Familiale,PETROL,Essence,Thermique,135,184,2022-08-01,2022,41090,2,2,true,false,technical_code
+40a41514baba26417f52c731adfdca57,TVC-437164,TVC-437164,Fiat,500,Premium,Citadine,ELECTRIC,Électrique,Électrique,110,150,2019-01-01,2019,24490,2,2,true,false,technical_code
+40a808463e3f065ffcaff13ec668bcfb,TVC-092921,TVC-092921,Kia,Ceed,Confort,Compacte,PLUGIN_HYBRID,Hybride rechargeable,Hybride,165,224,2025-03-01,2025,44690,2,2,true,false,technical_code
+40b7abab1b8f9b383e12cb351d42cb51,KEY|VOLKSWAGEN|PASSAT|CONFORT|2025|PETROL,,Volkswagen,Passat,Confort,Familiale,PETROL,Essence,Thermique,155,211,2025-03-26,2025,52590,1,1,false,false,composite_key_no_code
+4104add79755e9389e36711a5e85f960,TVC-833212,TVC-833212,Renault,Megane E-Tech,Base,Compacte,ELECTRIC,Électrique,Électrique,115,156,2025-02-01,2025,44590,2,2,true,false,technical_code
+413ca1213e384bd48d9640e15bf0c269,TVC-610129,TVC-610129,MG,HS,Premium,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,215,292,2025-05-01,2025,56590,2,2,true,false,technical_code
+415ce84536e2e447e799d1fa3b1f9863,TVC-054360,TVC-054360,Mercedes-Benz,EQA,Premium,SUV,ELECTRIC,Électrique,Électrique,195,265,2024-02-01,2024,100090,1,1,false,false,technical_code
+41bb36546e37d42b4b9254189084820d,TVC-363131,TVC-363131,Mercedes-Benz,C-Class,Confort,Familiale,PETROL,Essence,Thermique,150,204,2022-09-01,2022,65890,2,2,true,false,technical_code
+4210c199d170e733ba0f546d8bbb3407,TVC-079167,TVC-079167,Peugeot,2008,Premium,SUV,DIESEL,Diesel,Thermique,136,185,2020-02-01,2020,44590,2,2,true,false,technical_code
+4290d4b574611b67c7058083ed2584bc,TVC-723369,TVC-723369,Kia,Niro,Premium,SUV,HYBRID,Hybride,Hybride,165,224,2022-07-01,2022,47190,2,2,true,false,technical_code
+42a7bf4c07522acb2e27d183a954118f,TVC-269801,TVC-269801,Mercedes-Benz,C-Class,Premium,Familiale,PETROL,Essence,Thermique,180,245,2025-05-01,2025,82990,2,2,true,false,technical_code
+42adda9fa9011d1dd577b141f65d0478,TVC-396872,TVC-396872,MG,HS,Confort,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,180,245,2019-09-01,2019,40490,2,2,true,false,technical_code
+440ed22670e7131ae5fff7c30143a9a2,TVC-579692,TVC-579692,Mercedes-Benz,A-Class,Confort,Compacte,PLUGIN_HYBRID,Hybride rechargeable,Hybride,155,211,2019-03-01,2019,55690,1,1,false,false,technical_code
+444ec7056cbee4c447975d1ba829ba44,TVC-597107,TVC-597107,Toyota,Yaris,Confort,Citadine,PETROL,Essence,Thermique,85,116,2020-03-01,2020,17390,2,2,true,false,technical_code
+44b48de53fdd68af82af04a6d4a1445d,TVC-634681,TVC-634681,Volkswagen,T-Roc,Premium,SUV,PETROL,Essence,Thermique,160,218,2025-02-01,2025,51390,2,2,true,false,technical_code
+45058d0dea2689efa2542e9c0dde602e,TVC-610122,TVC-610122,Kia,Ceed,Confort,Compacte,DIESEL,Diesel,Thermique,116,158,2022-08-01,2022,32290,1,1,false,false,technical_code
+4525da2a8b416f1fee16b5ca8518f69f,TVC-698624,TVC-698624,Hyundai,Tucson,Confort,SUV,PETROL,Essence,Thermique,125,170,2021-08-01,2021,35790,2,2,true,false,technical_code
+45e7db2c9860185c2ebf2443ffbf846c,TVC-890478,TVC-890478,Citroën,C4,Confort,Compacte,,Non renseignée,Non renseignée,111,151,2021-06-23,2021,27990,1,1,false,false,technical_code
+4635f677cac41a37db7f555edd0d631c,TVC-860643,TVC-860643,Fiat,Tipo,Base,Compacte,DIESEL,Diesel,Thermique,96,131,2019-03-01,2019,24290,2,2,true,false,technical_code
+466ba62302c5ca94d726971926e97873,TVC-757646,TVC-757646,Renault,Captur,Premium,SUV,HYBRID,Hybride,Hybride,165,224,2023-05-01,2023,49790,2,2,true,false,technical_code
+468cb81b27c0d9f3d18f406c3ec38896,KEY|DACIA|SANDERO|PREMIUM|2019|PETROL,,Dacia,Sandero,Premium,Citadine,PETROL,Essence,Thermique,110,150,2019-02-26,2019,13090,1,1,false,false,composite_key_no_code
+46a22f193e23dd4f6fa0b766e4ec583d,TVC-429601,TVC-429601,Citroën,C5 Aircross,Premium,SUV,PETROL,Essence,Thermique,155,211,2022-07-01,2022,40790,2,2,true,false,technical_code
+46ab795dfab9a595fc837fb9030a6c19,KEY|MG|HS|BASE|2022|PETROL,,MG,HS,Base,SUV,PETROL,Essence,Thermique,115,156,2022-02-24,2022,30190,1,1,false,false,composite_key_no_code
+46ee6fd4ffb90a04c6619aa493079d89,TVC-393095,TVC-393095,Mercedes-Benz,C-Class,Confort,Familiale,PLUGIN_HYBRID,Hybride rechargeable,Hybride,190,258,2025-05-01,2025,98590,2,2,true,false,technical_code
+4775c5fc36f59d7891558730a9b7082a,TVC-868654,TVC-868654,Hyundai,Tucson,Confort,SUV,DIESEL,Diesel,Thermique,111,151,2021-08-01,2021,38690,2,2,true,false,technical_code
+478c452489a30cdcc7f6c4f22ec8b9b6,TVC-589647,TVC-589647,Kia,Niro,Base,SUV,ELECTRIC,Électrique,Électrique,150,204,2019-07-01,2019,44090,2,2,true,false,technical_code
+478d9728f664d8e168fb56faaffcf77a,TVC-128130,TVC-128130,Renault,Austral,Confort,SUV,HYBRID,Hybride,Hybride,135,184,2022-03-01,2022,42290,2,2,true,false,technical_code
+47f7717777ee6b4134a929f5498007ac,TVC-494462,TVC-494462,Fiat,Panda,Premium,Citadine,HYBRID,Hybride,Hybride,125,170,2019-04-01,2019,18890,2,2,true,false,technical_code
+480e8b23ec83a717f4c227a2e0821def,TVC-336253,TVC-336253,Peugeot,208,Confort,Citadine,PETROL,Essence,Thermique,90,122,2022-03-01,2022,18790,2,2,true,false,technical_code
+496d76dd8da60e7778b67821f614d9ee,TVC-219823,TVC-219823,Mercedes-Benz,EQA,Base,SUV,ELECTRIC,Électrique,Électrique,150,204,2021-02-01,2021,72190,1,1,false,false,technical_code
+497f4634c82ac541dc757fcd69fbc32d,TVC-469907,TVC-469907,Hyundai,Tucson,Confort,SUV,DIESEL,Diesel,Thermique,116,158,2024-02-01,2024,42890,2,2,true,false,technical_code
+49919079d9e21a1ac51510253b580051,TVC-046710,TVC-046710,Citroën,C3,Base,Citadine,DIESEL,Diesel,Thermique,80,109,2025-02-01,2025,18890,2,2,true,false,technical_code
+49e37c126dd7ae49b5b853eb41fa2122,KEY|PEUGEOT|3008|PREMIUM|2020|PETROL,,Peugeot,3008,Premium,SUV,PETROL,Essence,Thermique,150,204,2020-06-08,2020,41290,1,1,false,false,composite_key_no_code
+4a1542c9cbdefa5978a056e10aa30cc5,TVC-691671,TVC-691671,Toyota,C-HR,Base,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,175,238,2025-04-01,2025,52490,2,2,true,false,technical_code
+4a33f611d677b4daff38a6a57058b040,TVC-061317,TVC-061317,Toyota,Yaris,Premium,Citadine,HYBRID,Hybride,Hybride,130,177,2023-04-01,2023,24590,1,1,false,false,technical_code
+4a829532c2483beaac3b5e3a42d8e96e,TVC-129653,TVC-129653,Mercedes-Benz,EQA,Confort,SUV,ELECTRIC,Électrique,Électrique,170,231,2024-02-01,2024,88090,1,1,false,false,technical_code
+4ac7fd0a0d4dfe21fb750a1a57233a84,TVC-170222,TVC-170222,Fiat,Panda,Premium,Citadine,PETROL,Essence,Thermique,110,150,2019-04-16,2019,16890,1,1,false,false,technical_code
+4b505b8f86014b7ec928246985228a09,TVC-887286,TVC-887286,Kia,Ceed,Base,Compacte,PLUGIN_HYBRID,Hybride rechargeable,Hybride,140,190,2019-06-01,2019,33090,2,2,true,false,technical_code
+4b6f3c4a1bafe3aeb7ae2571c3a4c0a5,TVC-685632,TVC-685632,Hyundai,Kona,Base,SUV,PETROL,Essence,Thermique,120,163,2025-07-01,2025,37290,2,2,true,false,technical_code
+4b781651394db8de953ff50f58795560,TVC-368796,TVC-368796,Citroën,C5 Aircross,Base,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,175,238,2025-05-01,2025,48890,2,2,true,false,technical_code
+4ba83a6e56c85705923b427950b629b9,TVC-580956,TVC-580956,Peugeot,208,Base,Citadine,DIESEL,Diesel,Thermique,80,109,2025-01-01,2025,20490,2,2,true,false,technical_code
+4c18719d55bbcca114fd827a4164196e,TVC-117548,TVC-117548,Volkswagen,Tiguan,Premium,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,210,286,2022-03-01,2022,62590,2,2,true,false,technical_code
+4c7d1d11fffae01b05a2b27f2a4c1e4e,TVC-733272,TVC-733272,Kia,Sportage,Premium,SUV,PETROL,Essence,Thermique,160,218,2025-09-01,2025,46690,2,2,true,false,technical_code
+4cf42bf4b8e4f8dcd5cc2f14853b6354,TVC-428681,TVC-428681,Citroën,C5 Aircross,Base,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,165,224,2019-02-01,2019,39790,2,2,true,false,technical_code
+4d0e92e0b91aa313e0d9b6256786cf6a,KEY|FIAT|600|CONFORT|2023|ELECTRIC,,Fiat,600,Confort,SUV,ELECTRIC,Électrique,Électrique,165,224,2023-09-01,2023,51090,1,1,false,false,composite_key_no_code
+4e2099b791ffb1ed51df0aa2ff54bdd9,TVC-294767,TVC-294767,Peugeot,308,Base,Compacte,ELECTRIC,Électrique,Électrique,115,156,2024-09-01,2024,44290,1,1,false,false,technical_code
+4e3bd6f1839b890280b909bfe283827a,TVC-270035,TVC-270035,Peugeot,508,Base,Familiale,PLUGIN_HYBRID,Hybride rechargeable,Hybride,165,224,2019-05-01,2019,50090,2,2,true,false,technical_code
+4e713aae06d3c7079819e875548637df,TVC-679599,TVC-679599,Citroën,C4,Premium,Compacte,ELECTRIC,Électrique,Électrique,155,211,2024-05-01,2024,51090,2,2,true,false,technical_code
+4e8a0aa32e5432f1a5b420a9ba72ee31,TVC-750138,TVC-750138,Peugeot,508,Base,Familiale,PLUGIN_HYBRID,Hybride rechargeable,Hybride,170,231,2022-08-01,2022,55490,2,2,true,false,technical_code
+4eba1b53671a9324eb9389913bfa1c25,TVC-822017,TVC-822017,MG,ZS,Confort,SUV,HYBRID,Hybride,Hybride,145,197,2025-09-01,2025,41290,1,1,false,false,technical_code
+4edc13b749f8d28187dd269fc32a1847,TVC-602432,TVC-602432,Citroën,C5 Aircross,Base,SUV,PETROL,Essence,Thermique,115,156,2022-07-01,2022,32690,2,2,true,false,technical_code
+50219c1b3309150df66b4cb7ef3e015c,TVC-533645,TVC-533645,Hyundai,Tucson,Base,SUV,DIESEL,Diesel,Thermique,101,137,2024-02-01,2024,38990,1,1,false,false,technical_code
+50d289bcec7476fc9fbb7e1a61223dd3,TVC-395401,TVC-395401,Renault,Captur,Confort,SUV,PETROL,Essence,Thermique,125,170,2020-04-01,2020,35290,1,1,false,false,technical_code
+5192ba8b25d8d687b08b5149aad06a47,TVC-513230,TVC-513230,Toyota,Yaris,Base,Citadine,PETROL,Essence,Thermique,70,95,2020-03-01,2020,15790,1,1,false,false,technical_code
+51c9380c6cc48b4fff44f5c716039d5b,TVC-897725,TVC-897725,Mercedes-Benz,GLA,Base,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,165,224,2020-09-23,2020,64990,1,1,false,false,technical_code
+51cbd177dfff58eebcd86a893b98fe73,TVC-183353,TVC-183353,Volkswagen,Passat,Premium,Familiale,PLUGIN_HYBRID,Hybride rechargeable,Hybride,210,286,2022-04-13,2022,72690,1,1,false,false,technical_code
+527a75c38dd8385a697b3cfd434db631,TVC-689157,TVC-689157,Kia,Sportage,Confort,SUV,DIESEL,Diesel,Thermique,116,158,2022-02-01,2022,39990,2,2,true,false,technical_code
+5335308ff171afeed326dc79fa3943ff,TVC-719536,TVC-719536,Volkswagen,T-Roc,Confort,SUV,DIESEL,Diesel,Thermique,121,165,2025-02-01,2025,48890,2,2,true,false,technical_code
+53fe32c4c37cbad1b7953ca40300372e,TVC-170931,TVC-170931,Hyundai,Kona,Confort,SUV,ELECTRIC,Électrique,Électrique,170,231,2022-03-01,2022,53690,1,1,false,false,technical_code
+5407e996ae349bbac3e264b412e4ae6c,KEY|DACIA|SANDERO|PREMIUM|2025|PETROL,,Dacia,Sandero,Premium,Citadine,PETROL,Essence,Thermique,120,163,2025-06-01,2025,16090,2,2,true,false,composite_key_no_code
+5522ad9b3d9f4263f2682cb6720b0a69,TVC-397679,TVC-397679,Peugeot,2008,Base,SUV,DIESEL,Diesel,Thermique,101,137,2023-03-01,2023,39590,1,1,false,false,technical_code
+552fe38e4a530af0b5f33f3e9ed70e9c,TVC-729675,TVC-729675,Kia,Niro,Base,SUV,ELECTRIC,Électrique,Électrique,155,211,2022-07-01,2022,48790,2,2,true,false,composite_key
+555afce0460352e096a0de67466162b8,TVC-540566,TVC-540566,Hyundai,Kona,Premium,SUV,ELECTRIC,Électrique,Électrique,200,272,2025-07-01,2025,67690,2,2,true,false,technical_code
+55c2be01213b2bd3e3ec312423638ee4,TVC-066223,TVC-066223,Renault,Scenic E-Tech,Confort,SUV,ELECTRIC,Électrique,Électrique,165,224,2024-07-01,2024,58690,2,2,true,false,technical_code
+55cf0bb5664df83a488aa23de5ceb579,TVC-704897,TVC-704897,Kia,EV6,Confort,SUV,ELECTRIC,Électrique,Électrique,170,231,2024-03-01,2024,57590,2,2,true,false,technical_code
+55eb64919119bb6781c90e05a9372468,TVC-755413,TVC-755413,Toyota,RAV4,Premium,SUV,HYBRID,Hybride,Hybride,160,218,2019-09-01,2019,44290,2,2,true,false,technical_code
+55fdc5f59784651c84782572c1db8b8c,TVC-119666,TVC-119666,BMW,X1,Premium,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,215,292,2025-03-01,2025,93190,1,1,false,false,technical_code
+5637b558c12439a39c8b009bd558cc01,TVC-315565,TVC-315565,Mercedes-Benz,A-Class,Premium,Compacte,DIESEL,Diesel,Thermique,136,185,2019-03-01,2019,50590,2,2,true,false,technical_code
+5717a532eade59e7e969c9e3824978f7,TVC-190170,TVC-190170,Volkswagen,T-Roc,Base,SUV,DIESEL,Diesel,Thermique,96,131,2019-06-01,2019,36190,2,2,true,false,technical_code
+576a3e6d275b13785f90ea2c1125b4a8,TVC-604650,TVC-604650,Hyundai,Kona,Confort,SUV,HYBRID,Hybride,Hybride,140,190,2022-03-01,2022,41490,2,2,true,true,technical_code
+579767b1d58e6149866dc9921d1fac07,TVC-327085,TVC-327085,Kia,Sportage,Premium,SUV,DIESEL,Diesel,Thermique,146,199,2025-09-01,2025,50390,2,2,true,false,technical_code
+57a0148f5b7dc73c6b968a04792adf95,TVC-671907,TVC-671907,Peugeot,308,Confort,Compacte,PLUGIN_HYBRID,Hybride rechargeable,Hybride,155,211,2021-03-01,2021,40990,2,2,true,false,technical_code
+58d7e1b8135426e0e17333ecc1487f56,TVC-019996,TVC-019996,Kia,Niro,Base,SUV,HYBRID,Hybride,Hybride,125,170,2022-07-01,2022,37690,2,2,true,false,technical_code
+59d164fde499cd2ae388e652d1c3dfc0,TVC-133003,TVC-133003,Mercedes-Benz,A-Class,Premium,Compacte,PLUGIN_HYBRID,Hybride rechargeable,Hybride,180,245,2019-03-01,2019,63290,1,1,false,false,technical_code
+5a55aeeb68d3fbc6fc644eb34bf3bd53,TVC-661332,TVC-661332,Hyundai,i20,Premium,Citadine,HYBRID,Hybride,Hybride,125,170,2020-01-01,2020,21290,1,1,false,false,technical_code
+5a78ddd8577c4f330a1b3860b8b9d58a,TVC-503213,TVC-503213,Peugeot,2008,Premium,SUV,DIESEL,Diesel,Thermique,141,192,2023-03-01,2023,49490,2,2,true,false,technical_code
+5aaa8027a77a8223aedbffcbf2fa3217,TVC-017009,TVC-017009,BMW,3 Series,Confort,Familiale,PLUGIN_HYBRID,Hybride rechargeable,Hybride,190,258,2025-02-01,2025,95290,1,1,false,false,technical_code
+5ac41863d5e5d4e605d0d79f66f0d8ae,KEY|BMW|3 SERIES|BASE|2019|PLUGIN_HYBRID,,BMW,3 Series,BASE,Familiale,PLUGIN_HYBRID,Hybride rechargeable,Hybride,165,224,2019-09-17,2019,70490,1,1,false,false,composite_key_no_code
+5b09c5168f21772a0ae91273e75093de,TVC-222413,TVC-222413,Mercedes-Benz,GLA,Confort,SUV,PETROL,Essence,Thermique,130,177,2023-09-01,2023,58690,2,2,true,false,technical_code
+5befbd29e4941e99ef797ba6a72f935e,TVC-010697,TVC-010697,Volkswagen,Tiguan,Base,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,175,238,2025-06-01,2025,55590,2,2,true,false,technical_code
+5c70cecddced459d4bc48a50f1cb3ab1,TVC-458373,TVC-458373,Dacia,Sandero,Premium,Citadine,PETROL,Essence,Thermique,115,156,2022-03-01,2022,14590,2,2,true,false,technical_code
+5c72c1c66fe65671a64d812a6edb54be,TVC-492248,TVC-492248,Hyundai,Kona,Premium,SUV,HYBRID,Hybride,Hybride,165,224,2022-03-01,2022,47190,1,1,false,false,technical_code
+5c84cf7680b1f870cf5dab4dae90f514,TVC-345688,TVC-345688,BMW,i4,Confort,Familiale,ELECTRIC,Électrique,Électrique,220,299,2025-01-01,2025,102290,2,2,true,false,technical_code
+5cb9d20c9ab6f722f36b6139a5abffab,TVC-277344,TVC-277344,Citroën,C4,Base,Compacte,ELECTRIC,Électrique,Électrique,110,150,2021-06-01,2021,36890,2,2,true,false,technical_code
+5cf7dd2a35dcdf68b6ce48e5ca7884fb,TVC-609401,TVC-609401,Peugeot,208,Base,Citadine,PETROL,Essence,Thermique,80,109,2025-01-01,2025,18990,2,2,true,false,technical_code
+5d4a5ba87359bca087e3c231c7bd28d4,TVC-420912,TVC-420912,Kia,Sportage,Premium,SUV,HYBRID,Hybride,Hybride,170,231,2025-09-01,2025,52290,2,2,true,false,technical_code
+5d936c8edbdabc2e8502ebe1bca8b605,TVC-698262,TVC-698262,Renault,Clio,Base,Citadine,DIESEL,Diesel,Thermique,80,109,2025-09-01,2025,19890,2,2,true,false,technical_code
+5da35d414039b9d327995dc1d2be14e8,TVC-740869,TVC-740869,Mercedes-Benz,A-Class,Confort,Compacte,PLUGIN_HYBRID,Hybride rechargeable,Hybride,165,224,2025-03-01,2025,68490,2,2,true,false,technical_code
+5ddf95cbb65f2f6dc08e2838be6656c0,TVC-288426,TVC-288426,Tesla,Model 3,Confort,Familiale,ELECTRIC,Électrique,Électrique,225,306,2025-03-15,2025,81190,1,1,false,false,technical_code
+5df96d3e170ef95265c0eb27ac9acc2a,TVC-259889,TVC-259889,BMW,1 Series,Confort,Compacte,PETROL,Essence,Thermique,111,151,2019-08-01,2019,39890,1,1,false,false,technical_code
+5e796e08fed587823112e2e119802ed1,TVC-687652,TVC-687652,Fiat,Panda,Base,Citadine,HYBRID,Hybride,Hybride,95,129,2025-05-01,2025,18590,2,2,true,false,technical_code
+5e90855b2b72bcdc9e318b11789192b6,TVC-013820,TVC-013820,Dacia,Duster,Confort,SUV,HYBRID,Hybride,Hybride,135,184,2019-08-01,2019,26690,2,2,true,false,technical_code
+5eb41a09c077c9154581b14764d55fbc,TVC-154445,TVC-154445,Tesla,Model Y,Base,SUV,ELECTRIC,Électrique,Électrique,150,204,2021-06-01,2021,55390,2,2,true,false,technical_code
+5ee266c61596765de78b0146802559fc,TVC-678097,TVC-678097,Citroën,C5 AIRCROSS,Confort,SUV,PETROL,Essence,Thermique,125,170,2019-02-21,2019,32390,1,1,false,false,technical_code
+5f43a87eb21271ba4952bd0435a6a109,TVC-489395,TVC-489395,Peugeot,2008,Confort,SUV,ELECTRIC,Électrique,Électrique,170,231,2023-03-01,2023,58390,2,2,true,false,technical_code
+5f4588699cfef882a9c10f62a0f58640,TVC-673052,TVC-673052,Kia,EV6,Confort,SUV,ELECTRIC,Électrique,Électrique,165,224,2021-07-01,2021,51890,2,2,true,false,technical_code
+5fb2e93befa097a10df9f1d327f620d3,TVC-301120,TVC-301120,Kia,SPORTAGE,Premium,SUV,HYBRID,Hybride,Hybride,165,224,2022-02-25,2022,47190,1,1,false,false,technical_code
+600bf93b49052c82b36333448ddfb5b3,TVC-868734,TVC-868734,Peugeot,2008,Premium,SUV,PETROL,Essence,Thermique,150,204,2020-02-01,2020,41290,2,2,true,false,technical_code
+601a5401b990678ce59bd8e54b8ba546,TVC-278978,TVC-278978,Citroën,C4,Base,Compacte,PETROL,Essence,Thermique,96,131,2021-06-01,2021,25390,2,2,true,false,technical_code
+616a75d75df0f0a89a13f8afff573807,TVC-565881,TVC-565881,Citroën,C5 Aircross,Base,SUV,DIESEL,Diesel,Thermique,101,137,2022-07-01,2022,35290,2,2,true,false,technical_code
+61dd244dd0dcd0f7388b7ee18b883da9,TVC-098173,TVC-098173,Volkswagen,Passat,Base,Familiale,PETROL,Essence,Thermique,135,184,2022-04-01,2022,43090,2,2,true,false,technical_code
+61e7d2b505d1e2025f6949d236fb3268,TVC-052711,TVC-052711,Kia,Ceed,Premium,Compacte,DIESEL,Diesel,Thermique,141,192,2022-08-01,2022,36690,2,2,true,false,technical_code
+620fb5d015695ed8d683235f5dcfa0ee,TVC-771449,TVC-771449,Volkswagen,Tiguan,Confort,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,190,258,2025-06-01,2025,61090,1,1,false,false,technical_code
+621e6061236dad7d3790983e15bc72de,TVC-469525,TVC-469525,Toyota,RAV4,Confort,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,190,258,2025-01-01,2025,57690,2,2,true,false,technical_code
+621e7632217602d55e6d191c932cb4b8,TVC-804533,TVC-804533,Kia,Sportage,Confort,SUV,HYBRID,Hybride,Hybride,135,184,2019-09-01,2019,37390,2,2,true,false,technical_code
+622b9de344349c9603b52685333798b8,TVC-738079,TVC-738079,Mercedes-Benz,C-Class,Premium,Familiale,PLUGIN_HYBRID,Hybride rechargeable,Hybride,215,292,2025-05-01,2025,111990,1,1,false,false,technical_code
+626b72812282bc27c2a30dac8a2cd798,TVC-112083,TVC-112083,Fiat,500,Confort,Citadine,HYBRID,Hybride,Hybride,100,136,2019-01-01,2019,16590,2,2,true,true,technical_code
+62a105bce5ca3e34e7c5bf04ecc06613,TVC-229515,TVC-229515,Mercedes-Benz,C-Class,Confort,Familiale,PETROL,Essence,Thermique,145,197,2019-04-01,2019,59390,2,2,true,true,technical_code
+62b3aaa2e86dfdfbfcb3c94c94c60493,TVC-594679,TVC-594679,Volkswagen,Golf,Premium,Compacte,PETROL,Essence,Thermique,136,185,2019-07-01,2019,33790,1,1,false,false,technical_code
+62e1eff1e1cb935b0ff20fc45d35312f,TVC-768302,TVC-768302,BMW,1 Series,Base,Compacte,PETROL,Essence,Thermique,106,144,2025-07-01,2025,44590,2,2,true,false,technical_code
+62ed03bca5a1590d3041d0acdcb63cd3,TVC-516431,TVC-516431,BMW,3 Series,Premium,Familiale,PETROL,Essence,Thermique,170,231,2019-09-01,2019,65190,2,2,true,false,technical_code
+62f0034a944e615cdf0e66bf50a1c414,TVC-053689,TVC-053689,Citroën,C4,Confort,Compacte,DIESEL,Diesel,Thermique,116,158,2024-05-01,2024,33490,2,2,true,false,technical_code
+62f4bf9aad1643fdfdcf3bf36714e136,TVC-009111,TVC-009111,Volkswagen,Golf,Confort,Compacte,DIESEL,Diesel,Thermique,116,158,2022-02-01,2022,35590,2,2,true,false,technical_code
+63256757eb4aea9156a16c79371ad945,TVC-363941,TVC-363941,Toyota,Yaris,Base,Citadine,HYBRID,Hybride,Hybride,90,122,2023-04-01,2023,19690,1,1,false,false,technical_code
+6354ff654426fb7e6b42fbbbed005bda,TVC-277052,TVC-277052,Kia,Sportage,Premium,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,215,292,2025-09-01,2025,62990,2,2,true,false,technical_code
+636104bc145d06f801f35336e2e6934e,TVC-184653,TVC-184653,Citroën,C3,Premium,Citadine,DIESEL,Diesel,Thermique,115,156,2022-07-01,2022,21290,2,2,true,false,technical_code
+63dca842f263ea282682b2eadfdf7500,KEY|TOYOTA|COROLLA|BASE|2025|PETROL,,Toyota,COROLLA,Base,Compacte,PETROL,Essence,Thermique,113,154,2025-03-12,2025,35090,1,1,false,false,composite_key_no_code
+643e6ffdfe4c986469c399faccb180c4,TVC-654674,TVC-654674,Peugeot,208,Base,Citadine,ELECTRIC,Électrique,Électrique,75,102,2022-03-01,2022,24790,2,2,true,false,technical_code
+6480aa8ca5067b8c43edd2ccd16a0848,TVC-193461,TVC-193461,Volkswagen,Passat,Confort,Familiale,DIESEL,Diesel,Thermique,125,170,2019-07-01,2019,46190,2,2,true,false,technical_code
+64c6b07de0ab50d57ad9ed9a473bcb0e,TVC-268601,TVC-268601,Dacia,Jogger,Confort,Familiale,HYBRID,Hybride,Hybride,150,204,2022-05-01,2022,34390,2,2,true,false,technical_code
+64d51b84ed28f2b7d967f24878a77311,TVC-569672,TVC-569672,Mercedes-Benz,GLA,Premium,SUV,DIESEL,Diesel,Thermique,141,192,2023-09-13,2023,71990,1,1,false,false,technical_code
+650c2e14d985b7e18f621a7ffd67e2c1,TVC-616997,TVC-616997,Kia,Picanto,Confort,Citadine,PETROL,Essence,Thermique,85,116,2019-03-01,2019,16190,2,2,true,false,technical_code
+65859b32f74e793a93b913e1e9ab9e8b,TVC-238637,TVC-238637,Kia,Niro,Confort,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,185,252,2022-07-01,2022,49990,3,2,true,true,technical_code
+659e12582698c56d4a0abe5b719402a6,TVC-063020,TVC-063020,Mercedes-Benz,GLA,Premium,SUV,PETROL,Essence,Thermique,150,204,2020-09-01,2020,60190,2,2,true,false,technical_code
+65ba21719c5438f20e80a0b6867440c8,TVC-763354,TVC-763354,Hyundai,Tucson,Confort,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,185,252,2024-02-01,2024,53590,2,2,true,false,technical_code
+661d357ad8bd462430158a10497a7c98,TVC-013281,TVC-013281,Tesla,Model Y,Base,SUV,ELECTRIC,Électrique,Électrique,155,211,2024-01-01,2024,,1,1,false,false,technical_code
+666bc96ea4fa6fc317169cfc18b897b6,TVC-875359,TVC-875359,Citroën,C3,Base,Citadine,PETROL,Essence,Thermique,80,109,2025-02-01,2025,17490,1,1,false,false,technical_code
+67412e7daeaa6b8cb21765c623b51dd8,TVC-786887,TVC-786887,Volkswagen,Tiguan,Base,SUV,DIESEL,Diesel,Thermique,106,144,2025-06-01,2025,44390,2,2,true,false,technical_code
+675934690b3d3f6a0f9c7d14c52c549d,TVC-432977,TVC-432977,Kia,Niro,Base,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,175,238,2025-07-01,2025,50390,2,2,true,true,technical_code
+67bd712ba4aa5ccb26419989a7e7e9e5,TVC-682179,TVC-682179,Hyundai,Tucson,Premium,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,210,286,2024-02-01,2024,60890,1,1,false,false,technical_code
+69361197b787199a8f3fa0fe9304f6b8,TVC-695397,TVC-695397,Peugeot,2008,Confort,SUV,DIESEL,Diesel,Thermique,111,151,2020-02-01,2020,39290,1,1,false,false,technical_code
+6945312cfbc8a87b021e6d8378c7d5c4,TVC-034204,TVC-034204,Hyundai,Ioniq 5,Confort,SUV,ELECTRIC,Électrique,Électrique,170,231,2024-06-01,2024,57590,1,1,false,false,technical_code
+69749484018661268fc59d8d12083a5a,TVC-040254,TVC-040254,Volkswagen,Golf,Premium,Compacte,PETROL,Essence,Thermique,146,199,2025-04-01,2025,41490,2,2,true,false,technical_code
+699d43f9b12340f3fcfb09332aed31bd,TVC-170341,TVC-170341,Kia,Picanto,Confort,Citadine,PETROL,Essence,Thermique,90,122,2022-02-01,2022,17890,2,2,true,false,technical_code
+699e30979410bbb28f1fd7944b6f5c3f,TVC-439387,TVC-439387,Mercedes-Benz,C-Class,Base,Familiale,PLUGIN_HYBRID,Hybride rechargeable,Hybride,175,238,2025-05-01,2025,89590,2,2,true,false,technical_code
+69a628cc7ca4d6f9bfcda609a40eb54c,TVC-686065,TVC-686065,BMW,X1,Base,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,175,238,2025-03-01,2025,74590,2,2,true,false,technical_code
+69cf7afdb7bb3be329ce4ac8776e65d2,TVC-237634,TVC-237634,Renault,Clio,Confort,Citadine,PETROL,Essence,Thermique,95,129,2025-09-01,2025,20290,2,2,true,false,technical_code
+69e9b8185e8c4876377cc70a9fc75b8c,TVC-735105,TVC-735105,BMW,iX1,Premium,SUV,ELECTRIC,Électrique,Électrique,190,258,2023-07-01,2023,93490,2,2,true,false,technical_code
+6a4cbb1ede78ad55a1c35736183d048e,TVC-144966,TVC-144966,Volkswagen,Golf,Base,Compacte,PLUGIN_HYBRID,Hybride rechargeable,Hybride,140,190,2019-07-11,2019,,1,1,false,false,technical_code
+6a4dafda55f355272f6a7fdce8aa0c71,TVC-398674,TVC-398674,Kia,Sportage,Base,SUV,HYBRID,Hybride,Hybride,130,177,2025-09-01,2025,41790,1,1,false,false,technical_code
+6aa7628badbddcf0bc740defa171d1c0,TVC-831933,TVC-831933,Fiat,500,Confort,Citadine,ELECTRIC,Électrique,Électrique,85,116,2019-01-01,2019,21490,2,2,true,false,technical_code
+6b065abfde7725135b8b49b41315810e,TVC-791847,TVC-791847,Mercedes-Benz,A-Class,Confort,Compacte,PLUGIN_HYBRID,Hybride rechargeable,Hybride,160,218,2022-01-01,2022,61690,2,2,true,false,technical_code
+6b26105e006b1f0e5da0841672d73170,TVC-700248,TVC-700248,Peugeot,208,Premium,Citadine,ELECTRIC,Électrique,Électrique,110,150,2019-02-01,2019,27990,2,2,true,false,technical_code
+6b899ba70c9271173c31dc32e07c0707,TVC-526554,TVC-526554,Mercedes-Benz,C-Class,Base,Familiale,DIESEL,Diesel,Thermique,110,150,2019-04-01,2019,58290,2,2,true,false,technical_code
+6bccbcc27ca84e9640042826e236a998,TVC-662603,TVC-662603,BMW,3 Series,Premium,Familiale,PLUGIN_HYBRID,Hybride rechargeable,Hybride,205,279,2019-09-01,2019,88090,2,2,true,false,technical_code
+6bcf8228bc3090605d73b90e9fdbc004,TVC-765278,TVC-765278,Volkswagen,Golf,Confort,Compacte,PLUGIN_HYBRID,Hybride rechargeable,Hybride,155,211,2019-07-01,2019,40090,3,2,true,false,technical_code
+6bded09bc4d44d26f9475d490f28c24e,TVC-043858,TVC-043858,Volkswagen,Golf,Base,Compacte,PLUGIN_HYBRID,Hybride rechargeable,Hybride,145,197,2022-02-01,2022,40390,2,2,true,false,technical_code
+6bf02987acb18f93c2b57977ed1b8337,TVC-424451,TVC-424451,Renault,Clio,Premium,Citadine,DIESEL,Diesel,Thermique,120,163,2025-09-01,2025,24890,2,2,true,false,technical_code
+6c0ef1a56696c533e31398a5b9dd00ae,TVC-678208,TVC-678208,Volkswagen,Polo,Base,Citadine,PETROL,Essence,Thermique,70,95,2019-03-01,2019,16190,2,2,true,false,technical_code
+6c6962a64aacb266dc45eb2282ab76e0,TVC-049303,TVC-049303,Fiat,600,Premium,SUV,HYBRID,Hybride,Hybride,160,218,2023-09-01,2023,44790,2,2,true,false,technical_code
+6ce44f020c9a8499073494202d442c7a,TVC-500040,TVC-500040,Toyota,RAV4,Premium,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,210,286,2022-04-01,2022,59190,2,2,true,false,technical_code
+6cedcfcb99ca9d0eece5216451b5d8e0,KEY|MG|HS|BASE|2019|PLUGIN_HYBRID,,MG,HS,Base,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,165,224,2019-09-01,2019,36790,1,1,false,false,composite_key_no_code
+6cf524e2872ce032d639b2a6ad0e6384,TVC-395237,TVC-395237,BMW,iX1,Confort,SUV,ELECTRIC,Électrique,Électrique,165,224,2023-07-23,2023,82290,1,1,false,false,technical_code
+6dc2c4c6ff36e0f372357a797e3d6686,TVC-630715,TVC-630715,Volkswagen,ID.4,Base,SUV,ELECTRIC,Électrique,Électrique,155,211,2024-09-08,2024,57690,1,1,false,false,technical_code
+6ddf6be6da00e99be2f6a87d46d3c1cd,TVC-156503,TVC-156503,Peugeot,208,Confort,Citadine,ELECTRIC,Électrique,Électrique,90,122,2022-03-01,2022,27290,2,2,true,false,technical_code
+6e883ea61b0fa73dbeee8fdb20c55920,TVC-876720,TVC-876720,Toyota,Corolla,Premium,Compacte,HYBRID,Hybride,Hybride,153,208,2025-03-01,2025,43890,1,1,false,false,technical_code
+6efd7933fc51f41903372c764dadf98f,TVC-180457,TVC-180457,Peugeot,3008,Confort,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,185,252,2023-08-27,2023,54390,1,1,false,false,technical_code
+7021a865c7afcbd6bb7141f1aed331a9,TVC-704859,TVC-704859,BMW,1 Series,Base,Compacte,DIESEL,Diesel,Thermique,101,137,2022-07-01,2022,43390,2,2,true,true,technical_code
+707752273a43bbd755225f109cb36696,TVC-694268,TVC-694268,Kia,Sportage,Confort,SUV,HYBRID,Hybride,Hybride,140,190,2022-02-01,2022,41490,2,2,true,false,technical_code
+70be87731c338e15a12ceef134203348,TVC-149786,TVC-149786,Renault,Clio,Confort,Citadine,DIESEL,Diesel,Thermique,85,116,2019-03-01,2019,17790,2,2,true,false,technical_code
+70ddefb9ebf4db418a5d0b7e776f26f9,TVC-209782,TVC-209782,Renault,Clio,Confort,Citadine,DIESEL,Diesel,Thermique,95,129,2025-09-01,2025,,2,2,true,false,technical_code
+70e1c88dd554a3c2f561e6adaf030252,TVC-199200,TVC-199200,Volkswagen,Tiguan,Base,SUV,PETROL,Essence,Thermique,110,150,2019-02-01,2019,33490,2,2,true,false,technical_code
+711ef42c5a085645564d6d2870508964,TVC-133980,TVC-133980,Renault,Captur,Confort,SUV,PETROL,Essence,Thermique,130,177,2023-05-01,2023,39090,2,2,true,false,technical_code
+7127a651ee55c454dfbd379515949545,TVC-595135,TVC-595135,Kia,Ceed,Base,Compacte,DIESEL,Diesel,Thermique,106,144,2025-03-01,2025,32490,2,2,true,false,technical_code
+7152bc6ea3c3aa0855976948a9b765ae,TVC-765016,TVC-765016,Peugeot,3008,Base,SUV,DIESEL,Diesel,Thermique,101,137,2023-08-01,2023,39590,2,2,true,false,technical_code
+715ea0f2aa9ff42b0d900eeb29be8422,TVC-733500,TVC-733500,Peugeot,3008,Confort,SUV,PETROL,Essence,Thermique,130,177,2023-08-01,2023,40290,1,1,false,false,technical_code
+71dc9174ce84308d9434de2ecfff26d8,TVC-676519,TVC-676519,Volkswagen,Tiguan,Base,SUV,PETROL,Essence,Thermique,115,156,2022-03-01,2022,37090,2,2,true,false,technical_code
+72308613dd397325a471c16f4a967cf0,TVC-899634,TVC-899634,Peugeot,308,Base,Compacte,PETROL,Essence,Thermique,96,131,2021-03-01,2021,27590,2,2,true,false,technical_code
+725d8e96db3ffc5bfd5fd9f8cb232ca5,TVC-324888,TVC-324888,Mercedes-Benz,C-Class,Premium,Familiale,DIESEL,Diesel,Thermique,155,211,2022-09-01,2022,80790,2,2,true,false,technical_code
+72a8009724701c779d0d280a0300f450,TVC-213960,TVC-213960,Tesla,Model 3,Premium,Familiale,ELECTRIC,Électrique,Électrique,240,326,2019-08-01,2019,74990,2,2,true,false,technical_code
+72cf4e94322f3c709a059f2eabc42f98,TVC-418935,TVC-418935,Peugeot,508,Premium,Familiale,PETROL,Essence,Thermique,175,238,2022-08-01,2022,51390,2,2,true,false,technical_code
+7312de27d26c17dc6d3abb64ca9bb226,TVC-806794,TVC-806794,Kia,Sportage,Confort,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,180,245,2019-09-01,2019,45090,2,2,true,false,technical_code
+731d8b6bd93ac894fece7e95e841b5c5,KEY|HYUNDAI|IONIQ 5|CONFORT|2025|ELECTRIC,,Hyundai,Ioniq 5,CONFORT,SUV,ELECTRIC,Électrique,Électrique,170,231,2025-06-07,2025,57590,1,1,false,false,composite_key_no_code
+736677e6b0a05b9be98357729a9fd1e4,TVC-789713,TVC-789713,MG,HS,Confort,SUV,PETROL,Essence,Thermique,125,170,2019-09-01,2019,29990,2,2,true,false,technical_code
+73f5c0d6a7c86d7085058f85a8eccd9a,TVC-523433,TVC-523433,Hyundai,Kona,Confort,SUV,HYBRID,Hybride,Hybride,135,184,2019-02-01,2019,37390,2,2,true,true,technical_code
+740e5d14c8973dc7be12e1f32bee41f1,TVC-191584,TVC-191584,BMW,X1,Premium,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,210,286,2022-09-01,2022,84090,2,2,true,false,technical_code
+743a8a8a9de624529488ab6f3e119cbd,TVC-476413,TVC-476413,Dacia,Duster,Premium,SUV,DIESEL,Diesel,Thermique,136,185,2019-08-01,2019,29290,2,2,true,false,technical_code
+74ba2895d24012edebd847903d331a16,TVC-863974,TVC-863974,Toyota,bZ4X,Base,SUV,ELECTRIC,Électrique,Électrique,155,211,2025-02-01,2025,56390,2,2,true,false,technical_code
+74c8206a0bde1361aea93d5e928fcf79,TVC-673004,TVC-673004,Renault,Captur,Base,SUV,HYBRID,Hybride,Hybride,120,163,2020-04-01,2020,35890,2,2,true,false,technical_code
+7525e7f4a427255cd360a75bcc9b4d1e,UNMATCHED|CARCATALOG|CC-00607,,BMW,1 Series,Base,Compacte,DIESEL,Diesel,Thermique,106,144,,,48090,1,1,false,false,not_matched
+754de1e03374c476d500b7ea264073c9,TVC-742823,TVC-742823,Mercedes-Benz,C-Class,Premium,Familiale,PETROL,Essence,Thermique,175,238,2022-09-01,2022,74790,1,1,false,false,technical_code
+75685a70cf4564042130b7e7e97d01c9,TVC-285989,TVC-285989,BMW,3 Series,Confort,Familiale,PLUGIN_HYBRID,Hybride rechargeable,Hybride,185,252,2022-06-01,2022,85890,2,2,true,false,technical_code
+76209c1eafe68385c724730e82a87b56,TVC-360858,TVC-360858,Dacia,Jogger,Confort,Familiale,HYBRID,Hybride,Hybride,155,211,2025-08-01,2025,38190,1,1,false,false,technical_code
+764c00195cd5d038585f3fea7c1cbb06,TVC-679206,TVC-679206,Kia,Ceed,Confort,Compacte,DIESEL,Diesel,Thermique,111,151,2019-06-01,2019,29090,2,2,true,false,technical_code
+769244577fa204c6aeb5641f70c83149,TVC-742584,TVC-742584,Mercedes-Benz,A-Class,Confort,Compacte,DIESEL,Diesel,Thermique,121,165,2025-03-01,2025,54790,2,2,true,false,technical_code
+7699b2110f72ca71efadd5b1ef822478,TVC-723862,TVC-723862,Citroën,C4,Premium,Compacte,DIESEL,Diesel,Thermique,136,185,2021-06-10,2021,34290,1,1,false,false,technical_code
+76e3ce326859602d9981d2caa9c1e9e2,TVC-622818,TVC-622818,Peugeot,308,Premium,Compacte,DIESEL,Diesel,Thermique,141,192,2024-09-01,2024,41290,2,2,true,false,technical_code
+7721d1df6158e094923fe8a3067e00f1,TVC-573926,TVC-573926,Volkswagen,Golf,Base,Compacte,DIESEL,Diesel,Thermique,96,131,2019-07-01,2019,29190,1,1,false,false,technical_code
+7734c0673f54dcbe9af9027faa2347d5,TVC-707498,TVC-707498,Kia,Sportage,Base,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,170,231,2022-02-01,2022,45490,2,2,true,false,technical_code
+77b78748232f32a1c4a3fd45709ee305,TVC-497937,TVC-497937,Renault,Captur,Base,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,165,224,2020-04-01,2020,43290,2,2,true,false,technical_code
+77d39dc744ccd0c1faf4bbc165f601f0,TVC-375526,TVC-375526,Volkswagen,ID.3,Confort,Compacte,ELECTRIC,Électrique,Électrique,,,2023-05-23,2023,49390,1,1,false,false,technical_code
+7876ecc27520d9b062be9127825790d4,TVC-768343,TVC-768343,BMW,3 Series,Premium,Familiale,DIESEL,Diesel,Thermique,150,204,2019-09-01,2019,70490,2,2,true,false,technical_code
+78c923c380cd7844d6e3488f9371e8da,TVC-408739,TVC-408739,BMW,3 Series,Confort,Familiale,DIESEL,Diesel,Thermique,130,177,2022-06-01,2022,68790,2,2,true,false,technical_code
+78e1876483d6fb76a46b929915034bdf,KEY|PEUGEOT|3008|BASE|2023|PETROL,,Peugeot,3008,Base,SUV,PETROL,Essence,Thermique,115,156,2023-08-01,2023,36590,2,2,true,false,composite_key_no_code
+78fec3b9bfed628afceaa6c3f940d373,TVC-522741,TVC-522741,Peugeot,208,Confort,Citadine,ELECTRIC,Électrique,Électrique,85,116,2019-02-01,2019,24590,2,2,true,true,technical_code
+792b77ce8e845cf49bbc3e0677ab68cc,TVC-342304,TVC-342304,Toyota,RAV4,Base,SUV,HYBRID,Hybride,Hybride,125,170,2022-04-01,2022,39290,2,2,true,false,technical_code
+793dd2978e50b2d4d2305d9343b3398a,TVC-071700,TVC-071700,Dacia,Duster,Base,SUV,HYBRID,Hybride,Hybride,120,163,2019-08-01,2019,24290,2,2,true,false,technical_code
+794a344c1351fc97b9d71c79dd38b987,TVC-221173,TVC-221173,Volkswagen,Tiguan,Premium,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,205,279,2019-02-01,2019,56490,1,1,false,false,technical_code
+796f44259811b9c9f3935b4897a164bd,TVC-583021,TVC-583021,Toyota,bZ4X,Premium,SUV,ELECTRIC,Électrique,Électrique,195,265,2025-02-01,2025,70490,1,1,false,false,technical_code
+7971622e3fbd88942ea81b47e0014ae7,TVC-042063,TVC-042063,Dacia,Spring,Confort,Citadine,ELECTRIC,Électrique,Électrique,90,122,2024-02-01,2024,19890,2,2,true,false,technical_code
+7981b5fa5889928cf60c8cc57d7158c5,TVC-547058,TVC-547058,Volkswagen,T-Roc,Confort,SUV,PETROL,Essence,Thermique,130,177,2022-09-01,2022,40790,2,2,true,false,technical_code
+7989535812b98146feb19cd2e78fd7a4,TVC-835862,TVC-835862,Mercedes-Benz,C-Class,Base,Familiale,PETROL,Essence,Thermique,130,177,2019-04-01,2019,53990,2,2,true,false,technical_code
+79ec1f7545860664bb4ad5a588e7a927,TVC-487617,TVC-487617,Fiat,Panda,Base,Citadine,HYBRID,Hybride,Hybride,85,116,2019-04-01,2019,15090,2,2,true,false,technical_code
+7b1f4a50704e9df6b719ba5951c6b0e8,TVC-054392,TVC-054392,Peugeot,308,Base,Compacte,PETROL,Essence,Thermique,101,137,2024-09-01,2024,30590,1,1,false,false,technical_code
+7b6c573e432ecffca257575912aab74a,TVC-344727,TVC-344727,Renault,Clio,Base,Citadine,HYBRID,Hybride,Hybride,85,116,2019-03-01,2019,16790,2,2,true,false,technical_code
+7ba3c5c93a53556dc5081668cdce1135,TVC-672322,TVC-672322,MG,MG4,Premium,Compacte,ELECTRIC,Électrique,Électrique,150,204,2022-04-01,2022,44190,2,2,true,false,technical_code
+7be1182f9d3bdda645a5844d688ebd44,TVC-652926,TVC-652926,Peugeot,3008,Confort,SUV,PETROL,Essence,Thermique,125,170,2020-06-01,2020,36390,1,1,false,false,technical_code
+7c4aa80eeb339807c68fdbe45de74368,TVC-744211,TVC-744211,Kia,Niro,Confort,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,190,258,2025-07-01,2025,55490,2,2,true,false,technical_code
+7c770a9050c7ba29c2fdee2e758bf9b4,TVC-202193,TVC-202193,Mercedes-Benz,GLA,BASE,SUV,DIESEL,Diesel,Thermique,101,137,2023-09-11,2023,57590,1,1,false,false,technical_code
+7cdcecd4691691945df6a23dd482c3cd,TVC-493332,TVC-493332,Kia,Sportage,Base,SUV,HYBRID,Hybride,Hybride,125,170,2022-02-01,2022,37690,2,2,true,false,technical_code
+7dc933435c734b10fc9536586ebfc256,TVC-664914,TVC-664914,BMW,3 Series,Base,Familiale,PLUGIN_HYBRID,Hybride rechargeable,Hybride,170,231,2022-06-01,2022,78090,2,2,true,false,technical_code
+7dcc5679c6b8f543b63f3b3348dffea3,TVC-398703,TVC-398703,Kia,Niro,Confort,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,180,245,2019-07-01,2019,45090,2,2,true,false,technical_code
+7e80d17101f03030857cc55b17ba3575,TVC-711925,TVC-711925,BMW,X1,Confort,SUV,PETROL,Essence,Thermique,125,170,2019-06-01,2019,49390,2,2,true,false,technical_code
+7ebfc426b942440a8623973d17f71daa,TVC-181729,TVC-181729,Kia,Sportage,Base,SUV,PETROL,Essence,Thermique,110,150,2019-09-01,2019,30390,2,2,true,false,technical_code
+7ed83ca830d51df554808d45b241e268,TVC-766382,TVC-766382,Peugeot,3008,Confort,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,180,245,2020-06-01,2020,49090,2,2,true,false,technical_code
+7f079edec2513d5ef5791dddaa1e3424,TVC-154170,TVC-154170,Toyota,C-HR,Confort,SUV,HYBRID,Hybride,Hybride,135,184,2019-06-01,2019,38990,2,2,true,false,technical_code
+7fa9a96cd66cd33d6004b460b9a2dab7,TVC-260298,TVC-260298,Peugeot,3008,Premium,SUV,ELECTRIC,Électrique,Électrique,195,265,2023-08-01,2023,66390,2,2,true,false,technical_code
+7fe7ae2e0096f3fdadced25de31df4b7,TVC-411903,TVC-411903,Volkswagen,Tiguan,Confort,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,185,252,2022-03-01,2022,55090,2,2,true,false,technical_code
+7ff6cc13af73426883fc46f9534ed5b5,TVC-420167,TVC-420167,Peugeot,508,Premium,Familiale,PLUGIN_HYBRID,Hybride rechargeable,Hybride,205,279,2019-05-01,2019,62590,2,2,true,false,technical_code
+7ff832fa97f37fc96d165ca5a1f3c249,TVC-817555,TVC-817555,Fiat,600,Premium,SUV,ELECTRIC,Électrique,Électrique,190,258,2023-09-01,2023,57990,2,2,true,false,technical_code
+808fd870fb58f3a3ead665daaad2903c,TVC-568112,TVC-568112,Dacia,Duster,Base,SUV,PETROL,Essence,Thermique,120,163,2025-08-01,2025,26690,2,2,true,false,technical_code
+80df4df7e08b6554c857b728df179ffe,TVC-497246,TVC-497246,BMW,X1,Premium,SUV,DIESEL,Diesel,Thermique,146,199,2025-03-01,2025,74590,2,2,true,false,technical_code
+80e58935a50fc33d7e1fb8e870cc600b,TVC-755723,TVC-755723,Mercedes-Benz,A-Class,Base,Compacte,DIESEL,Diesel,Thermique,101,137,2022-01-01,2022,44890,2,2,true,false,technical_code
+80f163c6c219a73b9cc23aab5dfd0961,TVC-093632,TVC-093632,BMW,3 Series,Premium,Familiale,PETROL,Essence,Thermique,175,238,2022-06-01,2022,72290,2,2,true,false,technical_code
+81614be2e735ddb3c97e7f44ccd0c86f,TVC-261620,TVC-261620,Fiat,500,Premium,Citadine,ELECTRIC,Électrique,Électrique,115,156,2022-04-25,2022,27090,1,1,false,false,technical_code
+8208a0270cf6c8f914c57004d503bc3c,TVC-132728,TVC-132728,Peugeot,308,Confort,Compacte,DIESEL,Diesel,Thermique,116,158,2024-09-01,2024,36290,2,2,true,false,technical_code
+820e96fb8f13da7a9e07fef1154628c0,TVC-494726,TVC-494726,Fiat,500,Premium,Citadine,HYBRID,Hybride,Hybride,135,184,2025-02-01,2025,23190,1,1,false,false,technical_code
+82a538a17ffce7a23cc546b74c279d13,TVC-647381,TVC-647381,Mercedes-Benz,GLA,Premium,SUV,PETROL,Essence,Thermique,155,211,2023-09-01,2023,66690,2,2,true,false,technical_code
+832c72357e53e11c5bc294398380b78b,TVC-378058,TVC-378058,Dacia,Sandero,Base,Citadine,PETROL,Essence,Thermique,70,95,2019-02-01,2019,10490,2,2,true,false,composite_key
+835ae6fe424041acad5801c95bce04f0,TVC-498966,TVC-498966,MG,HS,Confort,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,190,258,2025-05-01,2025,49790,2,2,true,false,technical_code
+838e7506c81ca3d5e61101116051c459,KEY|FIAT|TIPO|CONFORT|2022|PETROL,,Fiat,TIPO,Confort,Compacte,PETROL,Essence,Thermique,116,158,2022-06-07,2022,27390,1,1,false,false,composite_key_no_code
+83f51756aa26e5d890e175e62f2edfce,TVC-797137,TVC-797137,Citroën,C5 Aircross,Premium,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,205,279,2019-02-01,2019,49690,1,1,false,false,technical_code
+84727e1679521d094f405fff02f59327,TVC-550546,TVC-550546,Citroën,C3,Confort,Citadine,PETROL,Essence,Thermique,95,129,2025-02-01,2025,19290,1,1,false,false,technical_code
+84b4f92f3c18d18c0decfda2b12c4b08,TVC-847663,TVC-847663,Volkswagen,ID.3,Base,Compacte,ELECTRIC,Électrique,Électrique,110,150,2020-08-01,2020,40490,2,2,true,false,technical_code
+8521e7c49267fef322d36c851a933471,TVC-313943,TVC-313943,Renault,Clio,Premium,Citadine,HYBRID,Hybride,Hybride,125,170,2019-03-01,2019,20990,2,2,true,false,technical_code
+85389b1aab922d553e505d9fcaeaa908,TVC-657786,TVC-657786,Hyundai,Ioniq 5,Base,SUV,ELECTRIC,Électrique,Électrique,150,204,2021-01-01,2021,47190,2,2,true,false,technical_code
+8547f3deb44a2d096b3b50e40902feaf,TVC-535182,TVC-535182,Mercedes-Benz,C-Class,Base,Familiale,PLUGIN_HYBRID,Hybride rechargeable,Hybride,165,224,2019-04-01,2019,72890,2,2,true,false,technical_code
+856f3e71a03367e60c9ed576e55c373b,TVC-792691,TVC-792691,Toyota,Yaris Cross,Base,SUV,HYBRID,Hybride,Hybride,120,163,2021-06-01,2021,37890,2,2,true,false,technical_code
+85a4965c9da832dbc456104d86f4de6c,TVC-226400,TVC-226400,Fiat,500,Confort,Citadine,ELECTRIC,Électrique,Électrique,90,122,2022-04-01,2022,23890,2,2,true,false,technical_code
+85dd4f905ca68c28065a45c7295bb23a,TVC-397460,TVC-397460,Volkswagen,Passat,Base,Familiale,PETROL,Essence,Thermique,140,190,2025-03-01,2025,47790,2,2,true,false,technical_code
+87023115e82333034641c24edd9ca9c4,TVC-354614,TVC-354614,Citroën,C5 Aircross,Confort,SUV,DIESEL,Diesel,Thermique,116,158,2022-07-01,2022,38790,1,1,false,false,technical_code
+8797b29a5933c9e65904ed852ecde10a,TVC-233465,TVC-233465,Toyota,C-HR,Premium,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,205,279,2019-06-01,2019,53390,2,2,true,false,composite_key
+87bc38957b6ca8116495e5a7f88c9e9d,TVC-516047,TVC-516047,Kia,Niro,Premium,SUV,HYBRID,Hybride,Hybride,170,231,2025-07-01,2025,52290,2,2,true,false,technical_code
+887c36d23c44c5b0e877cbd43d105e09,TVC-496530,TVC-496530,Tesla,Model Y,Confort,SUV,ELECTRIC,Électrique,Électrique,170,231,2024-01-01,2024,67490,2,2,true,false,technical_code
+88b2f568da41e212c1800949a642d0b5,TVC-619273,TVC-619273,Toyota,C-HR,Confort,SUV,HYBRID,Hybride,Hybride,145,197,2025-04-01,2025,47890,2,2,true,false,composite_key
+88b6f7749d02c865202292c4bccbf756,TVC-131872,TVC-131872,Kia,EV6,Premium,SUV,ELECTRIC,Électrique,Électrique,195,265,2024-03-01,2024,65390,2,2,true,false,technical_code
+8924047a9dd53e2c8e3191bfc634d4c3,TVC-471275,TVC-471275,Kia,Niro,Confort,SUV,ELECTRIC,Électrique,Électrique,165,224,2019-07-01,2019,48490,1,1,false,false,technical_code
+89cb5c3e46e954f61c29bffefde634b2,TVC-267029,TVC-267029,Kia,EV6,Base,SUV,ELECTRIC,Électrique,Électrique,155,211,2024-03-01,2024,52290,2,2,true,false,technical_code
+89d2b850f448c05e4685848606eab80a,TVC-277184,TVC-277184,Toyota,RAV4,Base,SUV,HYBRID,Hybride,Hybride,130,177,2025-01-01,2025,43490,1,1,false,false,technical_code
+89ee1f7231ba0d26118a370327e735c8,TVC-680330,TVC-680330,Peugeot,308,Premium,Compacte,PLUGIN_HYBRID,Hybride rechargeable,Hybride,180,245,2021-03-01,2021,46490,2,2,true,false,technical_code
+8aeb90a8ff5c008ea3a1fabb52bfe5ed,TVC-315904,TVC-315904,MG,ZS,Base,SUV,HYBRID,Hybride,Hybride,125,170,2022-03-01,2022,33890,1,1,false,false,technical_code
+8b22cd91dc64838306ed324e78cd5908,TVC-665217,TVC-665217,Peugeot,508,Base,Familiale,PETROL,Essence,Thermique,140,190,2025-07-01,2025,45590,1,1,false,false,technical_code
+8b2467d5cf4d0afdbc16d3a4e60f5660,TVC-035367,TVC-035367,Hyundai,i20,Premium,Citadine,HYBRID,Hybride,Hybride,130,177,2023-05-01,2023,23590,2,2,true,true,technical_code
+8b6b94353069f71b3c704387b20a7857,TVC-346809,TVC-346809,Dacia,Jogger,Confort,Familiale,PETROL,Essence,Thermique,150,204,2025-08-01,2025,34090,2,2,true,false,technical_code
+8b7ac78c65197db879f495c0fef88a20,TVC-441244,TVC-441244,Mercedes-Benz,GLA,Confort,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,185,252,2023-09-01,2023,79190,2,2,true,false,technical_code
+8bd0a83e7a69b7fa664e1b5eee030e6e,TVC-324413,TVC-324413,MG,HS,Premium,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,205,279,2019-09-01,2019,45990,2,2,true,false,technical_code
+8c303638fb02f338f5fadeb19d474937,TVC-668901,TVC-668901,Renault,Captur,Base,SUV,HYBRID,Hybride,Hybride,125,170,2023-05-01,2023,39790,2,2,true,false,technical_code
+8c3e0b23b2992da42624e6e13d4b5591,TVC-889811,TVC-889811,Volkswagen,Golf,Premium,Compacte,PLUGIN_HYBRID,Hybride rechargeable,Hybride,185,252,2022-02-01,2022,50490,2,2,true,false,technical_code
+8c4b4bfdab1a0f1d1ca0958e945cd778,TVC-155923,TVC-155923,BMW,1 Series,Premium,Compacte,DIESEL,Diesel,Thermique,146,199,2025-07-01,2025,60190,2,2,true,false,technical_code
+8c51e06b1c52ac67b1223d7a7d15e1cd,TVC-479774,TVC-479774,Fiat,500,Premium,Citadine,HYBRID,Hybride,Hybride,130,177,2022-04-01,2022,20990,2,2,true,false,technical_code
+8c66d031ca1d093a0cf7c6e4d51215fb,TVC-785905,TVC-785905,Volkswagen,Golf,Confort,Compacte,DIESEL,Diesel,Thermique,111,151,2019-07-01,2019,32090,2,2,true,false,composite_key
+8cb46728157a8e1f290d126fd755af98,TVC-189122,TVC-189122,Toyota,Yaris Cross,Premium,SUV,HYBRID,Hybride,Hybride,160,218,2021-06-01,2021,47390,1,1,false,false,technical_code
+8d2c6c2153d0dea92dc691a5a91ecaef,TVC-652004,TVC-652004,Renault,Captur,Confort,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,185,252,2023-05-01,2023,52790,2,2,true,false,technical_code
+8d7887cee26e43ef496246343d735402,TVC-325327,TVC-325327,Peugeot,2008,Base,SUV,DIESEL,Diesel,Thermique,96,131,2020-02-01,2020,35690,1,1,false,false,technical_code
+8de03520f437dd558834b4617d5900b9,TVC-525831,TVC-525831,Toyota,C-HR,Premium,SUV,HYBRID,Hybride,Hybride,160,218,2019-06-01,2019,44290,2,2,true,false,technical_code
+8e2bac722acb2202d0251d7b4db73e92,TVC-428920,TVC-428920,BMW,3 Series,Confort,Familiale,DIESEL,Diesel,Thermique,135,184,2025-02-01,2025,76190,2,2,true,false,technical_code
+8e449da1c2d1c9cfa77d78b4e1a837b2,TVC-367640,TVC-367640,MG,ZS,Premium,SUV,ELECTRIC,Électrique,Électrique,190,258,2019-04-01,2019,49390,2,2,true,false,technical_code
+8e5c293bb31f5b7f479bd599c51cd075,TVC-121971,TVC-121971,Kia,Niro,Premium,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,215,292,2025-07-01,2025,62990,2,2,true,false,technical_code
+8ea6f278218f67e29aba6c43928d7ed7,TVC-534992,TVC-534992,Volkswagen,Passat,Base,Familiale,PLUGIN_HYBRID,Hybride rechargeable,Hybride,175,238,2025-03-01,2025,64490,2,2,true,false,technical_code
+8f03fb2bb7eaae78e255a591137cecd7,TVC-305178,TVC-305178,Renault,Captur,Premium,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,210,286,2023-05-01,2023,59990,1,1,false,false,technical_code
+8fc844bb2e916b0ba5fd016b957c869a,TVC-447975,TVC-447975,Hyundai,Kona,Base,SUV,ELECTRIC,Électrique,Électrique,160,218,2025-07-01,2025,54090,1,1,false,false,technical_code
+90244ac6c9192a2c97a91b035accafe9,TVC-869832,TVC-869832,Kia,Sportage,Base,SUV,HYBRID,Hybride,Hybride,120,163,2019-09-01,2019,33990,2,2,true,false,technical_code
+9047a0cbda6449ef0f0bf4649d6f3897,TVC-543413,TVC-543413,Peugeot,308,Confort,Compacte,ELECTRIC,Électrique,Électrique,130,177,2024-09-01,2024,48790,2,2,true,false,technical_code
+90d938c7b5b85eeaed7e4211f5156abf,TVC-332679,TVC-332679,Citroën,C4,Base,Compacte,DIESEL,Diesel,Thermique,96,131,2021-06-01,2021,27490,2,2,true,false,technical_code
+917a5907ff2e3a37d6e52be8d93fd91b,TVC-040759,TVC-040759,Peugeot,3008,Premium,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,210,286,2023-08-01,2023,61790,1,1,false,false,technical_code
+92297d1304597bd56bc4623a91c6183f,TVC-768511,TVC-768511,Toyota,C-HR,Confort,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,190,258,2025-04-01,2025,57690,2,2,true,false,technical_code
+9245b5705dc211945b3e70bdc9d4146f,TVC-095491,TVC-095491,Kia,Ceed,Premium,Compacte,PLUGIN_HYBRID,Hybride rechargeable,Hybride,180,245,2019-06-01,2019,41290,2,2,true,false,technical_code
+926ebc9f2acf2975ab005e6b184b35f8,TVC-646277,TVC-646277,Peugeot,2008,Confort,SUV,PETROL,Essence,Thermique,130,177,2023-03-01,2023,40290,2,2,true,false,technical_code
+92a6aaec4f786eaa102b6fb51ef21e7c,TVC-577529,TVC-577529,MG,ZS,Confort,SUV,ELECTRIC,Électrique,Électrique,165,224,2019-04-01,2019,43490,2,2,true,false,technical_code
+92d308c16670450e927776a9013a0c3d,TVC-386634,TVC-386634,Kia,Niro,Confort,SUV,HYBRID,Hybride,Hybride,135,184,2019-07-01,2019,37390,2,2,true,false,technical_code
+930b98a08fe624f3b4aae6a88a338055,TVC-547969,TVC-547969,Fiat,500,Confort,Citadine,HYBRID,Hybride,Hybride,110,150,2025-02-24,2025,20390,1,1,false,false,technical_code
+93bb01d79d7929d0fe888609868ded00,TVC-039626,TVC-039626,Dacia,Duster,Base,SUV,DIESEL,Diesel,Thermique,96,131,2019-08-01,2019,23390,2,2,true,false,technical_code
+93c94d0037ee53dc16b8144e4409a0ad,TVC-141755,TVC-141755,Toyota,Corolla,Confort,Compacte,HYBRID,Hybride,Hybride,128,174,2025-03-01,2025,38590,2,2,true,false,technical_code
+93cc8e376281fbdfd67d3c8bd7138039,TVC-477059,TVC-477059,Volkswagen,T-Roc,Confort,SUV,PETROL,Essence,Thermique,125,170,2019-06-01,2019,36790,2,2,true,false,technical_code
+9497f790a45d6bcc5cfad9bd674885a4,TVC-363561,TVC-363561,Hyundai,i20,Base,Citadine,PETROL,Essence,Thermique,75,102,2023-05-01,2023,16890,2,2,true,false,technical_code
+949feac44051230e7c47d8312ae193de,TVC-556710,TVC-556710,BMW,3 Series,Confort,Familiale,PLUGIN_HYBRID,Hybride rechargeable,Hybride,180,245,2019-09-01,2019,77490,2,2,true,false,technical_code
+94a377ac9185254f4f1bbc94c1d3c5ad,TVC-836170,TVC-836170,BMW,3 Series,Confort,Familiale,PETROL,Essence,Thermique,150,204,2022-06-01,2022,63690,1,1,false,false,technical_code
+95795b235698d6be364d7182d701708d,TVC-653623,TVC-653623,Mercedes-Benz,A-Class,Premium,Compacte,DIESEL,Diesel,Thermique,146,199,2025-03-01,2025,62190,1,1,false,false,technical_code
+95a394823498b3a3597d5f3d6ade46d4,TVC-894363,TVC-894363,Hyundai,Kona,Base,SUV,HYBRID,Hybride,Hybride,130,177,2025-07-01,2025,41790,2,2,true,false,technical_code
+95c20e4dc54cfc3eb0917330f497b3d6,TVC-752052,TVC-752052,Mercedes-Benz,C-Class,Premium,Familiale,PETROL,Essence,Thermique,170,231,2019-04-01,2019,67490,2,2,true,false,technical_code
+95e08c98bf75e2f506a00879af23b94a,TVC-275787,TVC-275787,Tesla,Model Y,Confort,SUV,ELECTRIC,Électrique,Électrique,165,224,2021-06-01,2021,60890,2,2,true,false,technical_code
+95f43ee89b65a375226959e90e9b6569,TVC-021473,TVC-021473,Peugeot,508,Confort,Familiale,PLUGIN_HYBRID,Hybride rechargeable,Hybride,190,258,2025-07-01,2025,67690,2,2,true,false,technical_code
+9679b06a522d17696e85c0a9f8b328c9,TVC-157400,TVC-157400,Peugeot,308,Confort,Compacte,DIESEL,Diesel,Thermique,111,151,2021-03-01,2021,32790,2,2,true,false,technical_code
+969c1bede55dad57835df4008d5fa2c1,TVC-450302,TVC-450302,Mercedes-Benz,A-Class,Base,Compacte,PLUGIN_HYBRID,Hybride rechargeable,Hybride,165,224,2019-03-03,2019,58640,2,1,false,true,technical_code
+9711a86a99ab5b098488e653058de1ff,TVC-760113,TVC-760113,Hyundai,Kona,Premium,SUV,ELECTRIC,Électrique,Électrique,190,258,2019-02-01,2019,55090,2,2,true,false,technical_code
+976623e6b2105ec53d1890e1153e2cb5,TVC-621306,TVC-621306,Renault,Clio,Base,Citadine,DIESEL,Diesel,Thermique,75,102,2022-02-01,2022,17990,2,2,true,false,technical_code
+9785fe5235f81cf671bda860b7a0cd84,TVC-400868,TVC-400868,Peugeot,208,Confort,Citadine,DIESEL,Diesel,Thermique,90,122,2022-03-13,2022,20390,1,1,false,false,technical_code
+978a9605cbf7a589973cf1f56dbc64a9,TVC-886099,TVC-886099,Hyundai,Tucson,Premium,SUV,PETROL,Essence,Thermique,150,204,2021-08-01,2021,40690,2,2,true,false,technical_code
+97b8218d73cb707a00f99bac9ee069f0,TVC-252261,TVC-252261,Volkswagen,Passat,Base,Familiale,DIESEL,Diesel,Thermique,115,156,2022-04-01,2022,46590,2,2,true,false,technical_code
+985f0bc8714f12e53c925feb6dddd291,TVC-284911,TVC-284911,Dacia,Duster,Premium,SUV,DIESEL,Diesel,Thermique,146,199,2025-08-01,2025,35990,2,2,true,false,technical_code
+986947d0fe198a0d43041d3bafbeb6c0,TVC-334034,TVC-334034,Citroën,C4,Confort,Compacte,ELECTRIC,Électrique,Électrique,130,177,2024-05-01,2024,44990,2,2,true,false,technical_code
+989c8aec4ad24daf8da43c2c461007e4,TVC-682491,TVC-682491,Toyota,bZ4X,Confort,SUV,ELECTRIC,Électrique,Électrique,165,224,2022-01-22,2022,55890,1,1,false,false,technical_code
+98c9607dd8370a7a4e39093b27323fca,TVC-136469,TVC-136469,MG,ZS,Base,SUV,ELECTRIC,Électrique,Électrique,155,211,2022-03-01,2022,43890,1,1,false,false,technical_code
+98e19365ed4b15439b1cfcdae68d2e8b,TVC-896435,TVC-896435,BMW,1 Series,Confort,Compacte,DIESEL,Diesel,Thermique,111,151,2019-08-01,2019,43090,2,2,true,false,technical_code
+991818c010fef9681134c211ac037b4e,KEY|PEUGEOT|208|PREMIUM|2022|DIESEL,,Peugeot,208,Premium,Citadine,DIESEL,Diesel,Thermique,115,156,2022-03-01,2022,23090,2,2,true,false,composite_key_no_code
+994897de6451828a9017fdea7ede2da8,TVC-271035,TVC-271035,Kia,Niro,Confort,SUV,ELECTRIC,Électrique,Électrique,170,231,2022-07-01,2022,53690,2,2,true,false,technical_code
+996b3c455a9154bd85fa30947436998d,TVC-228838,TVC-228838,Fiat,Tipo,Premium,Compacte,PETROL,Essence,Thermique,136,185,2019-03-01,2019,28090,1,1,false,false,technical_code
+99c4d36736c036ca17899fe7faa1fcc4,TVC-634477,TVC-634477,Mercedes-Benz,A-Class,Base,Compacte,DIESEL,Diesel,Thermique,106,144,2025-03-01,2025,49790,2,2,true,false,technical_code
+99ef9443c15c5e71cf4daafcf8a565d0,TVC-325650,TVC-325650,Renault,Clio,Confort,Citadine,HYBRID,Hybride,Hybride,100,136,2019-03-01,2019,18490,1,1,false,false,technical_code
+9ac58d1bf8784fffa1e9eac12607ac8a,TVC-731003,TVC-731003,Citroën,C5 Aircross,Premium,SUV,DIESEL,Diesel,Thermique,141,192,2022-07-01,2022,44090,2,2,true,false,technical_code
+9accf18105221d76effa97178b4e925f,KEY|CITROËN|C5 AIRCROSS|CONFORT|2022|PLUGIN_HYBRID,,Citroën,C5 Aircross,Confort,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,185,252,2022-07-01,2022,48490,2,2,true,false,composite_key_no_code
+9be3c861ba7da7e85b1c8201c2f1989f,TVC-635594,TVC-635594,Citroën,C3,Confort,Citadine,PETROL,Essence,Thermique,85,116,2019-02-01,2019,15690,1,1,false,false,technical_code
+9c8925c04095bf373953ecdc26f588c1,TVC-677843,TVC-677843,Renault,Clio,Premium,Citadine,DIESEL,Diesel,Thermique,110,150,2019-03-01,2019,20290,2,2,true,false,technical_code
+9ca49d7d1fa40e748c93915026ca78f4,TVC-887515,TVC-887515,Volkswagen,ID.4,Premium,SUV,ELECTRIC,Électrique,Électrique,190,258,2021-09-01,2021,64990,2,2,true,false,technical_code
+9cbcf91000f2bcbc452784d7b74ce95f,TVC-377764,TVC-377764,Fiat,500,Confort,Citadine,PETROL,Essence,Thermique,90,122,2022-04-01,2022,16490,1,1,false,false,technical_code
+9ce5dda694bf87168b584702d879c28a,TVC-756540,TVC-756540,Mercedes-Benz,A-Class,Confort,Compacte,DIESEL,Diesel,Thermique,116,158,2022-01-01,2022,49390,2,2,true,true,technical_code
+9d24d60c1729cc98dcbfa2a48f45e9bb,TVC-668832,TVC-668832,BMW,X1,Confort,SUV,DIESEL,Diesel,Thermique,111,151,2019-06-01,2019,53390,2,2,true,false,technical_code
+9d35c00f025eefcf723642f6e7325fcc,KEY|CITROËN|C4|CONFORT|2021|PETROL,,Citroën,C4,Confort,Compacte,PETROL,Essence,Thermique,111,151,2021-06-01,2021,27990,1,1,false,false,composite_key_no_code
+9d5b0ed90385e975bb6eec56444c7469,TVC-028336,TVC-028336,Peugeot,3008,Base,SUV,PETROL,Essence,Thermique,,,2020-06-01,2020,,1,1,false,false,technical_code
+9d6fa246e040bd2a712344e170e61154,TVC-660863,TVC-660863,Kia,Sportage,Base,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,175,238,2025-09-01,2025,50390,2,2,true,false,technical_code
+9dfc881bf3ce32c865f0effb509f48ae,TVC-530906,TVC-530906,Hyundai,Kona,Confort,SUV,PETROL,Essence,Thermique,135,184,2025-07-01,2025,41090,2,2,true,false,technical_code
+9e629bef0296cc75aa07863c8dd97c0d,TVC-342037,TVC-342037,Dacia,Duster,Base,SUV,HYBRID,Hybride,Hybride,125,170,2022-01-01,2022,26890,2,2,true,false,technical_code
+9e997724422ca2cb4248e0281d732903,TVC-656550,TVC-656550,Fiat,Tipo,Premium,Compacte,PETROL,Essence,Thermique,141,192,2022-06-01,2022,31190,2,2,true,false,technical_code
+9ef222a422d59c2df67e518644fc0b88,KEY|VOLKSWAGEN|TIGUAN|PREMIUM|2025|PETROL,,Volkswagen,Tiguan,PREMIUM,SUV,PETROL,Essence,Thermique,160,218,2025-06-07,2025,51390,1,1,false,false,composite_key_no_code
+9f244a05ed10f0ecff1385d3e909ec97,TVC-134903,TVC-134903,Peugeot,2008,Base,SUV,PETROL,Essence,Thermique,115,156,2023-03-01,2023,36590,2,2,true,false,technical_code
+9fc1dd14775561f1d2ce3620f0d9862d,TVC-873022,TVC-873022,Kia,EV6,Premium,SUV,ELECTRIC,Électrique,Électrique,190,258,2021-07-17,2021,58990,1,1,false,false,technical_code
+9fc59de6f87dae3b35802f24a6a50a1f,TVC-210752,TVC-210752,Hyundai,i20,Base,Citadine,PETROL,Essence,Thermique,70,95,2020-01-01,2020,15190,2,2,true,false,technical_code
+a03e52d3bdd769ec33eec011ca2bf7f1,TVC-511233,TVC-511233,Renault,Captur,Premium,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,205,279,2020-04-01,2020,54090,2,2,true,false,technical_code
+a05bd649cf0b9db2f3dea48fa464b37b,TVC-626790,TVC-626790,Mercedes-Benz,GLA,Base,SUV,PETROL,Essence,Thermique,110,150,2020-09-01,2020,48090,2,2,true,false,technical_code
+a0626092ba8010334cd7750028715708,TVC-853474,TVC-853474,Hyundai,Kona,Base,SUV,ELECTRIC,Électrique,Électrique,155,211,2022-03-13,2022,48790,1,1,false,false,technical_code
+a070c5c3e01a406bde768a75c4d95cec,TVC-861036,TVC-861036,Volkswagen,Tiguan,Base,SUV,DIESEL,Diesel,Thermique,96,131,2019-02-01,2019,36190,2,2,true,false,technical_code
+a088178a1d3ea269cb780672b25bf21a,TVC-141738,TVC-141738,Kia,Ceed,Confort,Compacte,DIESEL,Diesel,Thermique,121,165,2025-03-01,2025,35790,2,2,true,false,technical_code
+a0bb9316f3234e7c401761d3434facd6,TVC-726485,TVC-726485,Kia,Niro,Base,SUV,ELECTRIC,Électrique,Électrique,160,218,2025-07-01,2025,54090,2,2,true,false,technical_code
+a0c7a4d3ce1802b4ae6144870e357d83,TVC-685743,TVC-685743,Peugeot,3008,Confort,SUV,ELECTRIC,Électrique,Électrique,165,224,2020-06-28,2020,52690,1,1,false,false,technical_code
+a0cbd5510479faa76605b89f5023f8a9,TVC-293104,TVC-293104,Renault,Captur,Base,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,170,231,2023-05-01,2023,47990,2,2,true,false,technical_code
+a0ec174defec45b0cb69b778e6cb1727,TVC-107068,TVC-107068,Renault,Clio,Confort,Citadine,PETROL,Essence,Thermique,85,116,2019-03-01,2019,16490,1,1,false,false,technical_code
+a0ee4067d4eaf73fb2411b13797961b9,TVC-571396,TVC-571396,Kia,Niro,Premium,SUV,ELECTRIC,Électrique,Électrique,200,272,2025-07-01,2025,67690,1,1,false,false,technical_code
+a0f102affade0c7b86fcee684e06cb80,TVC-334005,TVC-334005,Volkswagen,Golf,Premium,Compacte,PLUGIN_HYBRID,Hybride rechargeable,Hybride,180,245,2019-07-01,2019,45590,2,2,true,false,technical_code
+a0f4b0530ae0942d1d0746a3cf1772bc,TVC-497675,TVC-497675,Mercedes-Benz,C-Class,Confort,Familiale,PLUGIN_HYBRID,Hybride rechargeable,Hybride,180,245,2019-04-01,2019,,1,1,false,false,technical_code
+a121819e05b8e0a2725eb20628d691ae,KEY|PEUGEOT|508|CONFORT|2019|PETROL,,Peugeot,508,Confort,Familiale,PETROL,Essence,Thermique,145,197,2019-05-01,2019,40790,1,1,false,false,composite_key_no_code
+a12efe84ae360d646659aa4b9b863ae6,TVC-279039,TVC-279039,Volkswagen,T-Roc,Base,SUV,PETROL,Essence,Thermique,120,163,2025-02-01,2025,41190,2,2,true,false,technical_code
+a182a6b0ce1a9ab534ac09937842f509,TVC-654080,TVC-654080,Kia,Niro,Premium,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,210,286,2022-07-01,2022,56790,2,2,true,false,technical_code
+a2475cc148a93fae37e81746d5bade72,TVC-796325,TVC-796325,Peugeot,208,Base,Citadine,PETROL,Essence,Thermique,70,95,2019-02-01,2019,15390,2,2,true,false,technical_code
+a24d57d4def1aa98a413a2a9faebc4a8,TVC-634618,TVC-634618,Kia,Picanto,Premium,Citadine,PETROL,Essence,Thermique,115,156,2022-02-01,2022,20390,2,2,true,false,technical_code
+a25719e52b76e5bcef5b906c8293da41,TVC-772467,TVC-772467,Hyundai,i20,Premium,Citadine,PETROL,Essence,Thermique,110,150,2020-01-01,2020,18990,2,2,true,false,technical_code
+a2ad08d940ed953b3488dc77fc270ed7,KEY|TOYOTA|COROLLA|CONFORT|2019|HYBRID,,Toyota,Corolla,Confort,Compacte,HYBRID,Hybride,Hybride,118,160,2019-05-01,2019,31390,1,1,false,false,composite_key_no_code
+a2cdb74dc021bcf8dbe774a433310d26,TVC-379103,TVC-379103,Renault,Austral,Base,SUV,HYBRID,Hybride,Hybride,120,163,2022-03-01,2022,38490,1,1,false,false,technical_code
+a2da6be33b9710f7d44bdf0658518a4d,TVC-846636,TVC-846636,Toyota,C-HR,Base,SUV,HYBRID,Hybride,Hybride,125,170,2022-02-01,2022,39290,2,2,true,false,technical_code
+a2f33e50b9f616619c7f603a5ab91138,TVC-661994,TVC-661994,Volkswagen,Golf,Confort,Compacte,PLUGIN_HYBRID,Hybride rechargeable,Hybride,165,224,2025-04-01,2025,49290,2,2,true,false,technical_code
+a2f926a435977a9cb4bef2d6649c60d5,TVC-581483,TVC-581483,Peugeot,308,Base,Compacte,DIESEL,Diesel,Thermique,96,131,2021-03-01,2021,29790,2,2,true,false,technical_code
+a3214d7d25bdaaf45fdd7f487133cd73,TVC-572563,TVC-572563,Dacia,Duster,Confort,SUV,DIESEL,Diesel,Thermique,111,151,2019-08-01,2019,25790,1,1,false,false,technical_code
+a3dbf00ae9c2cbd7d495b352cafcbdeb,TVC-872353,TVC-872353,Citroën,C5 Aircross,Premium,SUV,DIESEL,Diesel,Thermique,136,185,2019-02-01,2019,39790,1,1,false,false,technical_code
+a40be7c47f5e83dc197492d7e5769eef,TVC-448706,TVC-448706,Dacia,Jogger,Confort,Familiale,PETROL,Essence,Thermique,145,197,2022-05-01,2022,30690,2,2,true,false,technical_code
+a4afb366d871f4dce72a1a27c63aeec6,TVC-115186,TVC-115186,Citroën,C5 Aircross,Confort,SUV,DIESEL,Diesel,Thermique,121,165,2025-05-01,2025,42990,2,2,true,false,technical_code
+a4d250f597f2dc16f84c964d3b83b0ba,TVC-795127,TVC-795127,MG,ZS,Confort,SUV,HYBRID,Hybride,Hybride,140,190,2022-03-01,2022,37290,1,1,false,false,technical_code
+a5d76d8d51524ac9e76957c08583dbe5,TVC-831989,TVC-831989,Volkswagen,Passat,Premium,Familiale,PETROL,Essence,Thermique,180,245,2025-03-01,2025,59690,2,2,true,false,technical_code
+a6b624755684501da8f724be19e07655,TVC-450856,TVC-450856,Dacia,Duster,Base,SUV,DIESEL,Diesel,Thermique,106,144,2025-08-01,2025,28790,2,2,true,false,technical_code
+a7141c3f02fa750fa6d3221fd9359404,TVC-536756,TVC-536756,Peugeot,208,Base,Citadine,DIESEL,Diesel,Thermique,70,95,2019-02-01,2019,16690,1,1,false,false,technical_code
+a73848d73d79effa398cb31a8574122b,TVC-151485,TVC-151485,Hyundai,Tucson,Confort,SUV,PETROL,Essence,Thermique,130,177,2024-02-01,2024,39690,2,2,true,false,technical_code
+a7f1251b4ac3cda5483f649e9e0f82e0,TVC-823571,TVC-823571,MG,ZS,Confort,SUV,PETROL,Essence,Thermique,135,184,2025-09-01,2025,36890,2,2,true,false,technical_code
+a82af72cfe173fafccc421bfedf20959,TVC-377966,TVC-377966,Citroën,C3,Confort,Citadine,PETROL,Essence,Thermique,90,122,2022-07-01,2022,17390,2,2,true,false,technical_code
+a89706da9b1a362c8d004e4423f23136,TVC-285497,TVC-285497,Hyundai,i20,Confort,Citadine,HYBRID,Hybride,Hybride,100,136,2020-01-01,2020,18690,1,1,false,false,technical_code
+a8dec8cad00a057a368f93e49565c586,TVC-365708,TVC-365708,Hyundai,Tucson,Base,SUV,PETROL,Essence,Thermique,115,156,2024-02-01,2024,36090,1,1,false,false,technical_code
+a8eead9cb823ffe6dadbfeaba71b3e77,TVC-454035,TVC-454035,Mercedes-Benz,A-Class,Confort,Compacte,DIESEL,Diesel,Thermique,111,151,2019-03-01,2019,44590,2,2,true,false,technical_code
+a8f942d061daa170b54b5eaa1d13af1c,TVC-104851,TVC-104851,Kia,Sportage,Confort,SUV,PETROL,Essence,Thermique,135,184,2025-09-01,2025,41090,2,2,true,false,technical_code
+a94d281c1ff481cd58b314a498f6ef57,TVC-529532,TVC-529532,Citroën,C3,Base,Citadine,PETROL,Essence,Thermique,75,102,2022-07-01,2022,15790,2,2,true,false,technical_code
+a9700e8e6f438863c93af5c5e12d30a7,TVC-160170,TVC-160170,Mercedes-Benz,C-Class,PREMIUM,Familiale,DIESEL,Diesel,Thermique,160,218,2025-05-06,2025,89590,1,1,false,false,technical_code
+a97038450a2324dc0be7ce45e3d5fb84,TVC-163471,TVC-163471,Fiat,Panda,Base,Citadine,PETROL,Essence,Thermique,80,109,2025-05-01,2025,16590,1,1,false,false,technical_code
+a99e9ef5cd690ca3bb78ed8b944f4d9e,KEY|VOLKSWAGEN|TIGUAN|BASE|2022|DIESEL,,Volkswagen,Tiguan,Base,SUV,DIESEL,Diesel,Thermique,101,137,2022-03-23,2022,40090,1,1,false,false,composite_key_no_code
+a9b5e4ff3132b660fd20bcc513235624,TVC-222749,TVC-222749,Peugeot,308,Confort,Compacte,PLUGIN_HYBRID,Hybride rechargeable,Hybride,160,218,2024-09-01,2024,45390,2,2,true,false,technical_code
+a9feb023ae3a4fcbeeb67ce11c33a6f5,TVC-337630,TVC-337630,Toyota,Corolla,Base,Compacte,HYBRID,Hybride,Hybride,103,140,2019-05-01,2019,28590,2,2,true,false,technical_code
+aa196cfa7b5fd2d3b0f662c963bc2ed1,TVC-719345,TVC-719345,Hyundai,Kona,Confort,SUV,PETROL,Essence,Thermique,130,177,2022-03-01,2022,37090,1,1,false,false,technical_code
+aa8322af0b619169b709638baba7ffcf,TVC-603428,TVC-603428,Volkswagen,Golf,Base,Compacte,DIESEL,Diesel,Thermique,106,144,2025-04-01,2025,35790,2,2,true,false,technical_code
+ab5a6b4d70808b1505865a3fcf3a7c7b,TVC-241882,TVC-241882,Volkswagen,Passat,Confort,Familiale,PLUGIN_HYBRID,Hybride rechargeable,Hybride,,,2025-03-23,2025,70990,1,1,false,false,technical_code
+abf7b81b4a075f1f78d2029e4fa043ce,TVC-795719,TVC-795719,Citroën,C4,Confort,Compacte,PETROL,Essence,Thermique,116,158,2024-05-01,2024,30990,2,2,true,false,technical_code
+ac2a7511b069f0f7843e3df5aeddf8bb,TVC-515550,TVC-515550,Volkswagen,Tiguan,Premium,SUV,PETROL,Essence,Thermique,155,211,2022-03-01,2022,46390,2,2,true,false,technical_code
+ac34d6ac24359e110e29876d8612a0e6,TVC-002746,TVC-002746,Peugeot,208,Base,Citadine,,Non renseignée,Non renseignée,75,102,2022-03-21,2022,17090,1,1,false,false,technical_code
+ac3a3037971a0d11536aae65222b920e,TVC-257882,TVC-257882,Citroën,C3,Premium,Citadine,PETROL,Essence,Thermique,115,156,2022-07-01,2022,19690,2,2,true,false,technical_code
+ac3dacb80872ba05f56bee98789c48af,TVC-359706,TVC-359706,Citroën,C4,Confort,Compacte,DIESEL,Diesel,Thermique,111,151,2021-06-01,2021,30190,2,2,true,false,technical_code
+ac57f5207a0be69971f61e7292d7d5ba,TVC-733953,TVC-733953,MG,ZS,Base,SUV,PETROL,Essence,Thermique,115,156,2022-03-01,2022,30190,2,2,true,false,technical_code
+ad393e84104b447ff87edb7c67d67b61,TVC-417234,TVC-417234,BMW,3 Series,Base,Familiale,PETROL,Essence,Thermique,130,177,2019-09-01,2019,52190,2,2,true,false,technical_code
+ad4200b70fa39beaefc4c7cb11dab66a,TVC-636730,TVC-636730,Renault,Clio,Premium,Citadine,PETROL,Essence,Thermique,115,156,2022-02-01,2022,20790,1,1,false,false,technical_code
+aeac50150c5a6e6d26c0dccf7acce83e,TVC-384462,TVC-384462,Mercedes-Benz,A-Class,Base,Compacte,DIESEL,Diesel,Thermique,96,131,2019-03-01,2019,40490,2,2,true,false,technical_code
+af6a6b67396935ed56eae721e38e3ab3,TVC-165438,TVC-165438,Mercedes-Benz,A-Class,Premium,Compacte,PLUGIN_HYBRID,Hybride rechargeable,Hybride,190,258,2025-03-01,2025,77790,2,2,true,false,technical_code
+af87597f818d83a9aa648b34c48b5fd5,TVC-156864,TVC-156864,Volkswagen,ID.3,Confort,Compacte,ELECTRIC,Électrique,Électrique,125,170,2020-08-01,2020,44590,2,2,true,false,technical_code
+afb0c3eaaef46534275f988c913b2505,TVC-440453,TVC-440453,Kia,Sportage,Base,SUV,DIESEL,Diesel,Thermique,106,144,2025-09-01,2025,40290,1,1,false,false,technical_code
+aff855e32be018876d9fcd0bbd69212d,TVC-251702,TVC-251702,Peugeot,508,Base,Familiale,PLUGIN_HYBRID,Hybride rechargeable,Hybride,175,238,2025-07-01,2025,61490,2,2,true,false,technical_code
+b13431c310b8656300dc0a6225ebcf83,TVC-036688,TVC-036688,Dacia,Jogger,Premium,Familiale,HYBRID,Hybride,Hybride,175,238,2022-05-01,2022,39090,2,2,true,false,technical_code
+b14ac6f1aad57fa380c37c16f09d1261,TVC-581772,TVC-581772,Fiat,500,Premium,Citadine,PETROL,Essence,Thermique,115,156,2022-04-01,2022,18690,2,2,true,false,technical_code
+b1fe5b9e849dd4c04ba91da73cc1c5ef,TVC-887781,TVC-887781,Toyota,Yaris,Confort,Citadine,HYBRID,Hybride,Hybride,105,143,2023-04-01,2023,21590,2,2,true,false,technical_code
+b2459048a097ef24ccb30b5084b65290,TVC-030770,TVC-030770,Mercedes-Benz,A-Class,Confort,Compacte,PETROL,Essence,Thermique,111,151,2019-03-01,2019,41190,2,2,true,false,technical_code
+b245a3ab7d5407dccd2ec604f4336627,UNMATCHED|CARCATALOG|CC-00490,,Peugeot,2008,Confort,SUV,ELECTRIC,Électrique,Électrique,165,224,,,52690,1,1,false,false,not_matched
+b284fe6647a447243465fddf70de3198,TVC-208975,TVC-208975,BMW,X1,Base,SUV,DIESEL,Diesel,Thermique,106,144,2025-03-01,2025,59690,2,2,true,false,technical_code
+b300d052bfce8349b3f3147d7891d1d2,TVC-049873,TVC-049873,MG,ZS,Premium,SUV,PETROL,Essence,Thermique,155,211,2022-03-01,2022,37790,2,2,true,false,technical_code
+b30c88fa1be1e6314442d5ba87250427,TVC-264575,TVC-264575,Hyundai,Tucson,Base,SUV,HYBRID,Hybride,Hybride,120,163,2021-08-10,2021,36390,1,1,false,false,technical_code
+b3242529c83765371ccea86b835c440f,TVC-805728,TVC-805728,Mercedes-Benz,C-Class,BASE,Familiale,,Non renseignée,Non renseignée,135,184,2022-09-05,2022,59890,1,1,false,false,technical_code
+b338d4ff3fb5c5f2d9c708f4d5444529,TVC-535753,TVC-535753,Tesla,Model Y,Premium,SUV,ELECTRIC,Électrique,Électrique,195,265,2024-01-01,2024,76690,2,2,true,false,technical_code
+b35ed02d4d84c1df99bf197a2cba0ffa,TVC-360092,TVC-360092,Volkswagen,ID.4,Confort,SUV,ELECTRIC,Électrique,Électrique,170,231,2024-09-01,2024,63390,2,2,true,false,technical_code
+b38e256c1998b152efe2fcac3db0c3c4,KEY|BMW|X1|BASE|2019|DIESEL,,BMW,X1,Base,SUV,DIESEL,Diesel,Thermique,96,131,2019-06-14,2019,48490,1,1,false,false,composite_key_no_code
+b3bfdafc054ae436d6135ceb57d4d2a8,TVC-475041,TVC-475041,BMW,3 Series,Base,Familiale,PLUGIN_HYBRID,Hybride rechargeable,Hybride,175,238,2025-02-01,2025,86590,2,2,true,false,technical_code
+b3d8c3cf88cd88e820243a3a20b59eae,TVC-674278,TVC-674278,Volkswagen,Polo,Confort,Citadine,PETROL,Essence,Thermique,85,116,2019-03-01,2019,17790,1,1,false,false,technical_code
+b3f192dc8042d494c4526c0295d68fe6,TVC-245322,TVC-245322,Kia,Picanto,Base,Citadine,PETROL,Essence,Thermique,70,95,2019-03-01,2019,14690,2,2,true,false,technical_code
+b410bbb7f57bcc48e5560b2f31365c82,TVC-154741,TVC-154741,Renault,Clio,Confort,Citadine,HYBRID,Hybride,Hybride,105,143,2022-02-01,2022,20490,1,1,false,false,technical_code
+b415c0021aa97cc6e31378f954818b5e,TVC-464265,TVC-464265,Kia,Sportage,Premium,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,205,279,2019-09-01,2019,51290,1,1,false,false,technical_code
+b449160239c6f4283b798b1a8537c63f,TVC-416563,TVC-416563,Volkswagen,Golf,Base,Compacte,PLUGIN_HYBRID,Hybride rechargeable,Hybride,150,204,2025-04-01,2025,44790,2,2,true,false,technical_code
+b4e314361269f46c74cff3e67535594b,TVC-146917,TVC-146917,Volkswagen,Tiguan,Base,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,170,231,2022-03-01,2022,50090,2,2,true,false,technical_code
+b59492e7c075b65f318ea900d0871f26,TVC-094758,TVC-094758,Volkswagen,Polo,Premium,Citadine,PETROL,Essence,Thermique,120,163,2025-05-01,2025,24890,2,2,true,false,technical_code
+b5ba3bfec85ae5c2764eda4106c90eeb,TVC-609205,TVC-609205,BMW,3 Series,Base,Familiale,DIESEL,Diesel,Thermique,110,150,2019-09-01,2019,56390,2,2,true,false,technical_code
+b5e4c12ac599fe77c4ef49f760b66e46,TVC-530927,TVC-530927,Hyundai,Tucson,Confort,SUV,HYBRID,Hybride,Hybride,140,190,2024-02-01,2024,44490,2,2,true,false,technical_code
+b648cd7a7a8f2f1df6c95f46a896fef5,TVC-548581,TVC-548581,Dacia,Duster,Confort,SUV,PETROL,Essence,Thermique,135,184,2025-08-01,2025,29290,1,1,false,false,technical_code
+b68d547b64f66286535b9f0dddb811b4,TVC-141721,TVC-141721,Kia,Niro,Base,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,170,231,2022-07-01,2022,45490,2,2,true,false,technical_code
+b6c48dc15cea13ca03219bbbcc9a9397,TVC-721740,TVC-721740,MG,MG4,Confort,Compacte,ELECTRIC,Électrique,Électrique,125,170,2022-04-01,2022,38890,2,2,true,false,composite_key
+b6cc037bb0f8658928f5beca9c344d37,TVC-866900,TVC-866900,BMW,X1,Base,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,170,231,2021-09-05,2021,67290,1,1,false,false,technical_code
+b710c0a8195d2d55c6355fa9d38e05d5,TVC-264105,TVC-264105,Citroën,C4,Premium,Compacte,PETROL,Essence,Thermique,136,185,2021-06-01,2021,31790,1,1,false,false,technical_code
+b7b06a56f5a23bb430b1cf7228b7c99e,TVC-375057,TVC-375057,Kia,Ceed,Confort,Compacte,PLUGIN_HYBRID,Hybride rechargeable,Hybride,160,218,2022-08-01,2022,40290,2,2,true,false,technical_code
+b7d3388127019b2beca2ed49bcbd3557,TVC-202529,TVC-202529,Hyundai,Tucson,Premium,SUV,DIESEL,Diesel,Thermique,141,192,2024-02-01,2024,48690,1,1,false,false,technical_code
+b80c88743a5b0b583a32af87ab486a9c,TVC-591224,TVC-591224,Mercedes-Benz,C-Class,Confort,Familiale,DIESEL,Diesel,Thermique,130,177,2022-09-01,2022,71090,2,2,true,false,technical_code
+b82f584e513197b4388fac5f04368833,TVC-647685,TVC-647685,Fiat,Panda,Base,Citadine,HYBRID,Hybride,Hybride,90,122,2022-07-01,2022,16790,2,2,true,false,technical_code
+b8374560765ab01d8923761159bdecaf,TVC-465743,TVC-465743,Fiat,500,Base,Citadine,PETROL,Essence,Thermique,70,95,2019-01-01,2019,13490,2,2,true,true,technical_code
+b84f8d6108721351d2a83657634eaa27,TVC-394633,TVC-394633,Volkswagen,Tiguan,Premium,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,215,292,2025-06-01,2025,69390,1,1,false,false,technical_code
+b8590f39f4361a81b5b427b413100a64,TVC-756257,TVC-756257,Volkswagen,T-Roc,Premium,SUV,PETROL,Essence,Thermique,150,204,2019-06-01,2019,41790,2,2,true,false,technical_code
+b998cae892d7b11762cd75466df3451d,TVC-770284,TVC-770284,Peugeot,3008,Base,SUV,DIESEL,Diesel,Thermique,96,131,2020-06-01,2020,35690,1,1,false,false,technical_code
+ba3ab6f536830d28240276c93ac066e5,TVC-029800,TVC-029800,Renault,Austral,Confort,SUV,PETROL,Essence,Thermique,125,170,2022-03-01,2022,37790,2,2,true,false,technical_code
+ba3b4a5ff5c394a16cd811775abd8d60,TVC-814878,TVC-814878,Kia,Ceed,Base,Compacte,DIESEL,Diesel,Thermique,96,131,2019-06-01,2019,26490,2,2,true,false,technical_code
+ba4e95998e27a9a896dc58898e194c47,TVC-346213,TVC-346213,Peugeot,208,Premium,Citadine,ELECTRIC,Électrique,Électrique,120,163,2025-01-01,2025,34390,2,2,true,false,technical_code
+ba53835dbda76c813a885953654f6eea,TVC-151600,TVC-151600,Renault,Clio,Base,Citadine,DIESEL,Diesel,Thermique,70,95,2019-03-01,2019,16190,1,1,false,false,technical_code
+ba9f664336157327b4725ad4c822be8a,TVC-341241,TVC-341241,Peugeot,308,Confort,Compacte,PETROL,Essence,Thermique,111,151,2021-03-01,2021,30290,2,2,true,false,technical_code
+bb70c44cc5160d371e42aac037be759a,TVC-494014,TVC-494014,Peugeot,508,Premium,Familiale,PETROL,Essence,Thermique,180,245,2025-07-24,2025,56990,1,1,false,false,technical_code
+bb968d9967e57641b0e8230b69b8cf8b,TVC-568803,TVC-568803,Dacia,Duster,Confort,SUV,HYBRID,Hybride,Hybride,115,156,2025-08-01,2025,32890,3,2,true,true,technical_code
+bc04e9a33a79f8d7499e19a2ab94402d,TVC-557074,TVC-557074,Kia,Sportage,Premium,SUV,PETROL,Essence,Thermique,150,204,2019-09-01,2019,37990,2,2,true,false,technical_code
+bcae051653a2fc2a9b17907c2d84cf0c,TVC-124674,TVC-124674,Peugeot,3008,Confort,SUV,ELECTRIC,Électrique,Électrique,170,231,2023-08-01,2023,58390,1,1,false,false,technical_code
+bcb976f7f3fad7fac0bf4d3bdb09a8c0,TVC-707429,TVC-707429,Toyota,Corolla,Premium,Compacte,HYBRID,Hybride,Hybride,143,194,2019-05-01,2019,35690,1,1,false,false,technical_code
+bceee7cd9b64bcee3b27cf02069907e4,TVC-735541,TVC-735541,Peugeot,208,Confort,Citadine,DIESEL,Diesel,Thermique,85,116,2019-02-01,2019,18390,2,2,true,false,composite_key
+bd20eec43b73de06a7dc99685c516ca7,TVC-238424,TVC-238424,Volkswagen,Passat,Base,Familiale,PLUGIN_HYBRID,Hybride rechargeable,Hybride,165,224,2019-07-01,2019,52490,1,1,false,false,technical_code
+bd2ba867c4f3f6a0213af272dab70121,TVC-465093,TVC-465093,Tesla,Model 3,Confort,Familiale,ELECTRIC,Électrique,Électrique,215,292,2019-08-01,2019,65990,1,1,false,false,technical_code
+bd45bf8968094164ce8e073fccfe5ce1,TVC-454509,TVC-454509,MG,ZS,Confort,SUV,ELECTRIC,Électrique,Électrique,170,231,2022-03-01,2022,48190,2,2,true,false,technical_code
+bd65ad0dce8f1b8c3c1fd5918b6de37f,TVC-659144,TVC-659144,Kia,Sportage,Premium,SUV,HYBRID,Hybride,Hybride,160,218,2019-09-01,2019,42490,2,2,true,false,technical_code
+be0d42ec3780e79145f6a550b8c62036,TVC-575927,TVC-575927,Hyundai,i20,Base,Citadine,HYBRID,Hybride,Hybride,90,122,2023-05-01,2023,18890,2,2,true,false,technical_code
+be326278c7622c84f608136faf95ed53,TVC-105886,TVC-105886,Renault,Austral,Base,SUV,PETROL,Essence,Thermique,110,150,2022-03-01,2022,34390,2,2,true,false,technical_code
+be3a1e89b27ecc219bd23337c9a8b451,TVC-867248,TVC-867248,Volkswagen,T-Roc,Base,SUV,DIESEL,Diesel,Thermique,106,144,2025-02-01,2025,44390,2,2,true,false,technical_code
+be44a94c388a09ff7ff0688c051c66fc,TVC-772661,TVC-772661,Fiat,500,Base,Citadine,PETROL,Essence,Thermique,75,102,2022-04-22,2022,14990,1,1,false,false,technical_code
+be4f861335fd2e2e642950137bb43295,TVC-307832,TVC-307832,Volkswagen,Passat,Premium,Familiale,DIESEL,Diesel,Thermique,160,218,2025-03-01,2025,64490,2,2,true,false,technical_code
+beafb6df2cf254385f76297620786f78,TVC-467012,TVC-467012,Toyota,Yaris Cross,Confort,SUV,HYBRID,Hybride,Hybride,140,190,2024-07-01,2024,46290,2,2,true,false,technical_code
+c019c0a3373ece4e83fd6b7fe0857270,TVC-480417,TVC-480417,Volkswagen,ID.3,Premium,Compacte,ELECTRIC,Électrique,Électrique,155,211,2023-05-01,2023,56190,2,2,true,false,technical_code
+c069934ff2ef6d0a168cda5bb2825b3a,TVC-212530,TVC-212530,BMW,3 Series,Confort,Familiale,DIESEL,Diesel,Thermique,125,170,2019-09-01,2019,61990,2,2,true,false,technical_code
+c06d81673110cc0e1b7d4f781b1214d5,TVC-702419,TVC-702419,Volkswagen,Golf,Premium,Compacte,DIESEL,Diesel,Thermique,146,199,2025-04-01,2025,44790,2,2,true,false,technical_code
+c15f9530da0b6e3358a241d71249e3aa,TVC-396073,TVC-396073,Hyundai,Tucson,Base,SUV,DIESEL,Diesel,Thermique,96,131,2021-08-01,2021,35090,2,2,true,false,technical_code
+c197dbcba504bca6fe0dabd648b3cdfc,TVC-493587,TVC-493587,Toyota,C-HR,Base,SUV,HYBRID,Hybride,Hybride,130,177,2025-04-01,2025,43490,2,2,true,false,technical_code
+c1cac9e0995c4d10df27f89ed42cffd1,TVC-160316,TVC-160316,Toyota,C-HR,Confort,SUV,HYBRID,Hybride,Hybride,140,190,2022-02-01,2022,43190,2,2,true,false,technical_code
+c228336d3e7b1c4c0e6c2e9f40607e76,TVC-021166,TVC-021166,Volkswagen,Golf,Base,Compacte,DIESEL,Diesel,Thermique,101,137,2022-02-01,2022,32290,1,1,false,false,technical_code
+c22a9b1d30adb852f15fd78c05e3c8ee,TVC-196572,TVC-196572,Kia,Ceed,Premium,Compacte,DIESEL,Diesel,Thermique,146,199,2025-03-01,2025,40690,2,2,true,false,technical_code
+c2f4ccd77715f9f20a584315c9ed0c1d,TVC-826611,TVC-826611,Renault,Clio,Base,Citadine,PETROL,Essence,Thermique,70,95,2019-03-01,2019,14990,2,2,true,false,technical_code
+c318f1c67f41f054ac4f0f094c1c4c0e,TVC-605356,TVC-605356,Fiat,500,Premium,Citadine,PETROL,Essence,Thermique,110,150,2019-01-01,2019,16890,2,2,true,false,technical_code
+c33b68069273bc42ffbc32f8312dbba8,TVC-688799,TVC-688799,Volkswagen,Passat,Base,Familiale,DIESEL,Diesel,Thermique,110,150,2019-07-01,2019,41990,1,1,false,false,technical_code
+c34ce0001c38b93d5fe4285097706385,TVC-796133,TVC-796133,Volkswagen,Passat,Premium,Familiale,PETROL,Essence,Thermique,170,231,2019-07-01,2019,48590,2,2,true,false,technical_code
+c37b35ad5d08eaa2b5ddecbf55af34fc,TVC-112832,TVC-112832,Renault,Megane E-Tech,Premium,Compacte,ELECTRIC,Électrique,Électrique,155,211,2025-02-01,2025,55690,1,1,false,false,technical_code
+c3e631e721143b9d452b451931791572,TVC-041234,TVC-041234,Dacia,Spring,Base,Citadine,ELECTRIC,Électrique,Électrique,70,95,2021-07-01,2021,16290,2,2,true,false,technical_code
+c41e5011da96b8ec457e6f1c0b4cd158,TVC-056776,TVC-056776,Renault,Megane E-Tech,Confort,Compacte,ELECTRIC,Électrique,Électrique,125,170,2022-05-01,2022,44190,1,1,false,false,technical_code
+c4d6b7bd8315381d84421ab946092d47,TVC-739118,TVC-739118,Toyota,RAV4,Base,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,175,238,2025-01-01,2025,52490,2,2,true,false,technical_code
+c5121db70f914040bbc63fa8fbae6b93,TVC-861799,TVC-861799,Hyundai,i20,Premium,Citadine,PETROL,Essence,Thermique,115,156,2023-05-01,2023,21090,2,2,true,false,technical_code
+c58141a91dde8adfefa5cf1dc1533c55,KEY|DACIA|JOGGER|PREMIUM|2025|PETROL,,Dacia,Jogger,Premium,Familiale,PETROL,Essence,Thermique,175,238,2025-08-03,2025,38690,1,1,false,false,composite_key_no_code
+c583e7c4799855fa6a6aff534ee37484,TVC-220444,TVC-220444,Renault,Clio,Premium,Citadine,HYBRID,Hybride,Hybride,135,184,2025-09-01,2025,25790,1,1,false,false,technical_code
+c5d72c79a4be260c434a55ed07281705,TVC-084418,TVC-084418,BMW,X1,Confort,SUV,DIESEL,Diesel,Thermique,121,165,2025-03-01,2025,65590,2,2,true,false,technical_code
+c5db68c921fa5c8462a8afaa49b404d5,TVC-059045,TVC-059045,Peugeot,3008,Premium,SUV,PETROL,Essence,Thermique,155,211,2023-08-01,2023,45790,2,2,true,false,technical_code
+c5e1385894f1c0979d4195adbd40a536,TVC-681348,TVC-681348,Peugeot,308,Premium,Compacte,PETROL,Essence,Thermique,141,192,2024-09-01,2024,38190,2,2,true,false,technical_code
+c6450673113ab18bf2dcd64136c51c98,TVC-607299,TVC-607299,Hyundai,i20,Confort,Citadine,HYBRID,Hybride,Hybride,105,143,2023-05-01,2023,20790,1,1,false,false,technical_code
+c68c3cb5ac8e9b78b5b9a4202198adcf,TVC-468877,TVC-468877,Kia,Ceed,Base,Compacte,PLUGIN_HYBRID,Hybride rechargeable,Hybride,145,197,2022-08-01,2022,36690,1,1,false,false,technical_code
+c6a2b5635120b177ccf0b35d7effbd05,TVC-183383,TVC-183383,Fiat,Panda,Premium,Citadine,HYBRID,Hybride,Hybride,130,177,2022-07-01,2022,20990,2,2,true,false,technical_code
+c6cbfc20740707f7991161a35afae944,TVC-545709,TVC-545709,Volkswagen,ID.3,Premium,Compacte,ELECTRIC,Électrique,Électrique,150,204,2020-08-01,2020,50690,2,2,true,false,technical_code
+c77a90e65139e08e07c1beb0b3676804,TVC-741728,TVC-741728,Volkswagen,Passat,Base,Familiale,DIESEL,Diesel,Thermique,120,163,2025-03-01,2025,51590,1,1,false,false,technical_code
+c7faa87d1aff69f930d35c0fb59d0576,KEY|CITROËN|C3|PREMIUM|2019|PETROL,,Citroën,C3,Premium,Citadine,PETROL,Essence,Thermique,110,150,2019-02-01,2019,17790,2,2,true,false,composite_key_no_code
+c8b6fea0b640853691605e8e38108c97,TVC-406585,TVC-406585,Toyota,RAV4,Premium,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,215,292,2025-01-01,2025,65590,1,1,false,false,technical_code
+c9183789df0bd79f651ed4fc9f50630f,TVC-763708,TVC-763708,Peugeot,508,Confort,Familiale,PETROL,Essence,Thermique,150,204,2022-08-01,2022,45190,2,2,true,false,technical_code
+c9ad8b3cec6e5bb505c87d85b88b6001,TVC-169015,TVC-169015,Renault,Scenic E-Tech,Premium,SUV,ELECTRIC,Électrique,Électrique,190,258,2024-07-01,2024,66690,1,1,false,false,technical_code
+c9d798c221a2bd1633bdd8c1548accab,TVC-255690,TVC-255690,MG,ZS,Premium,SUV,PETROL,Essence,Thermique,160,218,2025-09-01,2025,41890,2,2,true,false,technical_code
+ca76ebccecd4380ce218428353322f00,TVC-347416,TVC-347416,BMW,X1,Premium,SUV,DIESEL,Diesel,Thermique,136,185,2019-06-01,2019,60690,2,2,true,false,technical_code
+cb4825f29f77afa93186416ed7eb074a,TVC-891479,TVC-891479,BMW,3 Series,Confort,Familiale,PETROL,Essence,Thermique,155,211,2025-02-01,2025,70590,2,2,true,false,technical_code
+cb7fc661743c5adde011fcab3d29b95a,KEY|VOLKSWAGEN|POLO|CONFORT|2018|PETROL,,Volkswagen,POLO,Confort,Citadine,PETROL,Essence,Thermique,85,116,2018-03-03,2018,17790,1,1,false,false,composite_key_no_code
+cb810026e2a11d5aefbe2faa67bcbb49,TVC-474256,TVC-474256,Hyundai,Kona,Base,SUV,PETROL,Essence,Thermique,110,150,2019-02-01,2019,30390,2,2,true,true,technical_code
+cb8afc7b7ad48cfde9e658590b2cd074,TVC-307265,TVC-307265,Volkswagen,Passat,Confort,Familiale,PLUGIN_HYBRID,Hybride rechargeable,Hybride,180,245,2019-07-01,2019,57690,2,2,true,false,technical_code
+cba7d508b4f832a76cbeaf784fbd8fec,TVC-112202,TVC-112202,Dacia,Jogger,Premium,Familiale,HYBRID,Hybride,Hybride,180,245,2025-08-01,2025,43390,1,1,false,false,technical_code
+cc17ce00677cfe07796e4a3d6ed78ac9,TVC-087866,TVC-087866,Volkswagen,Passat,Confort,Familiale,PLUGIN_HYBRID,Hybride rechargeable,Hybride,185,252,2022-04-01,2022,63990,2,2,true,false,composite_key
+cc4eb27be0658c8012b300259a230e86,TVC-011188,TVC-011188,Kia,Niro,Premium,SUV,ELECTRIC,Électrique,Électrique,190,258,2019-07-01,2019,55090,1,1,false,false,technical_code
+ccc383d26b5338a03a893fbf06dd6746,TVC-351128,TVC-351128,Peugeot,308,Premium,Compacte,ELECTRIC,Électrique,Électrique,155,211,2024-09-01,2024,55390,2,2,true,false,technical_code
+ccc3b97e04e49a3123823b7e84ecbea5,TVC-638988,TVC-638988,Peugeot,2008,Premium,SUV,ELECTRIC,Électrique,Électrique,195,265,2023-03-01,2023,66390,2,2,true,false,technical_code
+ccc6bf3be69860ecc3492734ab977c4d,TVC-162357,TVC-162357,Peugeot,2008,Base,SUV,PETROL,Essence,Thermique,110,150,2020-02-01,2020,32990,2,2,true,false,technical_code
+ccc969c0403284e415510304459135fe,TVC-220494,TVC-220494,Volkswagen,Tiguan,Confort,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,180,245,2019-02-01,2019,49690,2,2,true,false,technical_code
+cd4b01a7d67e730d671319161afa9cea,TVC-491275,TVC-491275,Citroën,C5 Aircross,Premium,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,210,286,2022-07-01,2022,55090,2,2,true,false,technical_code
+cdc72ae0485ef9d8282488b3f5547f8e,TVC-757443,TVC-757443,Citroën,C5 Aircross,Base,SUV,DIESEL,Diesel,Thermique,96,131,2019-02-01,2019,31790,2,2,true,false,composite_key
+ce3538279ddbfe44cff22207bd6ade38,TVC-856168,TVC-856168,Hyundai,Kona,Premium,SUV,PETROL,Essence,Thermique,160,218,2025-07-01,2025,46690,2,2,true,false,technical_code
+ce6e42ad850a676d77f8f792ffde85fe,TVC-217465,TVC-217465,Mercedes-Benz,GLA,Base,SUV,PETROL,Essence,Thermique,115,156,2023-09-01,2023,53390,2,2,true,false,technical_code
+cec28536251ba00a5044e504c2d560e6,TVC-700681,TVC-700681,Toyota,RAV4,Premium,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,205,279,2019-09-01,2019,53390,2,2,true,false,technical_code
+cee1e4ae9d9b3d36408c1bee917a017e,TVC-686145,TVC-686145,Renault,Megane E-Tech,Base,Compacte,ELECTRIC,Électrique,Électrique,110,150,2022-05-01,2022,40190,2,2,true,false,technical_code
+cf1fd35b8a8cd59b3898a1f0f551a8a6,TVC-300348,TVC-300348,Mercedes-Benz,A-Class,Base,Compacte,PLUGIN_HYBRID,Hybride rechargeable,Hybride,145,197,2022-01-01,2022,56090,2,2,true,false,technical_code
+cf2bbe94ceec4d6ca314e6fab8a6b5d6,TVC-085287,TVC-085287,Renault,Clio,Confort,Citadine,PETROL,Essence,Thermique,90,122,2022-02-01,2022,18290,1,1,false,false,technical_code
+cfca78799e856d2006fcbc253d681d60,TVC-441760,TVC-441760,Peugeot,3008,Premium,SUV,DIESEL,Diesel,Thermique,136,185,2020-06-01,2020,44590,2,2,true,false,technical_code
+cfcbcac4984a54e7007a6e0e2335ab6a,TVC-845910,TVC-845910,Kia,Ceed,Confort,Compacte,PETROL,Essence,Thermique,121,165,2025-03-01,2025,33090,2,2,true,false,technical_code
+cfe641cbf17637cccbed9e4e5f074cd9,TVC-010253,TVC-010253,Toyota,bZ4X,Confort,SUV,ELECTRIC,Électrique,Électrique,170,231,2025-02-01,2025,61990,1,1,false,false,technical_code
+cff085cd5f34619f0a87da7ef47bfe2b,TVC-751568,TVC-751568,Volkswagen,Tiguan,Premium,SUV,PETROL,Essence,Thermique,150,204,2019-02-01,2019,41790,1,1,false,false,technical_code
+cffdc166843271b400dde4807cbd6fa6,TVC-606383,TVC-606383,Mercedes-Benz,A-Class,Confort,Compacte,PETROL,Essence,Thermique,116,158,2022-01-01,2022,45690,2,2,true,false,technical_code
+d0090d2ad086d90af114629ffccb1f46,TVC-781618,TVC-781618,Mercedes-Benz,A-Class,Confort,Compacte,PETROL,Essence,Thermique,121,165,2025-03-01,2025,50690,2,2,true,false,technical_code
+d05186b2dc7b4fd906023eb1f0bd3dcd,TVC-709940,TVC-709940,Volkswagen,T-Roc,Confort,SUV,PETROL,Essence,Thermique,135,184,2025-02-01,2025,45290,1,1,false,false,technical_code
+d0965f392d721cb39bbca9afb2118cf3,TVC-774668,TVC-774668,Hyundai,Ioniq 5,Premium,SUV,ELECTRIC,Électrique,Électrique,195,265,2024-06-01,2024,65390,2,2,true,false,technical_code
+d09b141dd0e745baae0e08df35c2489d,TVC-646293,TVC-646293,Mercedes-Benz,GLA,Confort,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,180,245,2020-09-01,2020,71490,2,2,true,false,technical_code
+d0c0fdc8172d516d3bdc504dc7043406,TVC-563126,TVC-563126,Renault,Clio,Premium,Citadine,HYBRID,Hybride,Hybride,130,177,2022-02-01,2022,23290,2,2,true,false,technical_code
+d0d8c6a0cf316a94900fe130bf002c5e,TVC-656764,TVC-656764,Kia,Sportage,Confort,SUV,DIESEL,Diesel,Thermique,121,165,2025-09-01,2025,44390,2,2,true,false,technical_code
+d1283e3cabb74ad792e480d7a79884d9,TVC-184929,TVC-184929,BMW,1 Series,Confort,Compacte,DIESEL,Diesel,Thermique,116,158,2022-07-01,2022,47690,2,2,true,false,technical_code
+d1559d2c3383f279d6823f2c0a69a902,TVC-229620,TVC-229620,Hyundai,i20,Confort,Citadine,PETROL,Essence,Thermique,85,116,2020-01-01,2020,16690,1,1,false,false,technical_code
+d1b3bec8d2162dd4e5d4e3f20b4a2411,TVC-443669,TVC-443669,Toyota,RAV4,Premium,SUV,HYBRID,Hybride,Hybride,170,231,2025-01-01,2025,54390,2,2,true,false,composite_key
+d1ca592b41a26104764beb954e30154e,TVC-218132,TVC-218132,Hyundai,Kona,Confort,SUV,ELECTRIC,Électrique,Électrique,165,224,2019-02-01,2019,48490,1,1,false,false,technical_code
+d1f07a5bd31f49f91e900ed6be7ff50c,TVC-211539,TVC-211539,Mercedes-Benz,A-Class,Base,Compacte,PETROL,Essence,Thermique,101,137,2022-01-01,2022,41590,1,1,false,false,technical_code
+d21ff4ea3cb9d35c2075dcadf8a70146,TVC-307250,TVC-307250,Volkswagen,Passat,Premium,Familiale,DIESEL,Diesel,Thermique,150,204,2019-07-01,2019,52490,1,1,false,false,technical_code
+d27ff4b880825804b8d149ed210624df,TVC-039644,TVC-039644,Peugeot,3008,Premium,SUV,DIESEL,Diesel,Thermique,141,192,2023-08-01,2023,49490,2,2,true,false,technical_code
+d28251ae8f4a3db17019dd218547ae09,TVC-672664,TVC-672664,Renault,Clio,Base,Citadine,HYBRID,Hybride,Hybride,90,122,2022-02-01,2022,18590,2,2,true,false,technical_code
+d2e47b6bc987ebac95974cf342b4e1a9,TVC-227950,TVC-227950,MG,ZS,Confort,SUV,PETROL,Essence,Thermique,125,170,2019-04-01,2019,29990,2,2,true,false,technical_code
+d335ef5a0eb165ce27177fe7faf76e07,TVC-307054,TVC-307054,Hyundai,Tucson,Base,SUV,PETROL,Essence,Thermique,110,150,2021-08-04,2021,32490,1,1,false,false,technical_code
+d35d651feaeebeebb8d0ee32dfdf3672,TVC-385086,TVC-385086,Dacia,Sandero,Confort,Citadine,PETROL,Essence,Thermique,85,116,2019-02-01,2019,11590,1,1,false,false,technical_code
+d3c1b0f9b85e5d4a6c146d7c22917ee0,TVC-268800,TVC-268800,BMW,3 Series,Confort,Familiale,PETROL,Essence,Thermique,145,197,2019-09-01,2019,57390,2,2,true,false,technical_code
+d41f5ec2daa9e05ed916dc674efeaf46,TVC-403145,TVC-403145,Citroën,C4,Base,Compacte,PETROL,Essence,Thermique,101,137,2024-05-01,2024,28190,2,2,true,false,technical_code
+d4395538520820d67aa570dddd8febe6,TVC-416315,TVC-416315,Fiat,Panda,Confort,Citadine,PETROL,Essence,Thermique,95,129,2025-05-01,2025,18290,2,2,true,false,technical_code
+d4483f573823c9eee30210becafce68c,KEY|FIAT|PANDA|CONFORT|2025|HYBRID,,Fiat,Panda,Confort,Citadine,HYBRID,Hybride,Hybride,110,150,2025-05-04,2025,20390,1,1,false,false,composite_key_no_code
+d46d6405346a71bc1001d412e840e3d5,TVC-212575,TVC-212575,Volkswagen,Golf,Confort,Compacte,DIESEL,Diesel,Thermique,121,165,2025-04-01,2025,39390,2,2,true,false,technical_code
+d46f28f46616f0daa11a9b4fb52e4058,TVC-339098,TVC-339098,Hyundai,Kona,Base,SUV,HYBRID,Hybride,Hybride,125,170,2022-03-01,2022,37690,2,2,true,false,technical_code
+d4e661aefc05378a76882f7dc4b59aaf,TVC-302488,TVC-302488,Fiat,Panda,Base,Citadine,PETROL,Essence,Thermique,75,102,2022-07-01,2022,14990,2,2,true,false,technical_code
+d4f27987b53a3a8d500b289d88c265dd,TVC-342098,TVC-342098,Kia,Niro,Premium,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,205,279,2019-07-01,2019,51290,2,2,true,false,technical_code
+d510beda2f15d2ad687cbd08598c12b9,TVC-658619,TVC-658619,Mercedes-Benz,GLA,Confort,SUV,DIESEL,Diesel,Thermique,116,158,2023-09-01,2023,63390,2,2,true,false,technical_code
+d51148e2777f839212fdff614209115a,TVC-338248,TVC-338248,Citroën,C3,Confort,Citadine,DIESEL,Diesel,Thermique,90,122,2022-07-01,2022,18790,1,1,false,false,technical_code
+d5424f05bd71466b0541015e1796c0b3,TVC-807517,TVC-807517,Tesla,Model 3,Base,Familiale,ELECTRIC,Électrique,Électrique,205,279,2022-07-01,2022,66590,2,2,true,false,technical_code
+d58b616c0235674010ac2b90f9dfadc7,TVC-166171,TVC-166171,Peugeot,508,Confort,Familiale,PLUGIN_HYBRID,Hybride rechargeable,Hybride,185,252,2022-08-11,2022,61090,1,1,false,false,technical_code
+d5d6e1360a5bdf901e4c005a24ac66c1,TVC-035785,TVC-035785,Peugeot,308,Base,Compacte,PLUGIN_HYBRID,Hybride rechargeable,Hybride,140,190,2021-03-01,2021,37190,1,1,false,false,technical_code
+d6b88a7896344694d34e5b6cb177eb0b,TVC-845525,TVC-845525,Kia,Sportage,Base,SUV,PETROL,Essence,Thermique,120,163,2025-09-01,2025,37290,2,2,true,false,technical_code
+d6c4cbcbaa486200767c3d56f53e24de,TVC-815940,TVC-815940,Toyota,C-HR,Confort,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,180,245,2019-06-23,2019,46990,1,1,false,false,technical_code
+d7b513f3b3229697e79f12293aa0afce,TVC-897649,TVC-897649,BMW,3 Series,Premium,Familiale,DIESEL,Diesel,Thermique,155,211,2022-06-01,2022,78090,2,2,true,false,technical_code
+d80aa2db6e64ca1c2252947b8ca9ca46,TVC-322010,TVC-322010,Fiat,Panda,Confort,Citadine,PETROL,Essence,Thermique,90,122,2022-07-01,2022,16490,2,2,true,false,technical_code
+d82e83b6f658d1e7039ebefd5e8b9fed,TVC-666318,TVC-666318,Renault,Clio,Base,Citadine,PETROL,Essence,Thermique,80,109,2025-09-01,2025,18390,2,2,true,false,technical_code
+d8c971d12f0df9aba8570d34389dc952,KEY|BMW|X1|CONFORT|2022|PETROL,,BMW,X1,Confort,SUV,PETROL,Essence,Thermique,130,177,2022-09-10,2022,54790,1,1,false,false,composite_key_no_code
+d93d4549c0a621af6af35a09a7ea65ba,TVC-660626,TVC-660626,Fiat,Tipo,Base,Compacte,PETROL,Essence,Thermique,96,131,2019-03-01,2019,22490,1,1,false,false,technical_code
+d95e53b0712db50db8a6955330f0a9ff,TVC-766621,TVC-766621,Volkswagen,Golf,Base,Compacte,PETROL,Essence,Thermique,106,144,2025-04-01,2025,33190,2,2,true,false,technical_code
+d96444b937ca61fbf6d0c151f663fb1e,TVC-209538,TVC-209538,MG,HS,Premium,SUV,PETROL,Essence,Thermique,150,204,2019-09-01,2019,34090,2,2,true,false,technical_code
+d99285ecbdc44b94b50d27f97ec02f70,TVC-344229,TVC-344229,Hyundai,Tucson,Premium,SUV,HYBRID,Hybride,Hybride,165,224,2024-02-01,2024,50490,2,2,true,false,technical_code
+d9cd6f50223d4fe46cc4df4486f122a3,UNMATCHED|CARCATALOG|CC-00147,,BMW,1 Series,PREMIUM,Compacte,PETROL,Essence,Thermique,146,199,,,55690,1,1,false,false,not_matched
+daa009dd9ba277aebfd672be1530d036,TVC-174922,TVC-174922,BMW,1 Series,Confort,Compacte,PETROL,Essence,Thermique,116,158,2022-07-01,2022,44190,2,2,true,false,technical_code
+daaff18c911ccbd57fb902343c4e1c68,TVC-243392,TVC-243392,Volkswagen,Golf,Confort,Compacte,PETROL,Essence,Thermique,116,158,2022-02-01,2022,32890,1,1,false,false,technical_code
+dab31aacc9eca2b341cdb39fe5eba34f,TVC-457920,TVC-457920,Volkswagen,T-Roc,Base,SUV,DIESEL,Diesel,Thermique,101,137,2022-09-01,2022,40090,2,2,true,false,technical_code
+dc53168707856dc722ae01ddd2455ca6,TVC-613217,TVC-613217,Peugeot,208,Premium,Citadine,PETROL,Essence,Thermique,120,163,2025-01-01,2025,23690,2,2,true,false,composite_key
+dc8de284efa5d8c11d633e7c8d8d60c2,TVC-254074,TVC-254074,Peugeot,208,Confort,Citadine,DIESEL,Diesel,Thermique,95,129,2025-01-01,2025,22590,2,2,true,false,technical_code
+dcc37a8ec9b6b542a137a65d10ee4e6d,TVC-777058,TVC-777058,Peugeot,308,Premium,Compacte,DIESEL,Diesel,Thermique,136,185,2021-03-01,2021,37190,2,2,true,false,technical_code
+dd0b763cfb2b95f27c73b2cd51962115,TVC-768889,TVC-768889,Peugeot,2008,Base,SUV,ELECTRIC,Électrique,Électrique,150,204,2020-02-01,2020,47890,2,2,true,false,technical_code
+dd7a140a3bb750e7572284b57ec78529,TVC-464756,TVC-464756,Citroën,C5 Aircross,Premium,SUV,PETROL,Essence,Thermique,150,204,2019-02-01,2019,36790,1,1,false,false,technical_code
+de1026117a9a9865e65b32294c26357b,TVC-697100,TVC-697100,Renault,Austral,Premium,SUV,HYBRID,Hybride,Hybride,160,218,2022-03-01,2022,48090,2,2,true,false,technical_code
+de1d46d8cee12ada9ce1181a2dee7e76,TVC-103998,TVC-103998,Hyundai,Kona,Premium,SUV,HYBRID,Hybride,Hybride,160,218,2019-02-01,2019,42490,1,1,false,false,technical_code
+dea789df5b363d9e09ce680784091cdc,TVC-250763,TVC-250763,BMW,X1,Base,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,165,224,2019-06-01,2019,60690,1,1,false,false,technical_code
+df2f3d0bb652481fae8d53d5ce55e545,TVC-825084,TVC-825084,Peugeot,3008,Base,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,165,224,2020-06-01,2020,44590,2,2,true,false,technical_code
+df3911fbdf808157ed42a7cb7c464bf1,TVC-649496,TVC-649496,Renault,Megane E-Tech,Confort,Compacte,ELECTRIC,Électrique,Électrique,130,177,2025-02-01,2025,48990,2,2,true,false,technical_code
+df461d4a7c2f9ca7b67d7d063e1bf4ac,TVC-237952,TVC-237952,Fiat,Panda,Base,Citadine,PETROL,Essence,Thermique,70,95,2019-04-12,2019,13490,1,1,false,false,technical_code
+df776c3c507e26fd9c8d354bd871f326,TVC-141543,TVC-141543,MG,HS,Base,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,175,238,2025-05-01,2025,45290,2,2,true,false,technical_code
+dfda0ae78bc563a60ad39a4b276cb7b7,TVC-012303,TVC-012303,Renault,Austral,Confort,SUV,PETROL,Essence,Thermique,130,177,2025-09-01,2025,41890,1,1,false,false,technical_code
+e028470f12056b82124172e208caccf8,TVC-224644,TVC-224644,Volkswagen,Golf,Premium,Compacte,PETROL,Essence,Thermique,141,192,2022-02-01,2022,,2,2,true,false,technical_code
+e0378d274e05e6c760baf689c3da111e,TVC-589470,TVC-589470,BMW,1 Series,Base,Compacte,PETROL,Essence,Thermique,101,137,2022-07-01,2022,40190,2,2,true,false,technical_code
+e08b9f576ffa120dbd733de9a1529108,TVC-569603,TVC-569603,Peugeot,508,Base,Familiale,PETROL,Essence,Thermique,130,177,2019-05-01,2019,37090,2,2,true,false,technical_code
+e0b7c8543720a2bbae39cd31749083c9,TVC-299933,TVC-299933,Peugeot,2008,Premium,SUV,ELECTRIC,Électrique,Électrique,190,258,2020-02-01,2020,59890,2,2,true,false,composite_key
+e101c06a3db4ae9fa2455b6aedd78196,TVC-353335,TVC-353335,Volkswagen,ID.4,Confort,SUV,ELECTRIC,Électrique,Électrique,165,224,2021-09-01,2021,57190,2,2,true,false,technical_code
+e116951d0ae83c1c0727f4390714d52b,KEY|FIAT|500|BASE|2019|HYBRID,,Fiat,500,Base,Citadine,HYBRID,Hybride,Hybride,85,116,2019-01-25,2019,15090,1,1,false,false,composite_key_no_code
+e14a64006e800e332389371ddfbe2a59,TVC-032722,TVC-032722,Citroën,C3,Premium,Citadine,DIESEL,Diesel,Thermique,110,150,2019-02-01,2019,19190,2,2,true,false,technical_code
+e17abcbb9839abca7f81a10a763867fd,TVC-685344,TVC-685344,Mercedes-Benz,A-Class,Premium,Compacte,PLUGIN_HYBRID,Hybride rechargeable,Hybride,185,252,2022-01-01,2022,70190,2,2,true,false,technical_code
+e188743d1ddb5d34ecdd6f51b2382703,TVC-730633,TVC-730633,Dacia,Jogger,Premium,Familiale,PETROL,Essence,Thermique,170,231,2022-05-01,2022,34890,2,2,true,false,technical_code
+e1bd021b92aefcc4de567a8e6bc5e404,TVC-376748,TVC-376748,Kia,Ceed,Premium,Compacte,PLUGIN_HYBRID,Hybride rechargeable,Hybride,190,258,2025-03-01,2025,50790,2,2,true,false,technical_code
+e24baba5593a73d78353d01892ca8f52,TVC-053280,TVC-053280,Peugeot,508,Confort,Familiale,PETROL,Essence,Thermique,155,211,2025-07-01,2025,50090,2,2,true,false,technical_code
+e27afab622d68199f53b712451151efe,TVC-019650,TVC-019650,BMW,i4,Base,Familiale,ELECTRIC,Électrique,Électrique,205,279,2025-01-01,2025,92990,1,1,false,false,technical_code
+e2836d16ead4aee68d9ced0f62ba375f,KEY|KIA|NIRO|BASE|2020|HYBRID,,Kia,NIRO,Base,SUV,HYBRID,Hybride,Hybride,120,163,2020-07-12,2020,33990,1,1,false,false,composite_key_no_code
+e2be818c711e780810a98ab8dda4fd32,TVC-888843,TVC-888843,MG,HS,Premium,SUV,PETROL,Essence,Thermique,160,218,2025-05-01,2025,41890,2,2,true,false,technical_code
+e2d8598367a8c1e3b133a34c1003241a,TVC-891679,TVC-891679,BMW,X1,Confort,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,190,258,2025-03-01,2025,82090,2,2,true,false,technical_code
+e2e28e78ab2b874ec3a00e129a77fb1e,TVC-155387,TVC-155387,Peugeot,308,Confort,Compacte,ELECTRIC,Électrique,Électrique,125,170,2021-03-01,2021,43990,2,2,true,false,technical_code
+e2f49a83cebddfe47354614055575198,TVC-045639,TVC-045639,Volkswagen,Tiguan,Confort,SUV,PETROL,Essence,Thermique,135,184,2025-06-01,2025,45290,1,1,false,false,technical_code
+e3080920028c3526c81e315215c64b02,KEY|PEUGEOT|3008|CONFORT|2020|DIESEL,,Peugeot,3008,Confort,SUV,DIESEL,Diesel,Thermique,111,151,2020-06-01,2020,39290,1,1,false,false,composite_key_no_code
+e361e05884a536a2e2d5fe5f40c43aaf,TVC-326119,TVC-326119,Citroën,C5 Aircross,Premium,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,215,292,2025-05-01,2025,61090,2,2,true,false,technical_code
+e3fbd79d7ad0c58e96cbf404c606c083,TVC-069902,TVC-069902,BMW,1 Series,Premium,Compacte,PETROL,Essence,Thermique,141,192,2022-07-01,2022,50190,1,1,false,false,technical_code
+e4450a0e20521fcb4416842443687274,TVC-416099,TVC-416099,BMW,i4,Confort,Familiale,ELECTRIC,Électrique,Électrique,215,292,2022-07-01,2022,92290,2,2,true,false,technical_code
+e4ab098fc20e7b58e0a85c535e1fdb81,TVC-173196,TVC-173196,Fiat,500,Base,Citadine,ELECTRIC,Électrique,Électrique,75,102,2022-04-01,2022,21690,2,2,true,false,technical_code
+e4c0cd32be8c0f656b374713ddc47700,KEY|VOLKSWAGEN|GOLF|CONFORT|2021|PETROL,,Volkswagen,Golf,Confort,Compacte,PETROL,Essence,Thermique,116,158,2021-02-11,2021,32890,1,1,false,false,composite_key_no_code
+e4db9c057da8c3d7d0483f9375c455f3,TVC-378758,TVC-378758,BMW,1 Series,Confort,Compacte,DIESEL,Diesel,Thermique,121,165,2025-07-01,2025,52890,2,2,true,false,technical_code
+e4de8e9afe69317fc01034b5e9540e7d,TVC-590637,TVC-590637,Mercedes-Benz,A-Class,Premium,Compacte,DIESEL,Diesel,Thermique,141,192,2022-01-01,2022,56090,2,2,true,false,technical_code
+e4f0bc932072d5beb8959ff94606f6bc,TVC-858595,TVC-858595,BMW,1 Series,Base,Compacte,DIESEL,Diesel,Thermique,96,131,2019-08-01,2019,39190,2,2,true,false,technical_code
+e4fe6a00be0ffd6d4124a3c45b58a045,TVC-001631,TVC-001631,Fiat,500,Premium,Citadine,PETROL,Essence,Thermique,120,163,2025-02-01,2025,20690,2,2,true,false,technical_code
+e52a95998bd98008bb9845f29d1d2251,TVC-777966,TVC-777966,Hyundai,Tucson,Premium,SUV,PETROL,Essence,Thermique,155,211,2024-02-01,2024,45090,2,2,true,false,technical_code
+e5389f0a3bd7fa2ffa2398c10ab4ec87,TVC-594388,TVC-594388,MG,ZS,Premium,SUV,HYBRID,Hybride,Hybride,160,218,2019-04-01,2019,38190,2,2,true,false,technical_code
+e56c2fe8b251baf5facc57e2d8dc73b6,TVC-717704,TVC-717704,Toyota,Corolla,Premium,Compacte,HYBRID,Hybride,Hybride,148,201,2022-09-01,2022,39590,2,2,true,false,technical_code
+e5c781584d41761479e51a255ea2e065,TVC-444480,TVC-444480,Hyundai,Kona,Premium,SUV,PETROL,Essence,Thermique,150,204,2019-02-01,2019,37990,1,1,false,false,technical_code
+e61c932cf86481fdd2a2aaf7b4e5a21e,TVC-282145,TVC-282145,Toyota,RAV4,Base,SUV,HYBRID,Hybride,Hybride,120,163,2019-09-01,2019,35390,2,2,true,false,technical_code
+e6accf3cda9144dde5ca381c691695ef,TVC-715797,TVC-715797,Toyota,Corolla,Base,Compacte,HYBRID,Hybride,Hybride,113,154,2025-03-01,2025,35090,1,1,false,false,technical_code
+e805a42a73c802b7964a6146b10c506d,TVC-037777,TVC-037777,Volkswagen,T-Roc,Base,SUV,PETROL,Essence,Thermique,115,156,2022-09-01,2022,37090,1,1,false,false,technical_code
+e81cf876535ea5d582a4028ac8900ab2,TVC-132200,TVC-132200,Mercedes-Benz,EQA,Confort,SUV,ELECTRIC,Électrique,Électrique,165,224,2021-02-01,2021,79490,1,1,false,false,technical_code
+e8277c9cf438d5447524664733c9c627,TVC-088748,TVC-088748,Volkswagen,Passat,Confort,Familiale,PETROL,Essence,Thermique,150,204,2022-04-01,2022,47390,1,1,false,false,technical_code
+e9d29cf4547ce1727e090622fe7e3e25,TVC-080609,TVC-080609,BMW,3 Series,Premium,Familiale,PLUGIN_HYBRID,Hybride rechargeable,Hybride,210,286,2022-06-01,2022,97690,1,1,false,false,technical_code
+e9f0f5c13e31c1722cf5e3207f1fe193,TVC-301374,TVC-301374,Toyota,RAV4,Premium,SUV,HYBRID,Hybride,Hybride,165,224,2022-04-01,2022,49090,1,1,false,false,technical_code
+e9f3c506de50345e9820bd87e447000a,TVC-586934,TVC-586934,Peugeot,308,Premium,Compacte,PETROL,Essence,Thermique,136,185,2021-03-01,2021,34490,1,1,false,false,technical_code
+ea040b48aba1257f74dfece54c734968,TVC-413112,TVC-413112,Peugeot,308,Base,Compacte,DIESEL,Diesel,Thermique,101,137,2024-09-01,2024,32990,2,2,true,false,technical_code
+ea0fa02026a80def5b7f739a13749535,TVC-650351,TVC-650351,Fiat,500,CONFORT,Citadine,PETROL,Essence,Thermique,85,116,2019-01-03,2019,14890,1,1,false,false,technical_code
+ea5b20ed0005cd0e8150674598df4ea3,TVC-645729,TVC-645729,Peugeot,508,Premium,Familiale,PLUGIN_HYBRID,Hybride rechargeable,Hybride,215,292,2025-07-01,2025,76890,2,2,true,false,composite_key
+ea82bc161ad1487bcb45376de533ae60,TVC-808859,TVC-808859,Toyota,RAV4,Confort,SUV,HYBRID,Hybride,Hybride,145,197,2025-01-01,2025,47890,2,2,true,false,technical_code
+eaba28b6351cb43030f4200b310be915,TVC-239455,TVC-239455,Volkswagen,Golf,Premium,Compacte,DIESEL,Diesel,Thermique,136,185,2019-07-01,2019,36490,1,1,false,false,technical_code
+ead12d49519a52b405c0a4b1acff641f,TVC-098307,TVC-098307,Mercedes-Benz,C-Class,Confort,Familiale,DIESEL,Diesel,Thermique,135,184,2025-05-01,2025,78890,1,1,false,false,technical_code
+eba2f27d8966fe15b0f87ffb80211bfd,KEY|MERCEDES-BENZ|A-CLASS|BASE|2025|PETROL,,Mercedes-Benz,A-Class,Base,Compacte,PETROL,Essence,Thermique,106,144,2025-03-05,2025,46090,1,1,false,false,composite_key_no_code
+ebe838b20ff180f53de46c93029bda59,TVC-725423,TVC-725423,Volkswagen,Tiguan,Premium,SUV,DIESEL,Diesel,Thermique,146,199,2025-06-01,2025,55590,2,2,true,false,technical_code
+ec2c2a4a8ad4f50b418dd36da14321bd,TVC-431188,TVC-431188,Dacia,Jogger,Base,Familiale,HYBRID,Hybride,Hybride,140,190,2025-08-01,2025,34690,1,1,false,false,technical_code
+ec381433aee9da60fda955ebbb67f998,TVC-351993,TVC-351993,Kia,Niro,Base,SUV,HYBRID,Hybride,Hybride,130,177,2025-07-01,2025,41790,2,2,true,false,technical_code
+ecb13c92d0fb2786e82b158692b5992f,TVC-215619,TVC-215619,Kia,Picanto,Base,Citadine,PETROL,Essence,Thermique,80,109,2025-04-01,2025,18090,2,2,true,false,technical_code
+ecd285af23c96c6ed6f6f91060829d47,TVC-855455,TVC-855455,Citroën,C4,Base,Compacte,DIESEL,Diesel,Thermique,101,137,2024-05-01,2024,30490,2,2,true,false,technical_code
+ed6b1e3593a131096ed838fa08e37c20,TVC-314462,TVC-314462,Fiat,Panda,Premium,Citadine,PETROL,Essence,Thermique,120,163,2025-05-01,2025,20690,2,2,true,false,technical_code
+ede1f13a4446aaf6bf46d77138a85796,TVC-192434,TVC-192434,Kia,Niro,Base,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,165,224,2019-07-01,2019,40990,1,1,false,false,technical_code
+eef4b8f76819e7185fefa35b07a5396f,TVC-041970,TVC-041970,Volkswagen,Tiguan,Confort,SUV,PETROL,Essence,Thermique,130,177,2022-03-01,2022,40790,2,2,true,false,technical_code
+ef531f560324b7c6ce8bab4e41ee7712,TVC-660054,TVC-660054,Mercedes-Benz,GLA,Premium,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,210,286,2023-09-01,2023,89990,2,2,true,false,technical_code
+efbc639da78509f2b4e38534fba3f930,TVC-547332,TVC-547332,Mercedes-Benz,EQA,Premium,SUV,ELECTRIC,Électrique,Électrique,190,258,2021-02-01,2021,90290,2,2,true,false,technical_code
+f036be00cdbb7087cc54f62cb3e158b1,TVC-501032,TVC-501032,Volkswagen,Golf,Confort,Compacte,PETROL,Essence,Thermique,121,165,2025-04-01,2025,36490,2,2,true,false,technical_code
+f0803b48d6cfabf7c37ea843f6a8088e,TVC-590543,TVC-590543,Peugeot,208,Premium,Citadine,DIESEL,Diesel,Thermique,120,163,2025-01-01,2025,25590,2,2,true,false,technical_code
+f0cac738390e5975cc832301f8780e50,TVC-507501,TVC-507501,Fiat,500,Premium,Citadine,HYBRID,Hybride,Hybride,125,170,2019-01-01,2019,18890,2,2,true,false,technical_code
+f0d33f628cc2a92f66a4006ff532e925,TVC-507322,TVC-507322,Kia,Niro,Confort,SUV,ELECTRIC,Électrique,Électrique,175,238,2025-07-01,2025,59590,2,2,true,false,technical_code
+f0e0cb4097aa6b2a5549d792c8f8a53f,TVC-410268,TVC-410268,Toyota,RAV4,Confort,SUV,HYBRID,Hybride,Hybride,140,190,2022-04-01,2022,43190,1,1,false,false,technical_code
+f0f7fc52dec9ff8dbf6ededcba82a1e7,TVC-446215,TVC-446215,Dacia,Jogger,Base,Familiale,PETROL,Essence,Thermique,135,184,2025-08-01,2025,30990,1,1,false,false,technical_code
+f0f9945503084079a275e91e4e9b048f,TVC-590596,TVC-590596,Volkswagen,ID.4,Base,SUV,ELECTRIC,Électrique,Électrique,150,204,2021-09-01,2021,51990,2,2,true,false,technical_code
+f0fec193acb0f048161cb291679a2a1c,TVC-081400,TVC-081400,Citroën,C4,Premium,Compacte,DIESEL,Diesel,Thermique,141,192,2024-05-01,2024,38090,1,1,false,false,technical_code
+f19f145e805fd30b81d530bb9bc4df4e,TVC-355687,TVC-355687,Hyundai,Tucson,Confort,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,180,245,2021-08-01,2021,48290,1,1,false,false,technical_code
+f2437fffd2cdcaaf142c3997e08b0c1e,TVC-897264,TVC-897264,Citroën,C3,BASE,Citadine,PETROL,Essence,Thermique,70,95,2019-02-09,2019,14190,1,1,false,false,technical_code
+f27dee90db85046bd489f9d5b4cb4b0e,TVC-330294,TVC-330294,Volkswagen,Polo,Base,Citadine,PETROL,Essence,Thermique,75,102,2022-07-01,2022,17990,2,2,true,false,technical_code
+f27e0366115a236e3efca2f14d83a37b,TVC-557101,TVC-557101,Dacia,Duster,Base,SUV,PETROL,Essence,Thermique,115,156,2022-01-01,2022,24090,2,2,true,false,technical_code
+f28e6b159933998e4d6c17c5f1e6c0d0,TVC-250334,TVC-250334,Volkswagen,Golf,Confort,Compacte,PLUGIN_HYBRID,Hybride rechargeable,Hybride,160,218,2022-02-01,2022,44490,2,2,true,false,technical_code
+f2c773c1771ed568e8488e38ae678dad,TVC-377225,TVC-377225,Fiat,Panda,Confort,Citadine,HYBRID,Hybride,Hybride,100,136,2019-04-01,2019,16590,2,2,true,false,technical_code
+f2cb15dfe42f3636771f7e37eac1d6ca,TVC-390140,TVC-390140,BMW,3 Series,Base,Familiale,PETROL,Essence,Thermique,140,190,2025-02-01,2025,64190,1,1,false,false,technical_code
+f307725ce9bfa2d745f9d47f90f5e26c,TVC-659490,TVC-659490,Peugeot,3008,BASE,SUV,ELECTRIC,Électrique,Électrique,,,2023-08-07,2023,53090,1,1,false,false,technical_code
+f37befde93479539b45debaa5e4d2038,TVC-420599,TVC-420599,Toyota,bZ4X,Premium,SUV,ELECTRIC,Électrique,Électrique,190,258,2022-01-01,2022,63490,1,1,false,false,technical_code
+f3ba83f67cd931b4f82d3b31bcbb1cd6,TVC-169293,TVC-169293,Kia,Ceed,Base,Compacte,PETROL,Essence,Thermique,101,137,2022-08-01,2022,27190,2,2,true,false,technical_code
+f3c9f483a49c93c5061faf2bbaff8227,TVC-630278,TVC-630278,MG,ZS,Premium,SUV,PETROL,Essence,Thermique,150,204,2019-04-01,2019,34090,2,2,true,false,technical_code
+f40990be5a7ea68d0bbfa4953e2a3485,TVC-672916,TVC-672916,Kia,Sportage,Confort,SUV,HYBRID,Hybride,Hybride,145,197,2025-09-01,2025,45990,2,2,true,false,technical_code
+f40feabefb75ab81aec9463132b0cc5e,TVC-172898,TVC-172898,BMW,i4,Base,Familiale,ELECTRIC,Électrique,Électrique,200,272,2022-07-01,2022,83890,2,2,true,false,technical_code
+f4371753fea46f6d0b7a63bd6babc170,TVC-329459,TVC-329459,Tesla,Model 3,Base,Familiale,ELECTRIC,Électrique,Électrique,210,286,2025-03-01,2025,73790,2,2,true,false,technical_code
+f48d3ab0a8746eed3dee898ebd6c2308,TVC-858802,TVC-858802,Dacia,Duster,Premium,SUV,PETROL,Essence,Thermique,160,218,2025-08-01,2025,33290,2,2,true,false,technical_code
+f4cc5f37e168db07cd2b28c747c122e4,TVC-356414,TVC-356414,Hyundai,Ioniq 5,Base,SUV,ELECTRIC,Électrique,Électrique,155,211,2024-06-12,2024,52290,1,1,false,false,technical_code
+f510297ca8b26afe3d694ae8c303271c,TVC-764857,TVC-764857,BMW,X1,Premium,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,205,279,2019-06-01,2019,75890,1,1,false,false,technical_code
+f52ea615cf643fd51dfd30076382d717,TVC-063133,TVC-063133,Citroën,C4,Premium,Compacte,PETROL,Essence,Thermique,141,192,2024-05-01,2024,35290,2,2,true,false,technical_code
+f5550868940b708f41ac438beb6b4e5a,TVC-755851,TVC-755851,Fiat,500,Confort,Citadine,HYBRID,Hybride,Hybride,105,143,2022-04-01,2022,18390,2,2,true,false,technical_code
+f5b729bd181fbd4b05825aa56a0591e6,TVC-114381,TVC-114381,MG,ZS,Premium,SUV,ELECTRIC,Électrique,Électrique,200,272,2025-09-01,2025,60790,2,2,true,false,technical_code
+f5be7d99e62ed95bc92c38dc98226a5d,TVC-139356,TVC-139356,MG,ZS,Base,SUV,HYBRID,Hybride,Hybride,130,177,2025-09-01,2025,37590,2,2,true,false,technical_code
+f5c5d5f41a6e2375230eb1e196539cbc,TVC-207570,TVC-207570,Hyundai,Tucson,Base,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,165,224,2021-08-01,2021,43890,2,2,true,false,technical_code
+f66d72f2e2529fbb65ca1e6d4a69688d,TVC-146367,TVC-146367,Citroën,C3,Confort,Citadine,DIESEL,Diesel,Thermique,85,116,2019-02-01,2019,16890,1,1,false,false,technical_code
+f6afa555651d5a2e2528af2de18c4db2,TVC-655159,TVC-655159,Tesla,Model 3,Premium,Familiale,ELECTRIC,Électrique,Électrique,245,333,2022-07-01,2022,83190,2,2,true,false,technical_code
+f6bb28db1f99fc2de6aea01c4490b48b,KEY|VOLKSWAGEN|PASSAT|CONFORT|2021|PETROL,,Volkswagen,Passat,Confort,Familiale,PETROL,Essence,Thermique,150,204,2021-04-23,2021,47390,1,1,false,false,composite_key_no_code
+f6c54bd30a1fe36df303dc583cb7f79d,TVC-835365,TVC-835365,Mercedes-Benz,GLA,Confort,SUV,PETROL,Essence,Thermique,125,170,2020-09-01,2020,52890,1,1,false,false,technical_code
+f7c339343b37ea2567abaf0d770e41c0,TVC-050597,TVC-050597,Kia,Picanto,Premium,Citadine,PETROL,Essence,Thermique,120,163,2025-04-01,2025,22590,2,2,true,false,technical_code
+f824037b8ef7f068d0e2eabd008901d3,TVC-820988,TVC-820988,Fiat,Tipo,Premium,Compacte,DIESEL,Diesel,Thermique,136,185,2019-03-01,2019,30390,2,2,true,false,composite_key
+f85e3c0479af37417d063b18f040b070,TVC-220073,TVC-220073,Tesla,Model 3,Confort,Familiale,ELECTRIC,Électrique,Électrique,220,299,2022-07-01,2022,73190,2,2,true,false,technical_code
+f915ee868e3cbb4cf797e86ccd7b4b9a,TVC-825685,TVC-825685,BMW,1 Series,Premium,Compacte,DIESEL,Diesel,Thermique,136,185,2019-08-01,2019,48890,2,2,true,false,technical_code
+f919b067f78802e156f0521bb6edb536,TVC-502708,TVC-502708,Hyundai,Kona,Confort,SUV,ELECTRIC,Électrique,Électrique,175,238,2025-07-01,2025,59590,2,2,true,false,technical_code
+f939df2f15d46ff69ca6c6ee26ad941d,TVC-725059,TVC-725059,BMW,1 Series,Premium,Compacte,DIESEL,Diesel,Thermique,141,192,2022-07-01,2022,54290,2,2,true,false,technical_code
+f9fe6a5a0e229680a6f80f0c128cfb5c,TVC-187346,TVC-187346,Volkswagen,Polo,Confort,Citadine,PETROL,Essence,Thermique,95,129,2025-05-01,2025,21890,2,2,true,false,technical_code
+fa89b469bee1e4c89a0709e3da3536c4,TVC-225957,TVC-225957,Kia,Ceed,Base,Compacte,PETROL,Essence,Thermique,96,131,2019-06-01,2019,24490,2,2,true,false,technical_code
+faad4b351739e9b2690a5d7de5f430df,TVC-853511,TVC-853511,Peugeot,3008,Confort,SUV,DIESEL,Diesel,Thermique,116,158,2023-08-01,2023,43490,2,2,true,false,technical_code
+fad016ba80452644e23d22b622cbed6e,TVC-831709,TVC-831709,Peugeot,3008,Premium,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,205,279,2020-06-01,2020,55790,1,1,false,false,technical_code
+fae512fa945f2c465a60d4e58ede5d67,TVC-494031,TVC-494031,Peugeot,508,Confort,Familiale,PLUGIN_HYBRID,Hybride rechargeable,Hybride,180,245,2019-05-01,2019,55090,1,1,false,false,technical_code
+fb5e4845fe7b511514e3d006dbe0cd31,TVC-239857,TVC-239857,Kia,Ceed,Premium,Compacte,PETROL,Essence,Thermique,141,192,2022-08-01,2022,33990,1,1,false,false,technical_code
+fc23fdda401bb31d37125907a9ae780c,TVC-093271,TVC-093271,Peugeot,208,Premium,Citadine,ELECTRIC,Électrique,Électrique,115,156,2022-03-01,2022,30990,2,2,true,false,technical_code
+fc3771471b030de4fcb3a7df59094e78,TVC-889211,TVC-889211,Peugeot,208,Confort,Citadine,PETROL,Essence,Thermique,85,116,2019-02-01,2019,16990,2,2,true,false,technical_code
+fc979213b5517102efd7e3b3b4c07407,TVC-132284,TVC-132284,Renault,Clio,Confort,Citadine,HYBRID,Hybride,Hybride,110,150,2025-09-01,2025,22690,2,2,true,false,technical_code
+fcc0706376fa6a8de4273a2a99203a87,TVC-565893,TVC-565893,Fiat,600,Base,SUV,HYBRID,Hybride,Hybride,120,163,2023-09-01,2023,35890,1,1,false,false,technical_code
+fd0c28d5a153478732fa35b913eab474,TVC-421834,TVC-421834,Toyota,Yaris,Confort,Citadine,PETROL,Essence,Thermique,90,122,2023-04-01,2023,19290,2,2,true,false,technical_code
+fd4a351f0cb24b230ce5225cfce6eaa6,TVC-837433,TVC-837433,Kia,Ceed,Premium,Compacte,PETROL,Essence,Thermique,136,185,2019-06-01,2019,30590,2,2,true,false,composite_key
+fd794d82de347fc97d900ed14db06b2c,TVC-723581,TVC-723581,Hyundai,i20,Confort,Citadine,PETROL,Essence,Thermique,90,122,2023-05-01,2023,18590,2,2,true,false,technical_code
+fda7d73865056b25d1afbae3001176ff,TVC-313400,TVC-313400,Dacia,Sandero,Base,Citadine,PETROL,Essence,Thermique,75,102,2022-03-01,2022,11590,2,2,true,false,technical_code
+fe2c8e232c9b03eff0376145ec037c84,TVC-460581,TVC-460581,Hyundai,Kona,Confort,SUV,PETROL,Essence,Thermique,125,170,2019-02-01,2019,33390,2,2,true,false,composite_key
+fec1e8be6ae6876e336f40f0388e7861,TVC-041972,TVC-041972,Volkswagen,Golf,Premium,Compacte,PLUGIN_HYBRID,Hybride rechargeable,Hybride,190,258,2025-04-01,2025,55990,2,2,true,false,technical_code
+fec4e5e446b45cc18d37ae5980263df4,TVC-407887,TVC-407887,Kia,Sportage,Premium,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,210,286,2022-02-01,2022,56790,2,2,true,false,technical_code
+ff4ec55138c728b1d55524fe52e6d752,TVC-350430,TVC-350430,Citroën,C3,Premium,Citadine,PETROL,Essence,Thermique,120,163,2025-02-01,2025,21890,2,2,true,false,technical_code
+ff5f18833b9ef2abf81f9190b5537ce4,TVC-481926,TVC-481926,Toyota,RAV4,Base,SUV,PLUGIN_HYBRID,Hybride rechargeable,Hybride,165,224,2019-09-01,2019,42690,1,1,false,false,technical_code

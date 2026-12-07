@@ -1,0 +1,29 @@
+name: vehicle_dw
+version: "1.0.0"
+config-version: 2
+
+profile: vehicle_dw
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+analysis-paths: ["analyses"]
+macro-paths: ["macros"]
+target-path: "target"
+clean-targets: ["target", "dbt_packages"]
+
+seeds:
+  vehicle_dw:
+    +schema: reference
+
+models:
+  vehicle_dw:
+    staging:
+      +schema: staging
+      +materialized: view
+    intermediate:
+      +schema: intermediate
+      +materialized: view
+    marts:
+      +schema: marts
+      +materialized: table

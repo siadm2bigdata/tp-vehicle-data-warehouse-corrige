@@ -1,0 +1,29 @@
+models:
+  - name: stg_autospecs__vehicles
+    description: "AutoSpecs typé et renommé. 1 ligne = 1 ligne du fichier source."
+    columns:
+      - name: provider_vehicle_id
+        data_tests: [not_null]
+      - name: power_kw
+        description: Puissance en kilowatts (kW).
+
+  - name: stg_carcatalog__vehicles
+    description: "CarCatalog typé et renommé, mêmes colonnes que stg_autospecs__vehicles."
+    columns:
+      - name: provider_vehicle_id
+        data_tests: [not_null]
+      - name: power_kw
+        description: Puissance convertie de ch vers kW (1 ch = 0,7355 kW).
+      - name: launch_date
+        description: Date de début de commercialisation (source au format JJ/MM/AAAA).
+      - name: list_price_eur
+        description: Prix catalogue en euros (source avec virgule décimale).
+
+  - name: stg_euroreg__registrations
+    description: "Immatriculations mensuelles typées (3 formats de mois harmonisés)."
+    columns:
+      - name: registration_month
+        description: Premier jour du mois d'immatriculation.
+        data_tests: [not_null]
+      - name: type_code
+        data_tests: [not_null]

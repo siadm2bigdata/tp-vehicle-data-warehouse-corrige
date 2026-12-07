@@ -1,0 +1,31 @@
+sources:
+  - name: raw
+    description: >
+      Fichiers bruts déposés par l'outil d'ingestion dans data/raw/ (format CSV).
+      dbt ne fait pas l'ingestion : il lit ces fichiers tels quels. Toutes les colonnes
+      sont lues en texte (all_varchar) : le typage est fait dans la couche staging.
+    tables:
+      - name: autospecs_vehicles
+        description: "Catalogue du fournisseur AutoSpecs Europe (1 ligne = 1 version de véhicule)."
+        meta:
+          external_location: "read_csv('data/raw/autospecs_vehicles.csv', header = true, all_varchar = true)"
+        columns:
+          - name: as_vehicle_id
+            description: Identifiant interne AutoSpecs.
+          - name: type_code
+            description: Code technique de la version (format TVC-000000), parfois absent.
+
+      - name: carcatalog_vehicles
+        description: "Catalogue du fournisseur CarCatalog France (séparateur point-virgule, puissance en ch)."
+        meta:
+          external_location: "read_csv('data/raw/carcatalog_vehicles.csv', header = true, delim = ';', all_varchar = true)"
+        columns:
+          - name: ref_carcat
+            description: Identifiant interne CarCatalog.
+          - name: code_type
+            description: Code technique saisi à la main (formats variables, parfois faux).
+
+      - name: registrations
+        description: "Flux EuroReg : immatriculations mensuelles par code technique, pays et mois."
+        meta:
+          external_location: "read_csv('data/raw/registrations.csv', header = true, all_varchar = true)"

@@ -1,0 +1,19 @@
+[project]
+name = "tp-vehicle-data-warehouse"
+version = "2026.12.0"
+description = "TP M1 Entrepots de donnees - Vehicle Data Warehouse (dbt + DuckDB)"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "dbt-core==1.11.17",
+    "dbt-duckdb==1.11.1",
+    "duckdb==2.0.1",
+]
+
+[tool.uv]
+package = false
+
+# Index public explicite : le projet s'installe identiquement sur tous les postes.
+[[tool.uv.index]]
+name = "pypi"
+url = "https://pypi.org/simple"
+default = true

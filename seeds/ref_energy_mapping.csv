@@ -1,0 +1,17 @@
+raw_energy,energy_code
+petrol,PETROL
+diesel,DIESEL
+hybrid,HYBRID
+plugin_hybrid,PLUGIN_HYBRID
+electric,ELECTRIC
+essence,PETROL
+sans plomb,PETROL
+gazole,DIESEL
+hybride,HYBRID
+hybride non rechargeable,HYBRID
+hybride rechargeable,PLUGIN_HYBRID
+phev,PLUGIN_HYBRID
+electrique,ELECTRIC
+électrique,ELECTRIC
+100% électrique,ELECTRIC
+elec,ELECTRIC

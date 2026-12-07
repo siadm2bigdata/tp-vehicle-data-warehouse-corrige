@@ -1,0 +1,239 @@
+{
+  "rows_autospecs": 849,
+  "rows_carcatalog": 734,
+  "rows_registrations_raw": 49118,
+  "carcatalog_null_power_kw": 19,
+  "carcatalog_null_launch_date": 11,
+  "carcatalog_null_price": 23,
+  "records_deduplicated": 1565,
+  "match_method_counts": [
+    [
+      "composite_key",
+      154
+    ],
+    [
+      "composite_key_no_code",
+      50
+    ],
+    [
+      "not_matched",
+      3
+    ],
+    [
+      "technical_code",
+      1358
+    ]
+  ],
+  "dim_vehicle_rows": 929,
+  "vehicles_multi_source": 630,
+  "vehicles_with_conflict": 20,
+  "fct_registrations_rows": 48697,
+  "fct_registrations_total": 11372951,
+  "fct_registrations_unknown_vehicle": 863312,
+  "fct_vehicle_records_rows": 1583,
+  "registrations_by_year_family": [
+    [
+      2020,
+      "Hybride",
+      278803
+    ],
+    [
+      2020,
+      "Inconnue",
+      97491
+    ],
+    [
+      2020,
+      "Thermique",
+      1054943
+    ],
+    [
+      2020,
+      "Électrique",
+      48214
+    ],
+    [
+      2021,
+      "Hybride",
+      480252
+    ],
+    [
+      2021,
+      "Inconnue",
+      127382
+    ],
+    [
+      2021,
+      "Non renseignée",
+      2010
+    ],
+    [
+      2021,
+      "Thermique",
+      1109600
+    ],
+    [
+      2021,
+      "Électrique",
+      133885
+    ],
+    [
+      2022,
+      "Hybride",
+      557984
+    ],
+    [
+      2022,
+      "Inconnue",
+      143846
+    ],
+    [
+      2022,
+      "Non renseignée",
+      11779
+    ],
+    [
+      2022,
+      "Thermique",
+      755238
+    ],
+    [
+      2022,
+      "Électrique",
+      289260
+    ],
+    [
+      2023,
+      "Hybride",
+      662212
+    ],
+    [
+      2023,
+      "Inconnue",
+      169330
+    ],
+    [
+      2023,
+      "Non renseignée",
+      18440
+    ],
+    [
+      2023,
+      "Thermique",
+      804162
+    ],
+    [
+      2023,
+      "Électrique",
+      404840
+    ],
+    [
+      2024,
+      "Hybride",
+      732756
+    ],
+    [
+      2024,
+      "Inconnue",
+      192677
+    ],
+    [
+      2024,
+      "Non renseignée",
+      14218
+    ],
+    [
+      2024,
+      "Thermique",
+      753579
+    ],
+    [
+      2024,
+      "Électrique",
+      429021
+    ],
+    [
+      2025,
+      "Hybride",
+      695431
+    ],
+    [
+      2025,
+      "Inconnue",
+      132586
+    ],
+    [
+      2025,
+      "Thermique",
+      637716
+    ],
+    [
+      2025,
+      "Électrique",
+      635296
+    ]
+  ],
+  "leader_by_country_2025": [
+    [
+      "BE",
+      "Peugeot",
+      23135
+    ],
+    [
+      "DE",
+      "Volkswagen",
+      207327
+    ],
+    [
+      "ES",
+      "Toyota",
+      56912
+    ],
+    [
+      "FR",
+      "Peugeot",
+      167137
+    ],
+    [
+      "IT",
+      "Fiat",
+      147125
+    ],
+    [
+      "NL",
+      "Tesla",
+      29620
+    ]
+  ],
+  "weighted_avg_price_by_year": [
+    [
+      2020,
+      29119.0
+    ],
+    [
+      2021,
+      31162.0
+    ],
+    [
+      2022,
+      34979.0
+    ],
+    [
+      2023,
+      36746.0
+    ],
+    [
+      2024,
+      38048.0
+    ],
+    [
+      2025,
+      41893.0
+    ]
+  ],
+  "data_sha256": {
+    "autospecs_vehicles.csv": "c99e8368bbab4659a4ada7b56dd2f3693c0ba461a42d6e9c60fc67923f310974",
+    "carcatalog_vehicles.csv": "389903b99e4dc824ab4bcb01c4963a35659c4b9b6647d5febe3bd89122b78ff9",
+    "registrations.csv": "1d6fc01a4768e2fb5d570717ae83363eccdadc60ed59ad03901304bb10994003"
+  }
+}

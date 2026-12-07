@@ -1,0 +1,90 @@
+models:
+  - name: dim_vehicle
+    description: "Dimension véhicule consolidée (golden record). 1 ligne = 1 véhicule + 1 membre inconnu (-1)."
+    columns:
+      - name: vehicle_key
+        description: Clé technique (hash du vehicle_id), '-1' pour le membre inconnu.
+        data_tests: [unique, not_null]
+      - name: vehicle_id
+        description: Clé métier (code technique TVC-xxxxxx ou clé composite).
+        data_tests: [unique, not_null]
+      - name: energy_family
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ["Thermique", "Hybride", "Électrique", "Non renseignée", "Inconnue"]
+
+  - name: dim_country
+    description: "Dimension pays. 1 ligne = 1 pays."
+    columns:
+      - name: country_key
+        data_tests: [unique, not_null]
+
+  - name: dim_provider
+    description: "Dimension fournisseur. 1 ligne = 1 fournisseur."
+    columns:
+      - name: provider_key
+        data_tests: [unique, not_null]
+
+  - name: dim_date
+    description: "Dimension calendrier. 1 ligne = 1 jour."
+    columns:
+      - name: date_key
+        data_tests: [unique, not_null]
+
+  - name: fct_registrations
+    description: "Fait immatriculations. Grain : 1 code technique x 1 pays x 1 mois."
+    columns:
+      - name: registrations
+        description: Nombre d'immatriculations (additif).
+      - name: revenue_eur
+        description: Chiffre d'affaires estimé = registrations x avg_price_eur (additif).
+      - name: avg_price_eur
+        description: Prix moyen de transaction (NON additif - ne jamais le sommer).
+# @solution-begin ex3
+      - name: registration_key
+        data_tests: [unique, not_null]
+      - name: vehicle_key
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_vehicle')
+                field: vehicle_key
+      - name: country_key
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_country')
+                field: country_key
+      - name: date_key
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_date')
+                field: date_key
+# @solution-end
+# @starter:      # TODO Ex3.d : ajouter les tests qui garantissent :
+# @starter:      #   - le grain : registration_key unique et non nul
+# @starter:      #   - l'intégrité référentielle : vehicle_key, country_key et date_key existent dans leur dimension
+# @starter:      # Indice : tests génériques unique, not_null et relationships (voir dim_vehicle ci-dessus)
+
+  - name: fct_vehicle_records
+    description: "Fait qualité fournisseurs. Grain : 1 ligne brute reçue d'un fournisseur."
+    columns:
+      - name: record_key
+        data_tests: [unique, not_null]
+      - name: provider_key
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('dim_provider')
+                field: provider_key
+      - name: vehicle_key
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('dim_vehicle')
+                field: vehicle_key
