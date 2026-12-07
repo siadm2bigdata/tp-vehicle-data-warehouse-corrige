@@ -14,6 +14,7 @@ celui-ci.
 | Résultats attendus (empreintes des données + indicateurs) | `expected/expected_results.json` |
 | Génération du dépôt étudiant + contrôle anti-fuite | `tooling/build_public.py` |
 | Validation automatique de bout en bout | `tooling/validate.py` |
+| Corrigés distribuables TP1 / TP2 (dépôts `-corrige-tp1` / `-corrige-tp2`) | `tooling/build_corrections.py` |
 | Corrigé Power BI : DAX, Power Query, modèle, tableau de bord, procédure | `powerbi/` |
 | Réponses aux questions de réflexion, barème | `docs/` |
 | Contenu publié tel quel côté étudiant (README, énoncés, données de secours) | `public/` |
