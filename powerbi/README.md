@@ -84,4 +84,8 @@ Même modèle et mêmes mesures. Étapes : Mon espace de travail › Nouveau ›
 
 ## 6. Fichier PBIX / PBIP
 
-Voir l'état en fin de document (mis à jour après la tentative de génération et de vérification).
+**État au 7 décembre 2026 : non fourni.** Aucun fichier `.pbix` n'a été généré sans pouvoir l'ouvrir et le
+vérifier dans Power BI Desktop (pas de faux fichier). Le corrigé exploitable est constitué de `power_query.m`,
+`measures.dax`, des sections 1 à 4 (reconstruction ≈ 25 min) et des valeurs de contrôle de la section 3,
+toutes calculées et vérifiées sur l'entrepôt. Étape suivante prévue avant le TP2 : construction et vérification
+d'un PBIX dans Power BI Desktop (2.152, installé sur le poste de préparation).
