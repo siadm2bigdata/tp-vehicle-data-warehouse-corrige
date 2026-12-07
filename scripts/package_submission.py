@@ -66,7 +66,7 @@ def main() -> None:
         z.writestr(f"{name}/RESULTATS_DBT.txt", build_summary())
         z.writestr(f"{name}/INFOS.txt", f"{args.nom} {args.prenom} - {args.groupe} - {datetime.now():%Y-%m-%d %H:%M}\n")
     print(f"Archive prête : {target}  ({target.stat().st_size // 1024} Ko)")
-    print("Envoyez ce fichier à l'enseignant par le canal indiqué en séance.")
+    print(f"Envoyez ce fichier par e-mail à merouane.bennaceur@ext.uca.fr (objet : TP1 - {args.nom} {args.prenom} - {args.groupe}).")
 
 
 if __name__ == "__main__":

@@ -7,4 +7,4 @@
 
 Consignes : [docs/TP2_enonce.md](../docs/TP2_enonce.md).
 
-Livrable : `TP2_PowerBI_NOM_Prenom_GROUPE.pbix` avec GROUPE = `G1-INFO` ou `G2-MATHS` (parcours Desktop), ou `TP2_PowerBI_NOM_Prenom_GROUPE.pdf` + lien du rapport (parcours Service).
+Livrable : `TP2_PowerBI_NOM_Prenom_GROUPE.pbix` avec GROUPE = `G1-INFO` ou `G2-MATHS` (parcours Desktop), ou `TP2_PowerBI_NOM_Prenom_GROUPE.pdf` + lien du rapport (parcours Service), à envoyer à **merouane.bennaceur@ext.uca.fr**.

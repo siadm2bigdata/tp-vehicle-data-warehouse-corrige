@@ -103,6 +103,15 @@ erDiagram
 | `powerbi/` | matériel du TP2 (données de secours, consignes) |
 | `docs/` | énoncés, installation, dictionnaire de données |
 
+## Slides du cours
+
+- [TP1 — slides (PDF)](slides/TP1_Vehicle_Data_Warehouse_dbt_DuckDB.pdf)
+- [TP2 — slides (PDF)](slides/TP2_Vehicle_Data_Warehouse_Power_BI.pdf)
+
+## Rendus
+
+Par e-mail à **merouane.bennaceur@ext.uca.fr** : `TP1_NOM_Prenom_GROUPE.zip` et `TP2_PowerBI_NOM_Prenom_GROUPE.pbix`, avec `GROUPE` = `G1-INFO` ou `G2-MATHS` (détails dans chaque énoncé).
+
 ## Énoncés
 
 - [TP1 — Construire le Vehicle Data Warehouse avec dbt et DuckDB](docs/TP1_enonce.md)

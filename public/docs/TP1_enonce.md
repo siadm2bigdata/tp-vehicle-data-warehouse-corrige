@@ -320,5 +320,5 @@ uv run python scripts/package_submission.py --nom DUPONT --prenom Marie --groupe
 # -> rendus/TP1_DUPONT_Marie_G1-INFO.zip
 ```
 
-Envoyez ce fichier à l'enseignant par le canal indiqué en séance, **même si le TP n'est pas terminé**.
+Envoyez ce fichier par e-mail à **merouane.bennaceur@ext.uca.fr** (objet : `TP1 - NOM Prenom - GROUPE`), **même si le TP n'est pas terminé**.
 En binôme : un rendu chacun, en indiquant le nom de votre binôme dans le message d'envoi.
