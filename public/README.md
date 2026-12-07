@@ -124,5 +124,6 @@ erDiagram
 | lister les tables de l'entrepôt | `uv run python scripts/query.py --tables` |
 | documentation + lignage | `uv run dbt docs generate` puis `uv run dbt docs serve` |
 | exporter les marts pour Power BI | `uv run python scripts/export_powerbi.py` |
+| préparer le rendu du TP1 (nom normalisé) | `uv run python scripts/package_submission.py --nom DUPONT --prenom Marie --groupe G1-INFO` |
 
 Versions testées : Python 3.12, dbt-core 1.11.17, dbt-duckdb 1.11.1, duckdb 2.0.1 (verrouillées dans `uv.lock`).

@@ -24,7 +24,7 @@ SRC = Path(__file__).resolve().parents[1]
 
 COPY = ["pyproject.toml", "uv.lock", "requirements.txt", ".python-version", ".gitignore", ".gitattributes",
         "dbt_project.yml", "profiles.yml", "data/raw", "seeds", "models", "macros", "tests", "analyses",
-        "scripts/check_env.py", "scripts/query.py", "scripts/export_powerbi.py", ".devcontainer"]
+        "scripts/check_env.py", "scripts/query.py", "scripts/export_powerbi.py", "scripts/package_submission.py", ".devcontainer"]
 PROCESS_SUFFIXES = {".sql", ".yml", ".yaml"}
 BEGIN = re.compile(r"^\s*(--|#)\s*@solution-begin\s+(\w+)\s*$")
 END = re.compile(r"^\s*(--|#)\s*@solution-end\s*$")
@@ -78,7 +78,7 @@ def main() -> None:
 
     if dest.exists():
         for child in dest.iterdir():
-            if child.name == ".git":
+            if child.name in (".git", ".venv"):
                 continue
             shutil.rmtree(child) if child.is_dir() else child.unlink()
     dest.mkdir(parents=True, exist_ok=True)

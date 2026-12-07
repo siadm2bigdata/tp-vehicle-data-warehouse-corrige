@@ -1,7 +1,9 @@
 # TP2 — Exploiter le Vehicle Data Warehouse avec Power BI
 
 **Durée : 2 h** (1 h de cours avec manipulations guidées + 1 h de construction du tableau de bord)
-**Livrable** : `TP2_PowerBI_NOM_Prenom_Groupe.pbix` (ou le rapport enregistré dans Power BI Service, voir parcours B).
+**Livrable** : `TP2_PowerBI_NOM_Prenom_GROUPE.pbix` avec `GROUPE` = `G1-INFO` ou `G2-MATHS`
+(ex. `TP2_PowerBI_DUPONT_Marie_G1-INFO.pbix`), à envoyer à l'enseignant par le canal indiqué en séance.
+Parcours Service : `TP2_PowerBI_NOM_Prenom_GROUPE.pdf` (*Exporter › PDF*) + lien du rapport.
 
 ## Contexte
 

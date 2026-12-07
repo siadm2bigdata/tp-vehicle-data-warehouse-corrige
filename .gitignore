@@ -7,4 +7,5 @@ logs/
 __pycache__/
 .DS_Store
 powerbi/data_from_my_dbt/
+rendus/
 *.pbix.bak

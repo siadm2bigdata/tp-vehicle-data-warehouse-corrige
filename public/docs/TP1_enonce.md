@@ -307,3 +307,18 @@ uv run python scripts/export_powerbi.py
 
 Les CSV de vos marts sont créés dans `powerbi/data_from_my_dbt/`. Si votre entrepôt n'est pas terminé,
 pas d'inquiétude : des données de secours sont fournies dans `powerbi/data/`.
+
+## Rendre votre travail (TP1)
+
+Nommage **obligatoire** : `TP1_NOM_Prenom_GROUPE.zip`, avec `GROUPE` = `G1-INFO` (informatique) ou `G2-MATHS`
+(mathématiques). Le script ci-dessous crée l'archive au bon nom (sans `.venv` ni base de données) et y joint le
+résumé de votre dernier `dbt build` :
+
+```bash
+uv run dbt build
+uv run python scripts/package_submission.py --nom DUPONT --prenom Marie --groupe G1-INFO
+# -> rendus/TP1_DUPONT_Marie_G1-INFO.zip
+```
+
+Envoyez ce fichier à l'enseignant par le canal indiqué en séance, **même si le TP n'est pas terminé**.
+En binôme : un rendu chacun, en indiquant le nom de votre binôme dans le message d'envoi.
