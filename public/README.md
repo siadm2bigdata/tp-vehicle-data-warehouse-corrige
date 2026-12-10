@@ -111,6 +111,7 @@ erDiagram
 ## Rendus
 
 Par e-mail à **merouane.bennaceur@ext.uca.fr** : `TP1_NOM_Prenom_GROUPE.zip` et `TP2_PowerBI_NOM_Prenom_GROUPE.pbix`, avec `GROUPE` = `G1-INFO` ou `G2-MATHS` (détails dans chaque énoncé).
+**TP2 : date limite dimanche 13 décembre 2026 à 23h59.** Travail individuel : deux rendus identiques = 0.
 
 ## Énoncés
 

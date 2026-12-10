@@ -3,6 +3,8 @@
 **Durée : 2 h** (1 h de cours avec manipulations guidées + 1 h de construction du tableau de bord)
 **Livrable** : `TP2_PowerBI_NOM_Prenom_GROUPE.pbix` avec `GROUPE` = `G1-INFO` ou `G2-MATHS`
 (ex. `TP2_PowerBI_DUPONT_Marie_G1-INFO.pbix`), à envoyer par e-mail à **merouane.bennaceur@ext.uca.fr** (objet : `TP2 - NOM Prenom - GROUPE`).
+**Date limite : dimanche 13 décembre 2026 à 23h59** (exercices à terminer à la maison ; aucun rendu accepté après).
+**Travail individuel** : deux rendus identiques (ou quasi identiques) = **0 pour les deux étudiants**.
 Parcours Service : `TP2_PowerBI_NOM_Prenom_GROUPE.pdf` (*Exporter › PDF*) + lien du rapport.
 
 ## Contexte
